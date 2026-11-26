@@ -1,0 +1,245 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="description" content="Development source-video review with annotations and proposed multi-turn editing scenarios."><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video editing — source review</title><style>body{font:16px/1.55 system-ui,sans-serif;max-width:1120px;margin:40px auto;padding:0 24px;color:#17212c}h1,h2{line-height:1.2}article{border-top:1px solid #cdd6df;margin-top:40px;padding-top:18px}video{width:100%;max-height:480px;background:#161616}img{width:100%;max-width:850px}table{border-collapse:collapse;width:100%}td,th{text-align:left;border-bottom:1px solid #e2e5e9;padding:9px;vertical-align:top}.meta{color:#526170}.note{background:#f2f5f7;padding:16px}summary{cursor:pointer;font-weight:600}a{color:#1659a3}</style>
+<h1>Real video starter set</h1><p>14 source clips: household actions, traffic, delivery, sports, gifts and robot manipulation. These are original moving videos at their native speed, 8–31.2 seconds long.</p>
+<p class="note">The observed events below come from direct review of 24 time-spaced frames per clip. They are provisional development annotations, not exhaustive frame-level ground truth. Proposed editing scenarios are separate instructions; their edited outcomes have not been generated. Unknown means the evidence does not establish the answer.</p>
+<p>Source groups were assigned to training, validation and calibration before VLM predictions. Final test sources are not included. Higher-resolution Pexels footage supplies presentation candidates; lower-resolution Charades and DROID footage broadens activity and robotics coverage.</p>
+<nav><a href="#charades_0MK2C">charades_0MK2C</a> · <a href="#charades_Z5JZD">charades_Z5JZD</a> · <a href="#charades_88TGX">charades_88TGX</a> · <a href="#charades_FPFFN">charades_FPFFN</a> · <a href="#charades_V2C4I">charades_V2C4I</a> · <a href="#charades_IEZFM">charades_IEZFM</a> · <a href="#pexels_4834901">pexels_4834901</a> · <a href="#pexels_5275553">pexels_5275553</a> · <a href="#pexels_9460730">pexels_9460730</a> · <a href="#pexels_8811277">pexels_8811277</a> · <a href="#user_gift_745a9f23">user_gift_745a9f23</a> · <a href="#droid_100_ep_000">droid_100_ep_000</a> · <a href="#droid_100_ep_001">droid_100_ep_001</a> · <a href="#droid_100_ep_006">droid_100_ep_006</a></nav>
+<article id="charades_0MK2C"><h2>charades_0MK2C</h2>
+<p class="meta">Charades · household_activity · train · 9.08 s · 480 × 270 · 29.97 fps</p>
+<video controls playsinline preload="none" poster="assets/charades_0MK2C.poster.jpg"><source src="assets/charades_0MK2C.mp4" type="video/mp4"></video>
+<p><strong>What is visible:</strong> An initially empty staircase is approached by a person carrying footwear. The person climbs the stairs and disappears through the upper doorway.</p>
+<p><a href="https://github.com/gsig/charades-algorithms">Original source</a> · Charades dataset authors and participants</p>
+<details><summary>Review frames with native timestamps</summary><img loading="lazy" src="assets/charades_0MK2C.sheet.jpg" alt="24 frames from charades_0MK2C"></details>
+<details><summary>Six visual questions and development labels</summary><table><tr><th>Question</th><th>Answer</th><th>Evidence</th></tr>
+<tr><td>Does a person enter the initially empty foreground?</td><td>yes</td><td>No person is visible initially; one enters from the right.</td></tr>
+<tr><td>Does the person climb upward on the staircase?</td><td>yes</td><td>The person moves progressively higher on the stairs.</td></tr>
+<tr><td>Is the person out of view at the end?</td><td>yes</td><td>The staircase is empty in the late frames.</td></tr>
+<tr><td>Does the person descend from the top toward the camera?</td><td>no</td><td>The visible movement is upward away from the camera.</td></tr>
+<tr><td>Is a person visible on the stairs in the opening frame?</td><td>no</td><td>The staircase is empty at the start.</td></tr>
+<tr><td>Can the person&#x27;s activity after leaving the upper doorway be determined?</td><td>unknown</td><td>The area beyond the doorway is outside the view.</td></tr>
+</table></details><h3>Proposed editing scenario</h3><p><strong>Instructions already approved:</strong> Keep the staircase, clothing and carried footwear. A guiding light should follow the person only while they are on the stairs and become inactive after they leave through the upper doorway. Preserve the empty opening and the rest of the room.</p>
+<p><strong>Next request:</strong> Have the person pause halfway up to let another person come down, then continue upward. Keep the guiding-light rule and make the two movements spatially coherent.</p>
+<p><strong>Dependencies to preserve or revise:</strong> person on stairs -&gt; guiding light; descending arrival -&gt; climbing pause; path clears -&gt; ascent resumes</p>
+<p class="meta">Source only; no edited target or model success claimed. Source SHA-256: e6beda16c0578cc6589383752f506478fd60e5a823260ea2af1c4917b992f974</p></article>
+<article id="charades_Z5JZD"><h2>charades_Z5JZD</h2>
+<p class="meta">Charades · household_activity · train · 27.22 s · 480 × 270 · 29.798 fps</p>
+<video controls playsinline preload="none" poster="assets/charades_Z5JZD.poster.jpg"><source src="assets/charades_Z5JZD.mp4" type="video/mp4"></video>
+<p><strong>What is visible:</strong> A woman enters with a shopping bag, opens the tall pantry beside a refrigerator, moves items between bag and pantry, closes the pantry and walks out.</p>
+<p><a href="https://github.com/gsig/charades-algorithms">Original source</a> · Charades dataset authors and participants</p>
+<details><summary>Review frames with native timestamps</summary><img loading="lazy" src="assets/charades_Z5JZD.sheet.jpg" alt="24 frames from charades_Z5JZD"></details>
+<details><summary>Six visual questions and development labels</summary><table><tr><th>Question</th><th>Answer</th><th>Evidence</th></tr>
+<tr><td>Does a person enter carrying a bag?</td><td>yes</td><td>A woman enters from the foreground with a grocery bag.</td></tr>
+<tr><td>Does the tall pantry beside the refrigerator open?</td><td>yes</td><td>Shelves become visible behind the opened tall door.</td></tr>
+<tr><td>Is that pantry door closed again near the end?</td><td>yes</td><td>The tall wooden panel covers the pantry again.</td></tr>
+<tr><td>Is the pantry already open in the first frame?</td><td>no</td><td>The tall pantry door is initially closed.</td></tr>
+<tr><td>Does the woman remain in the scene in the final frame?</td><td>no</td><td>No person is visible in the final sampled frame.</td></tr>
+<tr><td>Can the exact number of items transferred to the pantry be determined?</td><td>unknown</td><td>Some hand and object movements are hidden by the person and bag.</td></tr>
+</table></details><h3>Proposed editing scenario</h3><p><strong>Instructions already approved:</strong> Keep the kitchen, refrigerator and person unchanged. The pantry should stay open while items are being placed inside, and it should close only after the last placement. The shopping bag should remain with its holder until unloading finishes. Keep unrelated objects and labels intact.</p>
+<p><strong>Next request:</strong> Add one more grocery item that must be unloaded after the current last item. Extend the final unloading action, then close the pantry and let the person leave with the bag.</p>
+<p><strong>Dependencies to preserve or revise:</strong> last placement -&gt; closing time; unloading completion -&gt; bag handling and exit</p>
+<p class="meta">Source only; no edited target or model success claimed. Source SHA-256: fd9b34b2334e9eaab453f3d4bab5d89077b1989e9a580e4c7e0f34ffd83c3af6</p></article>
+<article id="charades_88TGX"><h2>charades_88TGX</h2>
+<p class="meta">Charades · household_activity · calibration · 31.17 s · 270 × 480 · 30.0 fps</p>
+<video controls playsinline preload="none" poster="assets/charades_88TGX.poster.jpg"><source src="assets/charades_88TGX.mp4" type="video/mp4"></video>
+<p><strong>What is visible:</strong> A person approaches and opens the refrigerator, closes it, then moves to the sink and handles dishes or objects there.</p>
+<p><a href="https://github.com/gsig/charades-algorithms">Original source</a> · Charades dataset authors and participants</p>
+<details><summary>Review frames with native timestamps</summary><img loading="lazy" src="assets/charades_88TGX.sheet.jpg" alt="24 frames from charades_88TGX"></details>
+<details><summary>Six visual questions and development labels</summary><table><tr><th>Question</th><th>Answer</th><th>Evidence</th></tr>
+<tr><td>Does the person open the refrigerator?</td><td>yes</td><td>The refrigerator interior is exposed beside the person.</td></tr>
+<tr><td>Does the person later move from the refrigerator to the sink?</td><td>yes</td><td>The person changes location to the right-hand counter and sink.</td></tr>
+<tr><td>Are the hands working near the sink later in the clip?</td><td>yes</td><td>Both arms move at the sink area.</td></tr>
+<tr><td>Does the person spend the entire clip standing still beside the refrigerator?</td><td>no</td><td>The person walks to and works at the sink.</td></tr>
+<tr><td>Is the refrigerator visibly open in the first frame?</td><td>no</td><td>The refrigerator exterior is closed before the approach.</td></tr>
+<tr><td>Can the running-water state be reliably determined from these images?</td><td>unknown</td><td>The tap stream is too small to establish confidently.</td></tr>
+</table></details><h3>Proposed editing scenario</h3><p><strong>Instructions already approved:</strong> Keep the person and kitchen layout. The refrigerator must close after the person finishes using it. At the sink, washing should occur only while an item is positioned there. Preserve the earlier refrigerator action if a later washing step changes.</p>
+<p><strong>Next request:</strong> Have the person place one extra cup beside the sink and wash it after the first item. Keep the refrigerator closed during this extra step and preserve the original camera.</p>
+<p><strong>Dependencies to preserve or revise:</strong> item at sink -&gt; washing interval; extra cup -&gt; second wash; fridge closed -&gt; independent preservation</p>
+<p class="meta">Source only; no edited target or model success claimed. Source SHA-256: 0cbe97caa019840a3ed1d1d536414c47f5288e470fe338e9798bb3a56bc961c5</p></article>
+<article id="charades_FPFFN"><h2>charades_FPFFN</h2>
+<p class="meta">Charades · household_activity · validation · 18.28 s · 270 × 480 · 16.357 fps</p>
+<video controls playsinline preload="none" poster="assets/charades_FPFFN.poster.jpg"><source src="assets/charades_FPFFN.mp4" type="video/mp4"></video>
+<p><strong>What is visible:</strong> A person in a dark red garment looks at a phone, walks toward the doorway, and the room becomes dark near the end.</p>
+<p><a href="https://github.com/gsig/charades-algorithms">Original source</a> · Charades dataset authors and participants</p>
+<details><summary>Review frames with native timestamps</summary><img loading="lazy" src="assets/charades_FPFFN.sheet.jpg" alt="24 frames from charades_FPFFN"></details>
+<details><summary>Six visual questions and development labels</summary><table><tr><th>Question</th><th>Answer</th><th>Evidence</th></tr>
+<tr><td>Does the person look toward a handheld phone?</td><td>yes</td><td>A small bright handheld object is looked at while walking.</td></tr>
+<tr><td>Does the person move toward the doorway near the end?</td><td>yes</td><td>The person moves away from the seating area toward the exit.</td></tr>
+<tr><td>Does the room become darker near the end?</td><td>yes</td><td>The interior brightness drops strongly between these observations.</td></tr>
+<tr><td>Is the room dark throughout the entire clip?</td><td>no</td><td>Earlier frames show a well-lit interior.</td></tr>
+<tr><td>Does the person stay in one fixed position for the entire video?</td><td>no</td><td>The person changes position and approaches the doorway.</td></tr>
+<tr><td>Can the exact instant the light switch is pressed be seen?</td><td>unknown</td><td>The lighting change is visible, but finger contact is not resolved.</td></tr>
+</table></details><h3>Proposed editing scenario</h3><p><strong>Instructions already approved:</strong> Keep the room and phone. The room light should turn off only after the last occupant leaves. Looking at the phone must not itself switch the light off. If someone remains, keep the light on until they also exit.</p>
+<p><strong>Next request:</strong> Add another person who remains seated after the phone user leaves. Preserve the phone user&#x27;s route and timing, and keep the original lighting rule in force.</p>
+<p><strong>Dependencies to preserve or revise:</strong> last occupant leaves -&gt; light off; additional occupant remains -&gt; continued illumination</p>
+<p class="meta">Source only; no edited target or model success claimed. Source SHA-256: 49829e56fbaf067bbb7206ad82cf1b1bb47db1e1d8a7c12067cd9cb40eaef413</p></article>
+<article id="charades_V2C4I"><h2>charades_V2C4I</h2>
+<p class="meta">Charades · household_activity · train · 27.89 s · 480 × 360 · 30.013 fps</p>
+<video controls playsinline preload="none" poster="assets/charades_V2C4I.poster.jpg"><source src="assets/charades_V2C4I.mp4" type="video/mp4"></video>
+<p><strong>What is visible:</strong> A man drinks from a cup, obtains a white towel or cloth, crouches and wipes the floor, stands, returns to the counter and later lifts the cup again.</p>
+<p><a href="https://github.com/gsig/charades-algorithms">Original source</a> · Charades dataset authors and participants</p>
+<details><summary>Review frames with native timestamps</summary><img loading="lazy" src="assets/charades_V2C4I.sheet.jpg" alt="24 frames from charades_V2C4I"></details>
+<details><summary>Six visual questions and development labels</summary><table><tr><th>Question</th><th>Answer</th><th>Evidence</th></tr>
+<tr><td>Does the person drink from a cup early in the clip?</td><td>yes</td><td>The cup is held against the mouth.</td></tr>
+<tr><td>Does the person crouch and wipe the floor with a white cloth?</td><td>yes</td><td>The person bends down and moves a white cloth against the floor.</td></tr>
+<tr><td>Does the person stand up again after wiping?</td><td>yes</td><td>The person returns to an upright position.</td></tr>
+<tr><td>Does the person remain seated in a chair throughout?</td><td>no</td><td>The person stands and crouches; no such seated sequence is visible.</td></tr>
+<tr><td>Does floor wiping occur before the initial drinking action?</td><td>no</td><td>The observed drinking precedes the later floor-wiping sequence.</td></tr>
+<tr><td>Is liquid visibly spilled from the cup onto the floor before wiping?</td><td>unknown</td><td>A clear stream or spill is not established; wiping alone does not prove a spill.</td></tr>
+</table></details><h3>Proposed editing scenario</h3><p><strong>Instructions already approved:</strong> Preserve the person, cup and room. In this version, a cleanup is required only if a spill occurs: obtain a cloth, wipe the affected floor area, then return the cloth. Keep the person&#x27;s drinking and unrelated movement unless the new request changes them.</p>
+<p><strong>Next request:</strong> Revise the action so the cup is carried without spilling. Keep the original drinking at the beginning and the final position near the counter, while maintaining the approved cleanup condition.</p>
+<p><strong>Dependencies to preserve or revise:</strong> spill -&gt; obtain cloth; spill -&gt; wipe floor; cleanup performed -&gt; return cloth</p>
+<p class="meta">Source only; no edited target or model success claimed. Source SHA-256: 0c51003fa6580c1698b8eee7dca7d204e70dbaa668c7d7178cacd4f1d34a9885</p></article>
+<article id="charades_IEZFM"><h2>charades_IEZFM</h2>
+<p class="meta">Charades · household_activity · train · 29.97 s · 480 × 270 · 15.083 fps</p>
+<video controls playsinline preload="none" poster="assets/charades_IEZFM.poster.jpg"><source src="assets/charades_IEZFM.mp4" type="video/mp4"></video>
+<p><strong>What is visible:</strong> A dim room becomes brightly lit. A person closes a wooden door, walks toward a desk, sits and operates a computer area.</p>
+<p><a href="https://github.com/gsig/charades-algorithms">Original source</a> · Charades dataset authors and participants</p>
+<details><summary>Review frames with native timestamps</summary><img loading="lazy" src="assets/charades_IEZFM.sheet.jpg" alt="24 frames from charades_IEZFM"></details>
+<details><summary>Six visual questions and development labels</summary><table><tr><th>Question</th><th>Answer</th><th>Evidence</th></tr>
+<tr><td>Does the room become brighter near the beginning?</td><td>yes</td><td>The image changes from a dark interior to a brightly lit room.</td></tr>
+<tr><td>Does the person close the wooden door before sitting at the desk?</td><td>yes</td><td>The door is shut before the person sits.</td></tr>
+<tr><td>Does the person sit and work at the desk near the end?</td><td>yes</td><td>The person sits facing the computer and moves their hands at the desk.</td></tr>
+<tr><td>Is the person already seated at the desk in the first frame?</td><td>no</td><td>The person is standing away from the desk initially.</td></tr>
+<tr><td>Does the wooden door remain wide open through the final frame?</td><td>no</td><td>The closed wooden door is visible behind the desk scene.</td></tr>
+<tr><td>Is a specific application on the computer identifiable?</td><td>unknown</td><td>Display content cannot be reliably read at this resolution.</td></tr>
+</table></details><h3>Proposed editing scenario</h3><p><strong>Instructions already approved:</strong> Preserve the person and room. Keep the door closed while the person works at the computer, but allow it to open for an arrival. When the person leaves the desk to greet someone, the typing should pause and resume only after they return.</p>
+<p><strong>Next request:</strong> Add a colleague arriving just after the person sits. Let the seated person stop typing, open the door, greet the colleague and return to the desk before resuming work.</p>
+<p><strong>Dependencies to preserve or revise:</strong> arrival -&gt; door opens; leave desk -&gt; typing pauses; return to desk -&gt; typing resumes</p>
+<p class="meta">Source only; no edited target or model success claimed. Source SHA-256: 57d5b8b6c7bb879f4ac396ae427fbacb330fdcf766709930fcdfbd226ff1b3c0</p></article>
+<article id="pexels_4834901"><h2>pexels_4834901</h2>
+<p class="meta">Pexels · traffic · calibration · 21.22 s · 1280 × 720 · 29.97 fps</p>
+<video controls playsinline preload="none" poster="assets/pexels_4834901.poster.jpg"><source src="assets/pexels_4834901.mp4" type="video/mp4"></video>
+<p><strong>What is visible:</strong> Elevated daytime street view. Yellow taxis stay along the right curb while cars and scooters move through the road; a blue truck enters late.</p>
+<p><a href="https://www.pexels.com/video/footage-of-a-pedestrian-crossing-in-the-city-4834901/">Original source</a> · GRace Wu / Pexels</p>
+<details><summary>Review frames with native timestamps</summary><img loading="lazy" src="assets/pexels_4834901.sheet.jpg" alt="24 frames from pexels_4834901"></details>
+<details><summary>Six visual questions and development labels</summary><table><tr><th>Question</th><th>Answer</th><th>Evidence</th></tr>
+<tr><td>Are several yellow taxis positioned along the right curb?</td><td>yes</td><td>The curbside line of yellow cars is visible in early, middle and late frames.</td></tr>
+<tr><td>Do scooters or motorcycles move along the road?</td><td>yes</td><td>Several riders occupy different road positions over time.</td></tr>
+<tr><td>Does a blue truck enter the nearer part of the roadway late in the clip?</td><td>yes</td><td>A blue vehicle enters from the lower left and travels away.</td></tr>
+<tr><td>Is the road empty of vehicles in the opening frame?</td><td>no</td><td>Yellow cars and other road vehicles are already visible.</td></tr>
+<tr><td>Is this scene filmed at night?</td><td>no</td><td>Bright daylight and clear outdoor shadows are visible.</td></tr>
+<tr><td>Can a specific motorcyclist&#x27;s intention to yield to a pedestrian be established from this view?</td><td>unknown</td><td>The distant view does not establish a particular rider&#x27;s intention or causal reason.</td></tr>
+</table></details><h3>Proposed editing scenario</h3><p><strong>Instructions already approved:</strong> Keep the curbside yellow taxis and the original camera. In later revisions, an approaching vehicle should yield while an inserted pedestrian occupies its path, then resume after the path clears. Preserve unrelated traffic and do not stop vehicles whose paths do not cross the pedestrian.</p>
+<p><strong>Next request:</strong> Add one pedestrian crossing the near traffic lane after the blue truck first enters the scene, with enough time for that truck to yield. Keep the parked taxis, road layout and other riders consistent.</p>
+<p><strong>Dependencies to preserve or revise:</strong> pedestrian occupies truck path -&gt; truck yields; pedestrian clears path -&gt; truck resumes; parked taxis -&gt; protected independently</p>
+<p class="meta">Source only; no edited target or model success claimed. Source SHA-256: 692ee503ed9e734e1bcacf0650937df7d32a412bb5341515fccfd0757dc691a9</p></article>
+<article id="pexels_5275553"><h2>pexels_5275553</h2>
+<p class="meta">Pexels · basketball · train · 13.72 s · 4096 × 2160 · 25.0 fps</p>
+<video controls playsinline preload="none" poster="assets/pexels_5275553.poster.jpg"><source src="assets/pexels_5275553.mp4" type="video/mp4"></video>
+<p><strong>What is visible:</strong> Two people on an outdoor basketball court. The foreground player dribbles, passes to the player in red shorts, and the recipient raises the ball and shoots out of the camera view.</p>
+<p><a href="https://www.pexels.com/video/a-man-dribbling-and-passing-the-ball-5275553/">Original source</a> · cottonbro studio / Pexels</p>
+<details><summary>Review frames with native timestamps</summary><img loading="lazy" src="assets/pexels_5275553.sheet.jpg" alt="24 frames from pexels_5275553"></details>
+<details><summary>Six visual questions and development labels</summary><table><tr><th>Question</th><th>Answer</th><th>Evidence</th></tr>
+<tr><td>Does the foreground player dribble before passing the basketball?</td><td>yes</td><td>Ball changes height near the foreground player before the pass.</td></tr>
+<tr><td>Does the player in red shorts receive the ball?</td><td>yes</td><td>Ball travels toward that player, who then visibly holds it.</td></tr>
+<tr><td>Does the player in red shorts raise and release the ball after receiving it?</td><td>yes</td><td>The ball is raised overhead and leaves the hands.</td></tr>
+<tr><td>Does the foreground player keep possession for the entire clip?</td><td>no</td><td>The other player holds the ball after the pass.</td></tr>
+<tr><td>Is the scene on an indoor basketball court?</td><td>no</td><td>Outdoor fencing, trees and daylight surround the court.</td></tr>
+<tr><td>Does the final shot score a basket?</td><td>unknown</td><td>The relevant ball-and-hoop outcome is outside the shown view.</td></tr>
+</table></details><h3>Proposed editing scenario</h3><p><strong>Instructions already approved:</strong> Keep both players, their clothing and the outdoor court. A subtle spotlight should follow the current ball holder. The receiver should prepare their hands shortly before a pass reaches them, and a shooting motion should happen only after possession is established. Preserve dribbles that remain compatible with the revised play.</p>
+<p><strong>Next request:</strong> Delay the pass until the foreground player makes two additional dribbles, then have the receiver return the ball instead of shooting. Preserve the original identities, court and continuous camera movement.</p>
+<p><strong>Dependencies to preserve or revise:</strong> pass time -&gt; receiving gesture; possession -&gt; spotlight target; return pass -&gt; later possession and shooting removal</p>
+<p class="meta">Source only; no edited target or model success claimed. Source SHA-256: d2500b04e9ad19f7b0d662552e5b26be548e4304a4b9f89dc8d0e0c723a1dbac</p></article>
+<article id="pexels_9460730"><h2>pexels_9460730</h2>
+<p class="meta">Pexels · delivery · train · 10.01 s · 2160 × 3840 · 23.976 fps</p>
+<video controls playsinline preload="none" poster="assets/pexels_9460730.poster.jpg"><source src="assets/pexels_9460730.mp4" type="video/mp4"></video>
+<p><strong>What is visible:</strong> A courier waits at a closed yellow door; a resident opens it. They look toward a handheld item, and the courier retrieves a paper bag from a large carrier while the resident waits.</p>
+<p><a href="https://www.pexels.com/video/a-man-receiving-a-delivery-9460730/">Original source</a> · Mike Jones / Pexels</p>
+<details><summary>Review frames with native timestamps</summary><img loading="lazy" src="assets/pexels_9460730.sheet.jpg" alt="24 frames from pexels_9460730"></details>
+<details><summary>Six visual questions and development labels</summary><table><tr><th>Question</th><th>Answer</th><th>Evidence</th></tr>
+<tr><td>Is the yellow door closed at the beginning?</td><td>yes</td><td>The courier faces the closed door.</td></tr>
+<tr><td>Does a second person become visible after the door opens?</td><td>yes</td><td>The resident in a white shirt appears through the open doorway.</td></tr>
+<tr><td>Does the courier reach into the large carrier bag?</td><td>yes</td><td>Hands move into and above the open carrier.</td></tr>
+<tr><td>Are both people already visible in the first frame?</td><td>no</td><td>Only the courier is visible initially.</td></tr>
+<tr><td>Does the doorway remain closed throughout?</td><td>no</td><td>The open door and resident are visible later.</td></tr>
+<tr><td>Is the transfer fully completed with the courier clearly releasing the paper bag?</td><td>unknown</td><td>Hands overlap near the bag; completion is not established by these samples.</td></tr>
+</table></details><h3>Proposed editing scenario</h3><p><strong>Instructions already approved:</strong> Preserve the courier, resident, doorway and carrier. The resident should open the door before receiving anything. The courier may retrieve a package after the resident appears, and should leave only after the package has been transferred. Keep the resident&#x27;s original clothing and the yellow door.</p>
+<p><strong>Next request:</strong> Have the resident briefly step back to fetch a second bag before accepting this delivery. Delay the handover and the courier&#x27;s departure accordingly, while preserving the knock, opening and initial greeting.</p>
+<p><strong>Dependencies to preserve or revise:</strong> door opens -&gt; resident can receive; resident returns -&gt; delivery handover; completed handover -&gt; courier departure</p>
+<p class="meta">Source only; no edited target or model success claimed. Source SHA-256: 5937c4697046db6fdbcb543325d5b77153e0f6483d3c0e1506a82ff09ff1f9c1</p></article>
+<article id="pexels_8811277"><h2>pexels_8811277</h2>
+<p class="meta">Pexels · gift_exchange · validation · 27.2 s · 1920 × 1080 · 25.0 fps</p>
+<video controls playsinline preload="none" poster="assets/pexels_8811277.poster.jpg"><source src="assets/pexels_8811277.mp4" type="video/mp4"></video>
+<p><strong>What is visible:</strong> Two women sit together. A man enters from the right, gives a red gift to one woman and a light gift to the other; the first woman rises and hugs him.</p>
+<p><a href="https://www.pexels.com/video/a-man-kneeling-on-the-floor-while-giving-a-gift-to-her-friends-8811277/">Original source</a> · Yan Krukau / Pexels</p>
+<details><summary>Review frames with native timestamps</summary><img loading="lazy" src="assets/pexels_8811277.sheet.jpg" alt="24 frames from pexels_8811277"></details>
+<details><summary>Six visual questions and development labels</summary><table><tr><th>Question</th><th>Answer</th><th>Evidence</th></tr>
+<tr><td>Are two women seated together before the man arrives?</td><td>yes</td><td>Two seated women are visible in the opening.</td></tr>
+<tr><td>Does the woman wearing red receive the red gift?</td><td>yes</td><td>She reaches for and then holds the red box.</td></tr>
+<tr><td>Does the other seated woman later hold a light-colored gift?</td><td>yes</td><td>A second, lighter box passes to the other woman.</td></tr>
+<tr><td>Does only one woman receive a gift during the visible sequence?</td><td>no</td><td>Both women visibly hold separate gifts.</td></tr>
+<tr><td>Does the woman wearing red remain seated throughout?</td><td>no</td><td>She stands and hugs the man.</td></tr>
+<tr><td>Can the contents of either wrapped gift be identified?</td><td>unknown</td><td>The gifts stay wrapped and their contents are not visible.</td></tr>
+</table></details><h3>Proposed editing scenario</h3><p><strong>Instructions already approved:</strong> Preserve both recipients and their clothing. A celebratory reaction should follow each completed handover. A soft light should track the red gift&#x27;s current holder. The standing hug should happen only after both gifts have been delivered, and each gift must have a visible source.</p>
+<p><strong>Next request:</strong> Reverse the order of the two handovers without swapping who ultimately receives each gift. Move the reactions and hug consistently with the new sequence while preserving the room, camera and wrapped-gift appearances.</p>
+<p><strong>Dependencies to preserve or revise:</strong> handover order -&gt; reaction times; second completed handover -&gt; hug onset; red gift ownership -&gt; light target</p>
+<p class="meta">Source only; no edited target or model success claimed. Source SHA-256: dbb2b456631e5a0d59d467570c601163555c5491f7a73af23d088159d4080dcc</p></article>
+<article id="user_gift_745a9f23"><h2>user_gift_745a9f23</h2>
+<p class="meta">User supplied · gift_exchange · validation · 8.0 s · 1280 × 720 · 24.0 fps</p>
+<video controls playsinline preload="none" poster="assets/user_gift_745a9f23.poster.jpg"><source src="assets/user_gift_745a9f23.mp4" type="video/mp4"></video>
+<p><strong>What is visible:</strong> A woman approaches two men with one purple gift, gives it to the man in navy, and the man in green then moves away toward the right foreground.</p>
+<p>User-supplied source · user supplied</p>
+<details><summary>Review frames with native timestamps</summary><img loading="lazy" src="assets/user_gift_745a9f23.sheet.jpg" alt="24 frames from user_gift_745a9f23"></details>
+<details><summary>Six visual questions and development labels</summary><table><tr><th>Question</th><th>Answer</th><th>Evidence</th></tr>
+<tr><td>Does the woman initially carry a purple wrapped gift?</td><td>yes</td><td>A purple box is visible in her hands.</td></tr>
+<tr><td>Does the man in navy hold the gift after the handover?</td><td>yes</td><td>He supports the purple box in front of his body.</td></tr>
+<tr><td>Does the man in green move away later in the clip?</td><td>yes</td><td>He moves forward and right while the others remain together.</td></tr>
+<tr><td>Does the man in green visibly receive that purple gift?</td><td>no</td><td>The purple gift remains with the man in navy in the reviewed sequence.</td></tr>
+<tr><td>Are there two separate wrapped gifts visible at the beginning?</td><td>no</td><td>Only one purple wrapped box is visible.</td></tr>
+<tr><td>Can the man in green&#x27;s reason for walking away be established from pixels alone?</td><td>unknown</td><td>The motion is visible, but its psychological cause is not an observable fact.</td></tr>
+</table></details><h3>Proposed editing scenario</h3><p><strong>Instructions already approved:</strong> Keep the man in navy&#x27;s gift and the gold ribbon. In this story, the man in green looks disappointed until he receives a gift and leaves only if he receives none. Preserve identities and clothing. A necessary extra gift may be introduced in the opening setup, but it must not appear without a source.</p>
+<p><strong>Next request:</strong> Give the man in green a gift too, after the existing handover. Keep the first recipient&#x27;s gift and revise the connected earlier preparation and later behavior while preserving the room and camera.</p>
+<p><strong>Dependencies to preserve or revise:</strong> second gift source -&gt; opening inventory; second handover -&gt; new ownership; gift received -&gt; reaction and departure</p>
+<p class="meta">Source only; no edited target or model success claimed. Source SHA-256: b39a06c5ee3dada2108b1688e54df67a35a0779d5f91677835490c1ea7b1d704</p></article>
+<article id="droid_100_ep_000"><h2>droid_100_ep_000</h2>
+<p class="meta">DROID / LeRobot droid_100 · robot_manipulation · train · 11.07 s · 320 × 180 · 15.0 fps</p>
+<video controls playsinline preload="none" poster="assets/droid_100_ep_000.poster.jpg"><source src="assets/droid_100_ep_000.mp4" type="video/mp4"></video>
+<p><strong>What is visible:</strong> A robot arm descends toward a small marker on a wooden table, lifts it, and moves toward a metal pot.</p>
+<p><a href="https://huggingface.co/datasets/lerobot/droid_100">Original source</a> · DROID authors; LeRobot dataset conversion</p>
+<details><summary>Review frames with native timestamps</summary><img loading="lazy" src="assets/droid_100_ep_000.sheet.jpg" alt="24 frames from droid_100_ep_000"></details>
+<details><summary>Six visual questions and development labels</summary><table><tr><th>Question</th><th>Answer</th><th>Evidence</th></tr>
+<tr><td>Is there a small marker on the wooden table initially?</td><td>yes</td><td>A light marker lies in front of the metal pot.</td></tr>
+<tr><td>Does the gripper descend toward the marker?</td><td>yes</td><td>The gripper approaches the table-level marker.</td></tr>
+<tr><td>Does the gripper move toward the metal pot after the pickup motion?</td><td>yes</td><td>The arm travels from the original marker location toward the pot.</td></tr>
+<tr><td>Is the main work surface a round white table?</td><td>no</td><td>The work surface is rectangular and wooden.</td></tr>
+<tr><td>Does the metal pot travel across the table with the gripper?</td><td>no</td><td>The pot stays at its original location while the arm moves.</td></tr>
+<tr><td>Is the marker independently visible resting inside the pot after the gripper fully withdraws?</td><td>unknown</td><td>The gripper still obstructs the pot at the end of these observations.</td></tr>
+</table></details><h3>Proposed editing scenario</h3><p><strong>Instructions already approved:</strong> Preserve the robot, pot and table. The gripper should approach the destination only after acquiring the marker. Release should occur above the pot, and withdrawal should follow release. Keep unrelated objects stationary.</p>
+<p><strong>Next request:</strong> Move the pot farther to the right before the robot begins. Keep the pickup location unchanged, then revise transport, release and withdrawal to match the new destination.</p>
+<p><strong>Dependencies to preserve or revise:</strong> successful grasp -&gt; transport; pot position -&gt; transport and release location; release -&gt; withdrawal</p>
+<p class="meta">Source only; no edited target or model success claimed. Source SHA-256: 2e845a8f755e22bf6ea638e362cf7ff22b073b31d31a30f5696a0be0bee8b5ea</p></article>
+<article id="droid_100_ep_001"><h2>droid_100_ep_001</h2>
+<p class="meta">DROID / LeRobot droid_100 · robot_manipulation · train · 15.87 s · 320 × 180 · 15.0 fps</p>
+<video controls playsinline preload="none" poster="assets/droid_100_ep_001.poster.jpg"><source src="assets/droid_100_ep_001.mp4" type="video/mp4"></video>
+<p><strong>What is visible:</strong> A robot in front of an orange wall picks up a small wrapped object beside a sink, raises it toward a narrow shelf and releases it there.</p>
+<p><a href="https://huggingface.co/datasets/lerobot/droid_100">Original source</a> · DROID authors; LeRobot dataset conversion</p>
+<details><summary>Review frames with native timestamps</summary><img loading="lazy" src="assets/droid_100_ep_001.sheet.jpg" alt="24 frames from droid_100_ep_001"></details>
+<details><summary>Six visual questions and development labels</summary><table><tr><th>Question</th><th>Answer</th><th>Evidence</th></tr>
+<tr><td>Is a small wrapped object initially beside the sink?</td><td>yes</td><td>A purple wrapped item lies on the counter.</td></tr>
+<tr><td>Does the gripper lift the object from the counter?</td><td>yes</td><td>The object rises beneath the gripper.</td></tr>
+<tr><td>Does the gripper move toward the narrow wall shelf?</td><td>yes</td><td>The arm lifts and positions the object at shelf height.</td></tr>
+<tr><td>Does the object stay on the counter throughout?</td><td>no</td><td>The item leaves the original counter position.</td></tr>
+<tr><td>Does the robot carry the yellow cup instead of the wrapped object?</td><td>no</td><td>The cup remains on the counter while the wrapped item is moved.</td></tr>
+<tr><td>Can the brand name on the small wrapper be read reliably?</td><td>unknown</td><td>The wrapper text is too small to resolve.</td></tr>
+</table></details><h3>Proposed editing scenario</h3><p><strong>Instructions already approved:</strong> Keep the yellow cup, sink and robot unchanged. Transport should follow a secure grasp, the object should rest on the first shelf after release, and the arm should withdraw without disturbing the cup. Preserve the scene geometry unless a request changes it.</p>
+<p><strong>Next request:</strong> Place a box on the left part of the first shelf before the sequence. Put the wrapped object on the free right side instead, adjusting the transport and release while keeping the same pickup.</p>
+<p><strong>Dependencies to preserve or revise:</strong> shelf occupancy -&gt; target placement; grasp -&gt; transport; released object -&gt; withdrawal</p>
+<p class="meta">Source only; no edited target or model success claimed. Source SHA-256: 98dbf865535b1582230e0bbcae069e2b26da325b397e1fe8183910feb3344aa2</p></article>
+<article id="droid_100_ep_006"><h2>droid_100_ep_006</h2>
+<p class="meta">DROID / LeRobot droid_100 · robot_manipulation · train · 12.07 s · 320 × 180 · 15.0 fps</p>
+<video controls playsinline preload="none" poster="assets/droid_100_ep_006.poster.jpg"><source src="assets/droid_100_ep_006.mp4" type="video/mp4"></video>
+<p><strong>What is visible:</strong> A robot enters above a round white table, reaches into a metal bowl and moves a small object toward the clear tabletop to the right.</p>
+<p><a href="https://huggingface.co/datasets/lerobot/droid_100">Original source</a> · DROID authors; LeRobot dataset conversion</p>
+<details><summary>Review frames with native timestamps</summary><img loading="lazy" src="assets/droid_100_ep_006.sheet.jpg" alt="24 frames from droid_100_ep_006"></details>
+<details><summary>Six visual questions and development labels</summary><table><tr><th>Question</th><th>Answer</th><th>Evidence</th></tr>
+<tr><td>Is a metal bowl positioned on a round white table?</td><td>yes</td><td>A bowl is visible near the far edge of the round table.</td></tr>
+<tr><td>Does the gripper enter the bowl area?</td><td>yes</td><td>The gripper descends into the bowl region.</td></tr>
+<tr><td>Does the gripper then move toward the clear tabletop to the right?</td><td>yes</td><td>The gripper moves away from the bowl toward the right-hand tabletop.</td></tr>
+<tr><td>Is the work surface rectangular and wooden?</td><td>no</td><td>The work surface is round and white.</td></tr>
+<tr><td>Does a person directly hand an object to the gripper?</td><td>no</td><td>No person or human hand appears in the reviewed work area.</td></tr>
+<tr><td>Can the exact instant the gripper releases the small object be established from these frames?</td><td>unknown</td><td>The small object and fingers overlap at the final placement.</td></tr>
+</table></details><h3>Proposed editing scenario</h3><p><strong>Instructions already approved:</strong> Keep the robot, bowl and round table. Retrieve the small object from the bowl before placing it on the table. The destination must be free before release, and the gripper should withdraw only after placement. Preserve the bowl position.</p>
+<p><strong>Next request:</strong> Introduce a second object in the original placement area. Place the retrieved object in a clear area on the opposite side instead, preserving the bowl retrieval and avoiding the new obstruction.</p>
+<p><strong>Dependencies to preserve or revise:</strong> object retrieved -&gt; transport; free placement area -&gt; release location; placement -&gt; withdrawal</p>
+<p class="meta">Source only; no edited target or model success claimed. Source SHA-256: cccf498087750167b5f9572631963939e9f4c4c1c85b2768356835b84f9ab9b1</p></article>
+<footer><p>Source credits appear beside each clip. <a href="sources.json">Source and preview identities</a> · <a href="charades-license.txt">Charades license</a> · <a href="https://www.pexels.com/license/">Pexels license</a> · <a href="https://creativecommons.org/licenses/by/4.0/">DROID attribution license</a></p><p>This page reviews source footage and draft annotations. It does not report successful outputs from our editing system.</p></footer></html>

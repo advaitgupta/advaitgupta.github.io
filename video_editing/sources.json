@@ -1,0 +1,156 @@
+[
+  {
+    "id": "charades_0MK2C",
+    "source": "https://github.com/gsig/charades-algorithms",
+    "credit": "Charades dataset authors and participants",
+    "source_sha256": "e6beda16c0578cc6589383752f506478fd60e5a823260ea2af1c4917b992f974",
+    "preview_sha256": "378f4746899f9334b081bb371ff248e6f7eea5fd50b5e9eb62d63718c577b9e2",
+    "duration_seconds": 9.075733333333334,
+    "frames": 272,
+    "preview": "assets/charades_0MK2C.mp4",
+    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
+  },
+  {
+    "id": "charades_Z5JZD",
+    "source": "https://github.com/gsig/charades-algorithms",
+    "credit": "Charades dataset authors and participants",
+    "source_sha256": "fd9b34b2334e9eaab453f3d4bab5d89077b1989e9a580e4c7e0f34ffd83c3af6",
+    "preview_sha256": "5924de04fdef7c94d3f09a8cd610b87193f0e0a79545e20c07db6b6669b96b4d",
+    "duration_seconds": 27.21659171756494,
+    "frames": 811,
+    "preview": "assets/charades_Z5JZD.mp4",
+    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
+  },
+  {
+    "id": "charades_88TGX",
+    "source": "https://github.com/gsig/charades-algorithms",
+    "credit": "Charades dataset authors and participants",
+    "source_sha256": "0cbe97caa019840a3ed1d1d536414c47f5288e470fe338e9798bb3a56bc961c5",
+    "preview_sha256": "9864511a0cce934e2aa94b2e8762337a09c64c3b8eeeec36719b178b71a2856d",
+    "duration_seconds": 31.166666666666668,
+    "frames": 935,
+    "preview": "assets/charades_88TGX.mp4",
+    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
+  },
+  {
+    "id": "charades_FPFFN",
+    "source": "https://github.com/gsig/charades-algorithms",
+    "credit": "Charades dataset authors and participants",
+    "source_sha256": "49829e56fbaf067bbb7206ad82cf1b1bb47db1e1d8a7c12067cd9cb40eaef413",
+    "preview_sha256": "3127ccdf05836b0ca056189307485a26a7c3f662d94b1c623da0042259087a48",
+    "duration_seconds": 18.279635630005505,
+    "frames": 299,
+    "preview": "assets/charades_FPFFN.mp4",
+    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
+  },
+  {
+    "id": "charades_V2C4I",
+    "source": "https://github.com/gsig/charades-algorithms",
+    "credit": "Charades dataset authors and participants",
+    "source_sha256": "0c51003fa6580c1698b8eee7dca7d204e70dbaa668c7d7178cacd4f1d34a9885",
+    "preview_sha256": "e549dd53e719f6f8d6a646157361834b3e1f663643e692d8cc9e4934e83df4a4",
+    "duration_seconds": 27.88791523673075,
+    "frames": 837,
+    "preview": "assets/charades_V2C4I.mp4",
+    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
+  },
+  {
+    "id": "charades_IEZFM",
+    "source": "https://github.com/gsig/charades-algorithms",
+    "credit": "Charades dataset authors and participants",
+    "source_sha256": "57d5b8b6c7bb879f4ac396ae427fbacb330fdcf766709930fcdfbd226ff1b3c0",
+    "preview_sha256": "93c975430a5b96e93ff76dd3507c054d6f58288c9c72c0f37fcc39444aab700d",
+    "duration_seconds": 29.96685082872928,
+    "frames": 452,
+    "preview": "assets/charades_IEZFM.mp4",
+    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
+  },
+  {
+    "id": "pexels_4834901",
+    "source": "https://www.pexels.com/video/footage-of-a-pedestrian-crossing-in-the-city-4834901/",
+    "credit": "GRace Wu / Pexels",
+    "source_sha256": "692ee503ed9e734e1bcacf0650937df7d32a412bb5341515fccfd0757dc691a9",
+    "preview_sha256": "df8b137cfbc1f247dacfe81ffcf646324776e1b237e0fa432b982c5c7270329e",
+    "duration_seconds": 21.2212,
+    "frames": 636,
+    "preview": "assets/pexels_4834901.mp4",
+    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
+  },
+  {
+    "id": "pexels_5275553",
+    "source": "https://www.pexels.com/video/a-man-dribbling-and-passing-the-ball-5275553/",
+    "credit": "cottonbro studio / Pexels",
+    "source_sha256": "d2500b04e9ad19f7b0d662552e5b26be548e4304a4b9f89dc8d0e0c723a1dbac",
+    "preview_sha256": "710f4468d667273c4c54e1b477e76ed7ad07617486d7b480bef2428147c84fe9",
+    "duration_seconds": 13.72,
+    "frames": 343,
+    "preview": "assets/pexels_5275553.mp4",
+    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
+  },
+  {
+    "id": "pexels_9460730",
+    "source": "https://www.pexels.com/video/a-man-receiving-a-delivery-9460730/",
+    "credit": "Mike Jones / Pexels",
+    "source_sha256": "5937c4697046db6fdbcb543325d5b77153e0f6483d3c0e1506a82ff09ff1f9c1",
+    "preview_sha256": "ded131590789e8b8a947bdbac7e887a6ee5efbee5e323e079a5cf7b4abc38e43",
+    "duration_seconds": 10.01,
+    "frames": 240,
+    "preview": "assets/pexels_9460730.mp4",
+    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
+  },
+  {
+    "id": "pexels_8811277",
+    "source": "https://www.pexels.com/video/a-man-kneeling-on-the-floor-while-giving-a-gift-to-her-friends-8811277/",
+    "credit": "Yan Krukau / Pexels",
+    "source_sha256": "dbb2b456631e5a0d59d467570c601163555c5491f7a73af23d088159d4080dcc",
+    "preview_sha256": "f12f8098b70ab9f4c96f3d8acb117d401326c0631540b47a08ed0851c756922e",
+    "duration_seconds": 27.2,
+    "frames": 680,
+    "preview": "assets/pexels_8811277.mp4",
+    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
+  },
+  {
+    "id": "user_gift_745a9f23",
+    "source": "user supplied in this workspace",
+    "credit": "user supplied",
+    "source_sha256": "b39a06c5ee3dada2108b1688e54df67a35a0779d5f91677835490c1ea7b1d704",
+    "preview_sha256": "0feef11fdcf5b7dbf4e290ae4c6b59ead6312d69b93e767b675ddbf487b4067a",
+    "duration_seconds": 8.0,
+    "frames": 192,
+    "preview": "assets/user_gift_745a9f23.mp4",
+    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
+  },
+  {
+    "id": "droid_100_ep_000",
+    "source": "https://huggingface.co/datasets/lerobot/droid_100",
+    "credit": "DROID authors; LeRobot dataset conversion",
+    "source_sha256": "2e845a8f755e22bf6ea638e362cf7ff22b073b31d31a30f5696a0be0bee8b5ea",
+    "preview_sha256": "0a55c178cf4994ef2e1d1597a7efaa54c14dee71bc64a2be0ecbc5e758e6ac63",
+    "duration_seconds": 11.066666666666666,
+    "frames": 166,
+    "preview": "assets/droid_100_ep_000.mp4",
+    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
+  },
+  {
+    "id": "droid_100_ep_001",
+    "source": "https://huggingface.co/datasets/lerobot/droid_100",
+    "credit": "DROID authors; LeRobot dataset conversion",
+    "source_sha256": "98dbf865535b1582230e0bbcae069e2b26da325b397e1fe8183910feb3344aa2",
+    "preview_sha256": "18815ca10a49afd28c5891a7fda70597b0578a7a807305946438d5fdfcd7b735",
+    "duration_seconds": 15.866666666666667,
+    "frames": 238,
+    "preview": "assets/droid_100_ep_001.mp4",
+    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
+  },
+  {
+    "id": "droid_100_ep_006",
+    "source": "https://huggingface.co/datasets/lerobot/droid_100",
+    "credit": "DROID authors; LeRobot dataset conversion",
+    "source_sha256": "cccf498087750167b5f9572631963939e9f4c4c1c85b2768356835b84f9ab9b1",
+    "preview_sha256": "0225f2915ce4e736ad06ec56dfe15453e0431e49baefbb94ebdd79e4078c2f5b",
+    "duration_seconds": 12.066666666666666,
+    "frames": 181,
+    "preview": "assets/droid_100_ep_006.mp4",
+    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
+  }
+]
