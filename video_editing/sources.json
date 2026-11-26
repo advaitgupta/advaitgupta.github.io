@@ -1,255 +1,205 @@
 [
   {
-    "id": "charades_0MK2C",
-    "source": "https://github.com/gsig/charades-algorithms",
-    "credit": "Charades dataset authors and participants",
-    "source_sha256": "e6beda16c0578cc6589383752f506478fd60e5a823260ea2af1c4917b992f974",
-    "preview_sha256": "378f4746899f9334b081bb371ff248e6f7eea5fd50b5e9eb62d63718c577b9e2",
-    "duration_seconds": 9.075733333333334,
-    "frames": 272,
-    "preview": "assets/charades_0MK2C.mp4",
-    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
+    "id": "pexels_5745614",
+    "title": "Gift reveal, handover and embrace",
+    "media_type": "live_action",
+    "source": "https://www.pexels.com/video/gift-giving-on-christmas-5745614/",
+    "credit": "Nicole Michalou",
+    "source_sha256": "15c317c0318bb4d220798e2044a75c66618689f4e578db6874244a99d0f78b20",
+    "preview_sha256": "d71f72c537db3ca26c13736ec55042b04c8f19bae8b07296cd0d3dac71135f19",
+    "preview": "assets/pexels_5745614.mp4",
+    "duration_seconds": 18.56,
+    "frames": 464,
+    "source_only": true,
+    "review": {
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "15c317c0318bb4d220798e2044a75c66618689f4e578db6874244a99d0f78b20",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "2586949841ab22697ac35f536e5b5dacc02b6f0321d3faa8f0e6e075b34c81e2",
+        "70e5613abbd0d3c0b6ef667070ac334b71130594146828bcc0571ddb9d51cdba",
+        "48fad498397eb58a47da363d4854395954e612ce2e2f24a4e5b9b94a862436ab",
+        "a23804bc066506b1cd1a514960f7e66adfd0f933a2590bc2b9bd49715c56876b",
+        "559c70fcae090dd5aab7f51094a40179af9486c7b1f4a528f8827ce1af22dd18",
+        "687909b3df8476cac2cdfb2e639c8317fdadae15f55c6daf382ae7c4085797b6",
+        "fdd86acf2b5ad5864e7f379ceff6cd4ca8a8b8b99646da16513eca29e5f19404",
+        "d6e133ae7a4099caa0117450781ae7244d6ccb0d2f6f841f4ae4b8301c3022e3",
+        "f9341d6244438bd5655c43fbdbfd5b07baa330eebc8b35689b73d36db79e38c7",
+        "b3439be9282d9b30167aa6495b6bbf35c9f3bf6c65a5974f10420cc8650c9217",
+        "aed9adfaacc78b3c7b0a172b221dd3d76f49ec298d017d4f8cfda4bf5dfb1b4c",
+        "b21c6eaffb1ba411b1f558fa0948c9f87b07c08b5769dde85a8aebaed2a28d12",
+        "467868b2e87c37aac7163fc0c0c2566cef65b66a421e9a74bc91b9aa5f4c8da4",
+        "834a910d8b5059519e9eecfc14ebaf148113b32bc4ff2c11e61bcc39739f680d",
+        "88660f79eb35b9b159d59d3f38e43a274869e9f9d032c3e9868b73a4efe538c1",
+        "d3ef48c0d86d664edf54ccfcd224cec543d43888f34ad918d51b2b98192db7bd",
+        "410b88fa4b73a762e4b8e55e317e44f58226ab5280242b34227d31a66fbf21b5",
+        "18fde6fd3cdabf1a74f971d342e810aead27cceea86d39a71748651547a79e2e",
+        "145fdc8acea25927e25150a4c28de2ac0b808f4662960f3a43cc2dda089b1796",
+        "e64f2ea167f6d08da19212a1751dbab46383e1c4b641f15099ff062b45e4f547",
+        "723295ff98db03c81aa40de6d6c707a3495d4395b9809f107707823d4acc2711",
+        "def04499ca14383c63ca6068e961cefa926c9c55b6e08bd1e6864885305b6cd8",
+        "ccd06c47f8b963edc89a8750bc9d3a8a79c13222d647823622d0658304d3ba54",
+        "a8073e4877243d7bf7749ffd18a3c5a526e89d7d1647e9614fe79ba26fdb605b"
+      ],
+      "contact_sheet_sha256": "9eb79929bb0ab397251ec071c3c0a8792637fb6bb8f5126b1f3b663b4b1e4e19",
+      "selection_uses_our_model_success": false,
+      "approved": true,
+      "title": "Gift reveal, handover and embrace",
+      "notes": "Warm professional lighting, moving faces and hands, connected object transfer and reaction. Two-person source, not the requested three-person story itself. Times are coarse sampled-frame intervals, not precise event boundaries.",
+      "temporal_annotation_precision": "coarse intervals from sampled actual frames; no exact-boundary claim",
+      "reviewed_model_edit_outputs": false,
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true,
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            2.4
+          ],
+          "observed": "The man brings the large wrapped box from behind his body to the front."
+        },
+        {
+          "seconds": [
+            2.4,
+            4.84
+          ],
+          "observed": "A smaller box is visible above the large box; the woman reacts with hands near her face and reaches toward the gifts."
+        },
+        {
+          "seconds": [
+            4.84,
+            7.24
+          ],
+          "observed": "The woman receives the stacked gifts; the man releases them."
+        },
+        {
+          "seconds": [
+            8.04,
+            16.12
+          ],
+          "observed": "The woman reaches toward the man and they embrace while she continues holding the gifts."
+        },
+        {
+          "seconds": [
+            16.92,
+            18.52
+          ],
+          "observed": "They separate; the woman continues holding and looking at the gifts."
+        }
+      ],
+      "tracked_entities": [
+        "man in tan jacket",
+        "woman in red dress",
+        "large white patterned gift box with red ribbon",
+        "small beige gift box"
+      ]
+    },
+    "generation": null
   },
   {
-    "id": "charades_Z5JZD",
-    "source": "https://github.com/gsig/charades-algorithms",
-    "credit": "Charades dataset authors and participants",
-    "source_sha256": "fd9b34b2334e9eaab453f3d4bab5d89077b1989e9a580e4c7e0f34ffd83c3af6",
-    "preview_sha256": "5924de04fdef7c94d3f09a8cd610b87193f0e0a79545e20c07db6b6669b96b4d",
-    "duration_seconds": 27.21659171756494,
-    "frames": 811,
-    "preview": "assets/charades_Z5JZD.mp4",
-    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
-  },
-  {
-    "id": "charades_88TGX",
-    "source": "https://github.com/gsig/charades-algorithms",
-    "credit": "Charades dataset authors and participants",
-    "source_sha256": "0cbe97caa019840a3ed1d1d536414c47f5288e470fe338e9798bb3a56bc961c5",
-    "preview_sha256": "9864511a0cce934e2aa94b2e8762337a09c64c3b8eeeec36719b178b71a2856d",
-    "duration_seconds": 31.166666666666668,
-    "frames": 935,
-    "preview": "assets/charades_88TGX.mp4",
-    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
-  },
-  {
-    "id": "charades_FPFFN",
-    "source": "https://github.com/gsig/charades-algorithms",
-    "credit": "Charades dataset authors and participants",
-    "source_sha256": "49829e56fbaf067bbb7206ad82cf1b1bb47db1e1d8a7c12067cd9cb40eaef413",
-    "preview_sha256": "3127ccdf05836b0ca056189307485a26a7c3f662d94b1c623da0042259087a48",
-    "duration_seconds": 18.279635630005505,
-    "frames": 299,
-    "preview": "assets/charades_FPFFN.mp4",
-    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
-  },
-  {
-    "id": "charades_V2C4I",
-    "source": "https://github.com/gsig/charades-algorithms",
-    "credit": "Charades dataset authors and participants",
-    "source_sha256": "0c51003fa6580c1698b8eee7dca7d204e70dbaa668c7d7178cacd4f1d34a9885",
-    "preview_sha256": "e549dd53e719f6f8d6a646157361834b3e1f663643e692d8cc9e4934e83df4a4",
-    "duration_seconds": 27.88791523673075,
-    "frames": 837,
-    "preview": "assets/charades_V2C4I.mp4",
-    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
-  },
-  {
-    "id": "charades_IEZFM",
-    "source": "https://github.com/gsig/charades-algorithms",
-    "credit": "Charades dataset authors and participants",
-    "source_sha256": "57d5b8b6c7bb879f4ac396ae427fbacb330fdcf766709930fcdfbd226ff1b3c0",
-    "preview_sha256": "93c975430a5b96e93ff76dd3507c054d6f58288c9c72c0f37fcc39444aab700d",
-    "duration_seconds": 29.96685082872928,
-    "frames": 452,
-    "preview": "assets/charades_IEZFM.mp4",
-    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
-  },
-  {
-    "id": "pexels_4834901",
-    "source": "https://www.pexels.com/video/footage-of-a-pedestrian-crossing-in-the-city-4834901/",
-    "credit": "GRace Wu / Pexels",
-    "source_sha256": "692ee503ed9e734e1bcacf0650937df7d32a412bb5341515fccfd0757dc691a9",
-    "preview_sha256": "df8b137cfbc1f247dacfe81ffcf646324776e1b237e0fa432b982c5c7270329e",
-    "duration_seconds": 21.2212,
-    "frames": 636,
-    "preview": "assets/pexels_4834901.mp4",
-    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
-  },
-  {
-    "id": "pexels_5275553",
-    "source": "https://www.pexels.com/video/a-man-dribbling-and-passing-the-ball-5275553/",
-    "credit": "cottonbro studio / Pexels",
-    "source_sha256": "d2500b04e9ad19f7b0d662552e5b26be548e4304a4b9f89dc8d0e0c723a1dbac",
-    "preview_sha256": "710f4468d667273c4c54e1b477e76ed7ad07617486d7b480bef2428147c84fe9",
-    "duration_seconds": 13.72,
-    "frames": 343,
-    "preview": "assets/pexels_5275553.mp4",
-    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
-  },
-  {
-    "id": "pexels_9460730",
-    "source": "https://www.pexels.com/video/a-man-receiving-a-delivery-9460730/",
-    "credit": "Mike Jones / Pexels",
-    "source_sha256": "5937c4697046db6fdbcb543325d5b77153e0f6483d3c0e1506a82ff09ff1f9c1",
-    "preview_sha256": "ded131590789e8b8a947bdbac7e887a6ee5efbee5e323e079a5cf7b4abc38e43",
-    "duration_seconds": 10.01,
-    "frames": 240,
-    "preview": "assets/pexels_9460730.mp4",
-    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
-  },
-  {
-    "id": "pexels_8811277",
-    "source": "https://www.pexels.com/video/a-man-kneeling-on-the-floor-while-giving-a-gift-to-her-friends-8811277/",
-    "credit": "Yan Krukau / Pexels",
-    "source_sha256": "dbb2b456631e5a0d59d467570c601163555c5491f7a73af23d088159d4080dcc",
-    "preview_sha256": "f12f8098b70ab9f4c96f3d8acb117d401326c0631540b47a08ed0851c756922e",
-    "duration_seconds": 27.2,
-    "frames": 680,
-    "preview": "assets/pexels_8811277.mp4",
-    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
-  },
-  {
-    "id": "user_gift_745a9f23",
-    "source": "user supplied in this workspace",
-    "credit": "user supplied",
-    "source_sha256": "b39a06c5ee3dada2108b1688e54df67a35a0779d5f91677835490c1ea7b1d704",
-    "preview_sha256": "0feef11fdcf5b7dbf4e290ae4c6b59ead6312d69b93e767b675ddbf487b4067a",
-    "duration_seconds": 8.0,
-    "frames": 192,
-    "preview": "assets/user_gift_745a9f23.mp4",
-    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
-  },
-  {
-    "id": "droid_100_ep_000",
-    "source": "https://huggingface.co/datasets/lerobot/droid_100",
-    "credit": "DROID authors; LeRobot dataset conversion",
-    "source_sha256": "2e845a8f755e22bf6ea638e362cf7ff22b073b31d31a30f5696a0be0bee8b5ea",
-    "preview_sha256": "0a55c178cf4994ef2e1d1597a7efaa54c14dee71bc64a2be0ecbc5e758e6ac63",
-    "duration_seconds": 11.066666666666666,
-    "frames": 166,
-    "preview": "assets/droid_100_ep_000.mp4",
-    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
-  },
-  {
-    "id": "droid_100_ep_001",
-    "source": "https://huggingface.co/datasets/lerobot/droid_100",
-    "credit": "DROID authors; LeRobot dataset conversion",
-    "source_sha256": "98dbf865535b1582230e0bbcae069e2b26da325b397e1fe8183910feb3344aa2",
-    "preview_sha256": "18815ca10a49afd28c5891a7fda70597b0578a7a807305946438d5fdfcd7b735",
-    "duration_seconds": 15.866666666666667,
-    "frames": 238,
-    "preview": "assets/droid_100_ep_001.mp4",
-    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
-  },
-  {
-    "id": "droid_100_ep_006",
-    "source": "https://huggingface.co/datasets/lerobot/droid_100",
-    "credit": "DROID authors; LeRobot dataset conversion",
-    "source_sha256": "cccf498087750167b5f9572631963939e9f4c4c1c85b2768356835b84f9ab9b1",
-    "preview_sha256": "0225f2915ce4e736ad06ec56dfe15453e0431e49baefbb94ebdd79e4078c2f5b",
-    "duration_seconds": 12.066666666666666,
-    "frames": 181,
-    "preview": "assets/droid_100_ep_006.mp4",
-    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
-  },
-  {
-    "id": "pexels_6136370",
-    "source": "https://www.pexels.com/video/person-assembling-furniture-6136370/",
-    "credit": "Martina Tom\u0161i\u010d / Pexels",
-    "source_sha256": "745d8add319a2a5ebc4f76258eb0d71ab7d66ff59847fe73fdf088f142a8e89a",
-    "preview_sha256": "390fc3cc2e14fa77eb817ade4f0a48d89c91bb392ffe1e28303eaea3fb025703",
-    "duration_seconds": 13.046366666666668,
-    "frames": 391,
-    "preview": "assets/pexels_6136370.mp4",
-    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
-  },
-  {
-    "id": "pexels_40801688",
-    "source": "https://www.pexels.com/video/cooking-vegetables-with-sauce-in-frying-pan-40801688/",
-    "credit": "Kuiyibo Campos / Pexels",
-    "source_sha256": "e0245f126283f1d77b67a844d188e43c72de9884fec7ef7795d119fab1238872",
-    "preview_sha256": "a6369300adf0a75f71ba3660370d2cdd8d73e40d489773b675e8363648812d95",
-    "duration_seconds": 12.445766666666668,
-    "frames": 373,
-    "preview": "assets/pexels_40801688.mp4",
-    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
-  },
-  {
-    "id": "perception_video_10993",
-    "source": "https://github.com/google-deepmind/perception_test",
-    "credit": "Perception Test authors and contributors / Google DeepMind",
-    "source_sha256": "9ccfbf39dade7e6108b610e37eb7d478a3b5ad5463d169dfd3ad69dbbfd1921b",
-    "preview_sha256": "850b52fbdd4fbd03b250031bd96be2294fbd6d4c141d6b39c08ed81802abbc1e",
-    "duration_seconds": 33.707106187516885,
-    "frames": 998,
-    "preview": "assets/perception_video_10993.mp4",
-    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
-  },
-  {
-    "id": "perception_video_1100",
-    "source": "https://github.com/google-deepmind/perception_test",
-    "credit": "Perception Test authors and contributors / Google DeepMind",
-    "source_sha256": "657918b5be1c4225d03e7e976395a867f005bd6455cd9fa7f6537c41228abe6d",
-    "preview_sha256": "5c6bba273436a2443a565352881744b77283718104b4b4c11c2748621270a06b",
-    "duration_seconds": 12.694076097821018,
-    "frames": 381,
-    "preview": "assets/perception_video_1100.mp4",
-    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
-  },
-  {
-    "id": "perception_video_11278",
-    "source": "https://github.com/google-deepmind/perception_test",
-    "credit": "Perception Test authors and contributors / Google DeepMind",
-    "source_sha256": "b6b9712bcce38b23db0560706b222069e15e3ba399a2680d8b81924afbefc048",
-    "preview_sha256": "d21c31a57f295b1f0a606221d7e8f0cec7e2d74b153168730b9fd3f192be9818",
-    "duration_seconds": 22.79892476686689,
-    "frames": 687,
-    "preview": "assets/perception_video_11278.mp4",
-    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
-  },
-  {
-    "id": "perception_video_1182",
-    "source": "https://github.com/google-deepmind/perception_test",
-    "credit": "Perception Test authors and contributors / Google DeepMind",
-    "source_sha256": "c0da84dc718b8845e1616045f32d7b128b7e18048c5cb5b5af95588fb448163a",
-    "preview_sha256": "d642bdeb78ed46d4583231c62a11906d72b0567230d93286ee6fbfda13dff0e0",
-    "duration_seconds": 18.140053372968953,
-    "frames": 537,
-    "preview": "assets/perception_video_1182.mp4",
-    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
-  },
-  {
-    "id": "perception_video_1274",
-    "source": "https://github.com/google-deepmind/perception_test",
-    "credit": "Perception Test authors and contributors / Google DeepMind",
-    "source_sha256": "de3109392a24713c235b5451a659c82aea0f6f7b41a1de17743442a80e4448d9",
-    "preview_sha256": "e936b58425cf71552ffe5403fd362580e357a574c68a07100466699e38262113",
-    "duration_seconds": 22.013629075360768,
-    "frames": 659,
-    "preview": "assets/perception_video_1274.mp4",
-    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
-  },
-  {
-    "id": "perception_video_2383",
-    "source": "https://github.com/google-deepmind/perception_test",
-    "credit": "Perception Test authors and contributors / Google DeepMind",
-    "source_sha256": "6d35bbe1784b42f012da328937c9440b2badf5414fb32894d49645a3de78000a",
-    "preview_sha256": "a8fb78fc075d2f37b801981556b970301d27e8996a842882c3e28958e9eda4b7",
-    "duration_seconds": 23.9379411373019,
-    "frames": 719,
-    "preview": "assets/perception_video_2383.mp4",
-    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
-  },
-  {
-    "id": "perception_video_2473",
-    "source": "https://github.com/google-deepmind/perception_test",
-    "credit": "Perception Test authors and contributors / Google DeepMind",
-    "source_sha256": "f2387e34e7950f4dc68cf17654c5e22374bfbedd05ea1606440c532e05db446b",
-    "preview_sha256": "2d96404b414345a411f694be418cae58edc24e7c088392d8f4c7127ff11788bc",
-    "duration_seconds": 24.754289521905715,
-    "frames": 743,
-    "preview": "assets/perception_video_2473.mp4",
-    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
+    "id": "pexels_8922362",
+    "title": "Waiter arrives, serves the table and leaves",
+    "media_type": "live_action",
+    "source": "https://www.pexels.com/video/a-waiter-serving-his-guests-8922362/",
+    "credit": "Ron Lach",
+    "source_sha256": "57140759f21867741030e672bb5b017e52170d4572c5cf607b79a78fbc10e0fb",
+    "preview_sha256": "3dee401c02ce115121ee4e52b3d3baf6241567058e9d2bf775031fedcfdf469d",
+    "preview": "assets/pexels_8922362.mp4",
+    "duration_seconds": 34.16,
+    "frames": 854,
+    "source_only": true,
+    "review": {
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "57140759f21867741030e672bb5b017e52170d4572c5cf607b79a78fbc10e0fb",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "4e0dc46caac3cab9d085b250a06d264d3439d92d6a41b5be5ff903cf457fe968",
+        "4d0733015b9f436f1548f736183d159ed8cd443eade05f1a80215acedce69439",
+        "e6c0dd2939ffa33b6250bcb2c03af49a27035278c3a354f5a5b89de1137a86ee",
+        "1623c8008cf4e86c0ada918c6494ba1140415c78f20895803ed1ca2e0ec0a8d0",
+        "33f3e9fe60940ce45781fbc1b9b821b48b9e431dd8f94cb134782b2628b83d82",
+        "b4ffb58cfffab746c3f9b980fe762c181d4333d83f9cc4a57f59f87aaaca5661",
+        "3bea70d327d05d3d84120871967a41f7e389430d97ca22d0538341a217e75e5d",
+        "3fe29d7a91012d24cfb0308b8219b94c1acc1f436bf3bbbb4e1b1396ad47f05e",
+        "ccb46d9b99a229db3c59862b97f363f23247237a03c76ba621b385ffe30ffbb3",
+        "edbab3acb4b9ba4d649046fbbdc1771b336a83d8b2267da8670e15324e5f407b",
+        "18420ca9ba8f721edafedb1bc06eb1acf8edaf6581a82b652cc8ef24d143477c",
+        "aa69599a2a25ae731ad6ef905cd06f45711bb8bdc5c2248623a3feb5415110cd",
+        "5e7a6f81a82b55e29b726df06f3d812d0d01cbc9f059a9263bd0180ee30f1c80",
+        "444bf181fc942368e4e1b551d24d7c6e06fb5c99d8872901ed4ba31554c7822c",
+        "408460fb93b4222fa610f64b07cce6e01ee3b307a1a25b6087c9a3f72fcada24",
+        "9c2948da1fd9ee755ee14dfe1cd83ab79cf66fd835d8d6ab82f543e0636e348a",
+        "c32d2449a02adaed53813a8466d4af988879328873f806a7607ddf74dacbde6c",
+        "e41836730072ea2dbc61f6de21e623b549ff30a2f99b2fc976ab2c3dd59be00f",
+        "9724c482a423b9a33e3cb61348e3490a2c7a0a96a7331c5d253699cc13b7e3c4",
+        "a5999dc10c36bf10757c82cec925c37bdcec2b7d79b57ee00bc9c721148640a1",
+        "7268d772c24d9565057b94a7aadc94c8218176e170830b56732734cc80009156",
+        "0a47d9231baedbea16929ef3e880ae517a3d1faaeaadd0baedc5ce44d7ed16a8",
+        "baab4c20eb67f06815593cec049bd1e4bb9a6a3d7548baf7b0f04e645f4496c2",
+        "1769c1b90981e7afdffc8dba5dd54229ce672ee4f4492ab4e491c9eb3b7c16b1"
+      ],
+      "contact_sheet_sha256": "80ed91fa0051b0fa9c56059fb12b57f517657b4b83de2722d71b8beaa2088e58",
+      "selection_uses_our_model_success": false,
+      "approved": true,
+      "title": "Waiter arrives, serves the table and leaves",
+      "notes": "Polished live-action interior, moving camera, several people and successive interactions. Glass contact is partially occluded in places; do not label exact contact frames from these samples. The source lasts 34 seconds at native speed.",
+      "temporal_annotation_precision": "coarse intervals from sampled actual frames; no exact-boundary claim",
+      "reviewed_model_edit_outputs": false,
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true,
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            5.92
+          ],
+          "observed": "The waiter walks beside the table carrying a tray of stemmed glasses; the camera follows him toward the seated group."
+        },
+        {
+          "seconds": [
+            7.4,
+            11.88
+          ],
+          "observed": "He lowers a stemmed glass toward the place in front of the woman in black; she looks down and reacts."
+        },
+        {
+          "seconds": [
+            13.36,
+            17.8
+          ],
+          "observed": "The waiter moves around the table while the guests continue talking and gesturing."
+        },
+        {
+          "seconds": [
+            19.28,
+            23.72
+          ],
+          "observed": "He reaches down at the place beside the woman in white blazer with the tray still supported in his other hand."
+        },
+        {
+          "seconds": [
+            25.2,
+            34.12
+          ],
+          "observed": "The waiter moves away to the right; the seated group continues their conversation and gestures."
+        }
+      ],
+      "tracked_entities": [
+        "waiter in dark suit and bow tie",
+        "woman in black dress",
+        "woman in white blazer",
+        "blonde woman in white blouse",
+        "man in dark suit in foreground",
+        "tray with stemmed glasses",
+        "dining table"
+      ]
+    },
+    "generation": null
   }
 ]
