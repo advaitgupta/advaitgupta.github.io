@@ -152,5 +152,104 @@
     "frames": 181,
     "preview": "assets/droid_100_ep_006.mp4",
     "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
+  },
+  {
+    "id": "pexels_6136370",
+    "source": "https://www.pexels.com/video/person-assembling-furniture-6136370/",
+    "credit": "Martina Tom\u0161i\u010d / Pexels",
+    "source_sha256": "745d8add319a2a5ebc4f76258eb0d71ab7d66ff59847fe73fdf088f142a8e89a",
+    "preview_sha256": "390fc3cc2e14fa77eb817ade4f0a48d89c91bb392ffe1e28303eaea3fb025703",
+    "duration_seconds": 13.046366666666668,
+    "frames": 391,
+    "preview": "assets/pexels_6136370.mp4",
+    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
+  },
+  {
+    "id": "pexels_40801688",
+    "source": "https://www.pexels.com/video/cooking-vegetables-with-sauce-in-frying-pan-40801688/",
+    "credit": "Kuiyibo Campos / Pexels",
+    "source_sha256": "e0245f126283f1d77b67a844d188e43c72de9884fec7ef7795d119fab1238872",
+    "preview_sha256": "a6369300adf0a75f71ba3660370d2cdd8d73e40d489773b675e8363648812d95",
+    "duration_seconds": 12.445766666666668,
+    "frames": 373,
+    "preview": "assets/pexels_40801688.mp4",
+    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
+  },
+  {
+    "id": "perception_video_10993",
+    "source": "https://github.com/google-deepmind/perception_test",
+    "credit": "Perception Test authors and contributors / Google DeepMind",
+    "source_sha256": "9ccfbf39dade7e6108b610e37eb7d478a3b5ad5463d169dfd3ad69dbbfd1921b",
+    "preview_sha256": "850b52fbdd4fbd03b250031bd96be2294fbd6d4c141d6b39c08ed81802abbc1e",
+    "duration_seconds": 33.707106187516885,
+    "frames": 998,
+    "preview": "assets/perception_video_10993.mp4",
+    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
+  },
+  {
+    "id": "perception_video_1100",
+    "source": "https://github.com/google-deepmind/perception_test",
+    "credit": "Perception Test authors and contributors / Google DeepMind",
+    "source_sha256": "657918b5be1c4225d03e7e976395a867f005bd6455cd9fa7f6537c41228abe6d",
+    "preview_sha256": "5c6bba273436a2443a565352881744b77283718104b4b4c11c2748621270a06b",
+    "duration_seconds": 12.694076097821018,
+    "frames": 381,
+    "preview": "assets/perception_video_1100.mp4",
+    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
+  },
+  {
+    "id": "perception_video_11278",
+    "source": "https://github.com/google-deepmind/perception_test",
+    "credit": "Perception Test authors and contributors / Google DeepMind",
+    "source_sha256": "b6b9712bcce38b23db0560706b222069e15e3ba399a2680d8b81924afbefc048",
+    "preview_sha256": "d21c31a57f295b1f0a606221d7e8f0cec7e2d74b153168730b9fd3f192be9818",
+    "duration_seconds": 22.79892476686689,
+    "frames": 687,
+    "preview": "assets/perception_video_11278.mp4",
+    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
+  },
+  {
+    "id": "perception_video_1182",
+    "source": "https://github.com/google-deepmind/perception_test",
+    "credit": "Perception Test authors and contributors / Google DeepMind",
+    "source_sha256": "c0da84dc718b8845e1616045f32d7b128b7e18048c5cb5b5af95588fb448163a",
+    "preview_sha256": "d642bdeb78ed46d4583231c62a11906d72b0567230d93286ee6fbfda13dff0e0",
+    "duration_seconds": 18.140053372968953,
+    "frames": 537,
+    "preview": "assets/perception_video_1182.mp4",
+    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
+  },
+  {
+    "id": "perception_video_1274",
+    "source": "https://github.com/google-deepmind/perception_test",
+    "credit": "Perception Test authors and contributors / Google DeepMind",
+    "source_sha256": "de3109392a24713c235b5451a659c82aea0f6f7b41a1de17743442a80e4448d9",
+    "preview_sha256": "e936b58425cf71552ffe5403fd362580e357a574c68a07100466699e38262113",
+    "duration_seconds": 22.013629075360768,
+    "frames": 659,
+    "preview": "assets/perception_video_1274.mp4",
+    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
+  },
+  {
+    "id": "perception_video_2383",
+    "source": "https://github.com/google-deepmind/perception_test",
+    "credit": "Perception Test authors and contributors / Google DeepMind",
+    "source_sha256": "6d35bbe1784b42f012da328937c9440b2badf5414fb32894d49645a3de78000a",
+    "preview_sha256": "a8fb78fc075d2f37b801981556b970301d27e8996a842882c3e28958e9eda4b7",
+    "duration_seconds": 23.9379411373019,
+    "frames": 719,
+    "preview": "assets/perception_video_2383.mp4",
+    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
+  },
+  {
+    "id": "perception_video_2473",
+    "source": "https://github.com/google-deepmind/perception_test",
+    "credit": "Perception Test authors and contributors / Google DeepMind",
+    "source_sha256": "f2387e34e7950f4dc68cf17654c5e22374bfbedd05ea1606440c532e05db446b",
+    "preview_sha256": "2d96404b414345a411f694be418cae58edc24e7c088392d8f4c7127ff11788bc",
+    "duration_seconds": 24.754289521905715,
+    "frames": 743,
+    "preview": "assets/perception_video_2473.mp4",
+    "description": "Complete source clip, resized and re-encoded for web playback at native speed; not a model-edited result."
   }
 ]
