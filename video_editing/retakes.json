@@ -7,7 +7,14 @@
     "method": "Text-to-video",
     "status": "pending",
     "observation": "",
-    "video": null
+    "video": null,
+    "expected_actions": {
+      "cast": "A woman in burgundy walks up with one gold box and a red ribbon. Navy is the recipient. Green is a separate observer.",
+      "handoff": "The same box moves from the woman directly into both hands of navy. Green never touches or supports it.",
+      "release": "The woman visibly releases the box. Navy alone holds it through the ending.",
+      "reaction": "Green remains empty-handed, watches the exchange and folds his arms after the gift is received.",
+      "continuity": "One continuous shot keeps identities, hand support and the single gift consistent."
+    }
   },
   {
     "id": "ltx23_gift_exchange_s91502",
@@ -17,7 +24,14 @@
     "method": "Text-to-video",
     "status": "pending",
     "observation": "",
-    "video": null
+    "video": null,
+    "expected_actions": {
+      "cast": "A woman in burgundy walks up with one gold box and a red ribbon. Navy is the recipient. Green is a separate observer.",
+      "handoff": "The same box moves from the woman directly into both hands of navy. Green never touches or supports it.",
+      "release": "The woman visibly releases the box. Navy alone holds it through the ending.",
+      "reaction": "Green remains empty-handed, watches the exchange and folds his arms after the gift is received.",
+      "continuity": "One continuous shot keeps identities, hand support and the single gift consistent."
+    }
   },
   {
     "id": "ltx23_gift_exchange_s91503",
@@ -27,7 +41,14 @@
     "method": "Text-to-video",
     "status": "pending",
     "observation": "",
-    "video": null
+    "video": null,
+    "expected_actions": {
+      "cast": "A woman in burgundy walks up with one gold box and a red ribbon. Navy is the recipient. Green is a separate observer.",
+      "handoff": "The same box moves from the woman directly into both hands of navy. Green never touches or supports it.",
+      "release": "The woman visibly releases the box. Navy alone holds it through the ending.",
+      "reaction": "Green remains empty-handed, watches the exchange and folds his arms after the gift is received.",
+      "continuity": "One continuous shot keeps identities, hand support and the single gift consistent."
+    }
   },
   {
     "id": "ltx23_robot_box_inspection_s91504",
@@ -37,7 +58,15 @@
     "method": "Text-to-video",
     "status": "pending",
     "observation": "",
-    "video": null
+    "video": null,
+    "expected_actions": {
+      "cast": "One red-shirted worker and an orange arm handle the same single white carton.",
+      "set_down": "The robot places the carton on the table and opens the gripper after support is established.",
+      "inspection": "The technician visibly turns the carton on the table to inspect its side.",
+      "approval": "The technician gives a clear thumbs-up after inspecting it and before the arm lifts it.",
+      "ending": "The gripper picks up the same carton and the arm pivots toward the shelf.",
+      "continuity": "The white carton, gripper and worker remain traceable through the single wide shot."
+    }
   },
   {
     "id": "ltx23_photo_studio_s91504",
@@ -47,7 +76,15 @@
     "method": "Text-to-video",
     "status": "pending",
     "observation": "",
-    "video": null
+    "video": null,
+    "expected_actions": {
+      "cast": "The seated burgundy-clad model, photographer and blue-shirted assistant remain distinct.",
+      "cue": "The photographer lowers the camera and gestures toward the window before the panel is put away.",
+      "panel": "The assistant moves the diffusion panel away and rests it against the wall.",
+      "lighting": "A brighter, harder patch reaches the seated model as she turns toward the changed light.",
+      "ending": "The photographer raises the camera for the next portrait, lowers it and visibly shows its screen to the model.",
+      "continuity": "The studio, people and panel position remain consistent throughout the continuous shot."
+    }
   },
   {
     "id": "ltx23_platform_assistance_s91504",
@@ -57,7 +94,14 @@
     "method": "Text-to-video",
     "status": "pending",
     "observation": "",
-    "video": null
+    "video": null,
+    "expected_actions": {
+      "cast": "An older woman in teal has one brown suitcase, a uniformed attendant is at the open train door, and a younger traveler has a red backpack.",
+      "handover": "The attendant takes the same brown case from the older woman.",
+      "placement": "The attendant puts that case on the train floor inside the doorway.",
+      "boarding": "The woman boards empty-handed using the handrail. The younger traveler waits and then boards with the red backpack.",
+      "continuity": "The train stays still with the door open. The visible case and the travelers do not duplicate through the continuous shot."
+    }
   },
   {
     "id": "ltx23_workshop_tool_s91504",
@@ -67,7 +111,15 @@
     "method": "Text-to-video",
     "status": "pending",
     "observation": "",
-    "video": null
+    "video": null,
+    "expected_actions": {
+      "cast": "The red-shirted mechanic and apprentice in a blue apron are the two people performing the tool exchange. The bicycle stays on the stand.",
+      "case": "The apprentice arrives carrying the closed case, sets it on the bench and opens it there.",
+      "tool": "The mechanic takes one wrench from the open case and uses it at the handlebar.",
+      "return": "The mechanic gives the same wrench back to the apprentice.",
+      "ending": "The apprentice puts the wrench back and closes the case.",
+      "continuity": "The same tool and case remain identifiable throughout the continuous shot."
+    }
   },
   {
     "id": "ltx23_gift_exchange_s91505",
@@ -77,7 +129,14 @@
     "method": "Video generation guided by three reference images",
     "status": "pending",
     "observation": "",
-    "video": null
+    "video": null,
+    "expected_actions": {
+      "cast": "A woman in burgundy walks up with one gold box and a red ribbon. Navy is the recipient. Green is a separate observer.",
+      "handoff": "The same box moves from the woman directly into both hands of navy. Green never touches or supports it.",
+      "release": "The woman visibly releases the box. Navy alone holds it through the ending.",
+      "reaction": "Green remains empty-handed, watches the exchange and folds his arms after the gift is received.",
+      "continuity": "One continuous shot keeps identities, hand support and the single gift consistent."
+    }
   },
   {
     "id": "ltx23_gift_exchange_s91506",
@@ -87,7 +146,14 @@
     "method": "Video generation guided by three reference images",
     "status": "pending",
     "observation": "",
-    "video": null
+    "video": null,
+    "expected_actions": {
+      "cast": "A woman in burgundy walks up with one gold box and a red ribbon. Navy is the recipient. Green is a separate observer.",
+      "handoff": "The same box moves from the woman directly into both hands of navy. Green never touches or supports it.",
+      "release": "The woman visibly releases the box. Navy alone holds it through the ending.",
+      "reaction": "Green remains empty-handed, watches the exchange and folds his arms after the gift is received.",
+      "continuity": "One continuous shot keeps identities, hand support and the single gift consistent."
+    }
   },
   {
     "id": "ltx23_robot_box_inspection_s91508",
@@ -95,9 +161,28 @@
     "seed": 91508,
     "generation_prompt": "One continuous sixteen-second polished live-action film shot with natural real-time motion, stable identities and coherent object contact. In a spotless modern factory inspection cell, a large orange industrial robot arm with a broad two-finger gripper holds a single shoebox-sized white carton above a waist-high metal table. A technician in a red work shirt stands on the opposite side, with an empty shelf to his right. The robot lowers the carton onto the table and opens its gripper after the carton is supported. The technician turns the carton a quarter turn, examines its visible side, and gives a clear thumbs-up. The robot closes its gripper around the same carton, lifts it from the table and pivots toward the adjacent shelf. A stable wide composition keeps the robot base, gripper, technician, carton and shelf visible. Soft commercial industrial lighting, realistic rigid machinery and deliberate slow physical motions. Let the camera see the technician\u2019s hand rotate the carton on the table. Hold a clearly readable thumbs-up, with the gripper separated from the supported carton, before the gripper comes back.",
     "method": "Video generation guided by four frames of an earlier take and one new inspection image",
-    "status": "pending",
-    "observation": "",
-    "video": null
+    "status": "mismatch",
+    "observation": "The robot sets the carton down. The worker reaches it and lifts it off the table during the inspection. He was asked to turn it on the tabletop before giving approval. The robot later picks it up and pivots toward the shelf.",
+    "video": "retake-videos/ltx23_robot_box_inspection_s91508.mp4",
+    "expected_actions": {
+      "cast": "One red-shirted worker and an orange arm handle the same single white carton.",
+      "set_down": "The robot places the carton on the table and opens the gripper after support is established.",
+      "inspection": "The technician visibly turns the carton on the table to inspect its side.",
+      "approval": "The technician gives a clear thumbs-up after inspecting it and before the arm lifts it.",
+      "ending": "The gripper picks up the same carton and the arm pivots toward the shelf.",
+      "continuity": "The white carton, gripper and worker remain traceable through the single wide shot."
+    },
+    "source_sha256": "8745df22c9a598fe959fbdff4c00c2db32ebcdb01194bd316bd1595c2cf124f8",
+    "fps": 24.0,
+    "duration_seconds": 16.041666666666668,
+    "evidence_seconds": [
+      2.79,
+      4.17,
+      6.96,
+      8.33,
+      9.04,
+      12.54
+    ]
   },
   {
     "id": "ltx23_gift_exchange_s91509",
@@ -105,8 +190,25 @@
     "seed": 91509,
     "generation_prompt": "A single medium-wide, eye-level, continuous 12-second live-action shot in an elegant party room. On the left a man in a navy-blue blazer is waiting with empty hands. A woman in a burgundy dress walks directly up to him, carrying a single gold present tied with a red ribbon. On the far right, a man in a forest-green sweater stands two full arm lengths away from them beside a window. He remains at the window the entire time and watches from that distance. The woman faces the navy blazer, extends the present directly into his two hands, opens her fingers, takes a full step back with both empty hands visible at her sides. The man in navy draws the box against his own chest and holds it there alone for the rest of the shot. The man in green watches from the window, looks down disappointed and folds his empty arms across his chest. All three remain visible, including all six hands. Stable camera, warm film lighting, natural body movement and soft party conversation.",
     "method": "Video generation guided by three reference images",
-    "status": "pending",
-    "observation": "",
-    "video": null
+    "status": "unconfirmed",
+    "observation": "The handoff is correct. The woman gives the gold present directly to navy, releases it, and he keeps it. Green stays by the window, never touches it, and folds his arms. The pair are already facing each other at the opening; the requested walk up and full step back are not clearly visible.",
+    "video": "retake-videos/ltx23_gift_exchange_s91509.mp4",
+    "expected_actions": {
+      "cast": "A woman in burgundy walks up with one gold box and a red ribbon. Navy is the recipient. Green is a separate observer.",
+      "handoff": "The same box moves from the woman directly into both hands of navy. Green never touches or supports it.",
+      "release": "The woman visibly releases the box. Navy alone holds it through the ending.",
+      "reaction": "Green remains empty-handed, watches the exchange and folds his arms after the gift is received.",
+      "continuity": "One continuous shot keeps identities, hand support and the single gift consistent."
+    },
+    "source_sha256": "a927c2e529eb4f90276b9557643279cba38d3296954043d5b8a07795a32199ec",
+    "fps": 24.0,
+    "duration_seconds": 12.041666666666666,
+    "evidence_seconds": [
+      0,
+      3.75,
+      5.5,
+      11,
+      12
+    ]
   }
 ]
