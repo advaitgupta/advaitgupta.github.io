@@ -1583,5 +1583,428 @@
       "peak_gpu_allocated_bytes": 75411587072,
       "generation_manifest_sha256": "7406834ee23d09e9aafdd11a5674ac51bf9dff03aba90eeab89403c25a9cfe86"
     }
+  },
+  {
+    "id": "ltx23_bridge_drive_s81235",
+    "title": "Car approaches and passes beneath a stone bridge",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "db167d256a120a580e2e8a24f88a39362857d1a7755be485d1b94c913dcb803e",
+    "preview_sha256": "d231d30d756b12eba403e88c1fc53f7c4bab190d75b083d548eb28ee7b00b5b3",
+    "preview": "assets/ltx23_bridge_drive_s81235.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_bridge_drive_s81235",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "db167d256a120a580e2e8a24f88a39362857d1a7755be485d1b94c913dcb803e",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "eec1080b79ef63a34378d9790a7b958bdf71f47ed0bb31a5b101be7747e514ec",
+        "287b19257c58d5e83f17195c4bae8093608448706c7d1885865d04bcfaf17f0a",
+        "52e33ae75812b3a4da42b5fc4b569b2be7829117a3eb6b5e7d14c2b1e6ed5a51",
+        "918db93e03a83f54c8f7e87d473867d27270a43bb9427df8afd4492b1c200778",
+        "2a8f059e5677ac5f92f3266ade281f9d7e7b309570a2494602fa1ac457f056de",
+        "02dd3d71e96dfef63504afe06c754417f3ec69da7a5f8b10b621f2d95d931c8b",
+        "d36c6835b02249aa37edd4f0d7834d131443938fbe1fe546fe6b7fa15c6cdd61",
+        "bccb40eec1bdb60c87577deb3f10ac1513b6dcb3eefe72852d637e79753938ac",
+        "c623cbc97538c71a662969ffe2a4ffa8ad9fdb308ea6b22d47ad8816131e7a14",
+        "0683b3fc87412601f115faafd92ccd283589049e341c8a25750aa3daf1e3547d",
+        "cc50eb04943b203dc7c2197a8e88e1aff0e3fa77759e1c0735f45abe1aebdd40",
+        "43d03220255f9bf614478f6e05099fe32770b0964610ab1d6a0f2b3cdd429235",
+        "ddd06ec8b6bfda0b035a634f0c90c157e889792a350775b5723b0aff819ae308",
+        "fa0ce4b533b351833628802e22759590da6de60070af03bb5502a798c6c11b3c",
+        "b625880b67e28dec95e1e7a4fc3c29040c529c224c2b5d9d454bfafe477cb9c6",
+        "069348cd939e07fa7208a57c7a1d4e97bae1c7ed1fdadf735f6afd374f585ada",
+        "4cfd674a2cc661af9f7208ea3b9ac7eef12ab0d3e334f6650f0f773fe816f4c0",
+        "0d49e58377efce85e28ba50570122988b3e25078346dfc45903d0a0d3da13204",
+        "81b48119c88fa875f741f584ecb725f17c6fd0cc862fa978a3019a402027e96e",
+        "360e1cd8426f0d61dd40caca35a59916d7b00667068abe4d421c0c8236d2af3a",
+        "985c169451a6a885bf7e710a08100b6b1b72bfa77b27844acccde2995f412121",
+        "4d9c8d17a303d6436bcb74ee3f522336f1df6b496aee03894653d67ed198c10a",
+        "8a60095cd5e246a50b0f2d8bff4209108d2a5e6925d56ad5be1cac0de755c21e",
+        "ab86d6234f8cbace1ceb53a5c15c5edf3020f16c31218d7d97e8492cbf4f2889"
+      ],
+      "contact_sheet_sha256": "cf4dcfd5a62b9d8bbc5fa734fed2b23b3ac1c4b42dae4d05d68fd73aa47742cb",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from 24 sampled actual frames; exact contacts not certified.",
+      "approved": true,
+      "title": "Car approaches and passes beneath a stone bridge",
+      "tracked_entities": [
+        "red sedan",
+        "stone bridge and shaded underpass",
+        "cyclists on adjacent paths"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            5.58
+          ],
+          "observed": "The red car approaches from the left while the camera follows it toward the bridge."
+        },
+        {
+          "seconds": [
+            5.58,
+            10.42
+          ],
+          "observed": "The car moves toward and under the open arch; the illumination on the body changes."
+        },
+        {
+          "seconds": [
+            10.42,
+            16
+          ],
+          "observed": "The car recedes beneath and beyond the bridge while cyclists remain visible near the far side."
+        }
+      ],
+      "notes": "Polished photorealistic driving footage with a readable bridge relation and moving cyclists. The camera pans rather than staying fixed as requested. A narrow trim line is visible, but no added silver stripe is certified. The cyclists' intention or yielding behavior is not inferred from the prompt.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "One continuous sixteen-second polished live-action film shot with natural real-time motion, stable identities and coherent object contact. A real red compact sedan with a narrow silver stripe drives along a quiet tree-lined road toward a broad stone railway bridge. A stationary wide side-view camera sees the approach, the shaded underpass and the sunlit exit in the same frame. The sedan approaches slowly from the left in sunshine, passes completely through the dark shade beneath the bridge, and emerges into warm sunlight on the right. A blue cyclist on a separate path pauses beside the bridge and resumes riding after the sedan has passed. Keep the car visible under the bridge through its open arch; show the changing illumination on its red paint without changing its identity. Film-quality golden-hour light, realistic foliage movement and wheel rotation.",
+      "seed": 81235,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 99.87537970696576,
+      "peak_gpu_allocated_bytes": 75397576704,
+      "generation_manifest_sha256": "6ae0182b3a56d5f665968793b42011c537c8004d067eae3507a6ea7ac38f08ee"
+    }
+  },
+  {
+    "id": "ltx23_robot_box_inspection_s81235",
+    "title": "Robot places a box while a worker approaches and gestures",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "c8166fddf71fbee73b14c8a62967b04bf58c3be1b4377a1975c1bceed7151183",
+    "preview_sha256": "7a300fa33d0ba1cedeb66ee20441f752eee0f6e71b7a1f7c08c198d1f5623092",
+    "preview": "assets/ltx23_robot_box_inspection_s81235.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_robot_box_inspection_s81235",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "c8166fddf71fbee73b14c8a62967b04bf58c3be1b4377a1975c1bceed7151183",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "49c6e040243b1c0bc7aab134b1a913c44d8455c4ed90ff86227acfb5c0916a9e",
+        "cdf22cba90d6cec994dc380d7a41dddc94ad3ad5c522c1671b10bbbca26bcf09",
+        "871bebba71377bbbada668cd315864eb12b5a8cecb2467b6b018e41eac00cf30",
+        "b8e2665a7d85c40bfb06a4fde7c43778736a49847d7da7feac051f4f0ca81e06",
+        "4381c8bf60bcd25846f69f8fa3fd0d8cb3880af628a3935e5f0f8a8d3d340dde",
+        "6000b18fcd664ecf4d9524328d5f1e0154e7335d5e619fa9fc026b9b754180a5",
+        "6a5d6f0edd5bcca112fcf741acf7a11db1acffd5aaf2865964e4017ecf39cd6a",
+        "8d5a51c95cb6848b5613b27c24fb7b6473ffe600fe287a65b30a837cc82bcde1",
+        "9270d159b967989b5db53906cf30c322caedbd9102fd2608677ca26fcf58d52a",
+        "0b451ace26af77a389ad415ccc4ab3134775a7320ef8120a0a5c61e636529255",
+        "247f78605c787b47862e02540d4dfbe9ff4bc7d28daa7a2980b53503f68147b4",
+        "85d02fd2fb75e5f82eb594fff618cea53c037c92d49df85427a7e144478fbced",
+        "2918e2b076327762e7996b4ad83644475ad849be5b7876885f5bfc981ddb008e",
+        "35ae9118c63201c793f358a8226c99288e1aca730e5311e679943277e0ebec32",
+        "5d922c9ca24d8d5262e5e4ad13145c5a58cd62b81959ca875c86df9196032d29",
+        "c83449e5afe17c7a4e7d70e280ccab07bdbd1062c4d5af08acbb822b94667057",
+        "eb8c1ce89532126d9b814a3cf5ddf1d7764b2612e2cd3e114f4569ff1c475637",
+        "f06621599fa6cd3475c16211343ee78ccf2f44bf9848688056eadf0429403050",
+        "5dbaac5fe305af8777257977ba5e20dd23af9c9c8c9acf85d2f8acc4727b763d",
+        "c92d4969c6bbb39919277d74913a7bded3eafe76cccdb4265141ded6655a7a83",
+        "91646f01626a33b9b18a0a66c814e305ba4a775f2f9e348531431ad55e590d51",
+        "3dbb5725deec77fbc0a10d940ea4915d0400a8d98821b26cacd0033304de4f6f",
+        "e7f6a45dc8811de49e78fca27e2b8a603854e5c95fc8f80a9a66525120075994",
+        "5de8182a04d6ccd097399a78ee9633f89d22a1627445518d5e423697d6947c7e"
+      ],
+      "contact_sheet_sha256": "c5c339538cc84bf293171ac3d1b9baed7b4ae25afbcb4de168693776ec74391d",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from 24 sampled actual frames; exact contacts not certified.",
+      "approved": true,
+      "title": "Robot places a box while a worker approaches and gestures",
+      "tracked_entities": [
+        "orange industrial robot",
+        "white box on the center table",
+        "worker in red",
+        "separate white box carried by the worker",
+        "shelf"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            5.58
+          ],
+          "observed": "The robot lowers its gripper with a white box toward the center table and leaves the box supported on the table."
+        },
+        {
+          "seconds": [
+            5.58,
+            9.75
+          ],
+          "observed": "The worker approaches carrying a separate white box and raises one hand in a thumbs-up-like gesture."
+        },
+        {
+          "seconds": [
+            9.75,
+            11.12
+          ],
+          "observed": "The worker's separate box moves down out of his hands and below the frame; its later position is not visible."
+        },
+        {
+          "seconds": [
+            11.12,
+            16
+          ],
+          "observed": "The robot lowers toward the table box again, closes around it and lifts it while the worker turns toward the shelf."
+        }
+      ],
+      "notes": "Polished generated factory scene with visible robot and worker motion. Two distinct white boxes appear; the worker does not inspect the robot's box as requested in the generation prompt. The downward departure of his box is visible, and is not annotated as a successful shelf placement. This is generated footage, not a measured safe robot trajectory. Grasp and contact timing need denser checking before using physical targets.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "One continuous sixteen-second polished live-action film shot with natural real-time motion, stable identities and coherent object contact. In a spotless modern factory inspection cell, a large orange industrial robot arm with a broad two-finger gripper holds a single shoebox-sized white carton above a waist-high metal table. A technician in a red work shirt stands on the opposite side, with an empty shelf to his right. The robot lowers the carton onto the table and opens its gripper after the carton is supported. The technician turns the carton a quarter turn, examines its visible side, and gives a clear thumbs-up. The robot closes its gripper around the same carton, lifts it from the table and pivots toward the adjacent shelf. A stable wide composition keeps the robot base, gripper, technician, carton and shelf visible. Soft commercial industrial lighting, realistic rigid machinery and deliberate slow physical motions.",
+      "seed": 81235,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 95.86126649996731,
+      "peak_gpu_allocated_bytes": 75410538496,
+      "generation_manifest_sha256": "6ae0182b3a56d5f665968793b42011c537c8004d067eae3507a6ea7ac38f08ee"
+    }
+  },
+  {
+    "id": "ltx23_music_case_exchange_s81235",
+    "title": "Violin handover, packing and departure",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "04288b7c840ebbb8792b71e28afa552270232a93ce1c16f2ea4df6f99ff2c2ca",
+    "preview_sha256": "a2c782c15a245881f499f93455797b585457e592f7768e532ca91add1770e02a",
+    "preview": "assets/ltx23_music_case_exchange_s81235.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_music_case_exchange_s81235",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "04288b7c840ebbb8792b71e28afa552270232a93ce1c16f2ea4df6f99ff2c2ca",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "2431b396388cd75a9cf32b7921df77b2efc767407207cef0c0e710eeb31ee2ac",
+        "f7d7d019734390a459a7653a968cb743d896210a7bf6ce3e20db7dd63404a1f5",
+        "739d54d327f09286bfa6779814d860be76f47859d53dd9aa3cd890e276743d7c",
+        "d7b3ed7be6a5648a189a6b7419e68aaf7081c53cfc13b3ec8bb41a40cbc90110",
+        "fb7e3a60ad3636a22f8487596c6241a833a8a053a4ad6434fac6b0935b2ed879",
+        "6561be7e507af26eb4229c1a97ba73b0f99dadda83896b66ad91b2b961cefdfd",
+        "96a4f119228a1fba7c131c4deff2979e2a0c5eef9e1bd688b811efe79fa73b96",
+        "e0edd830fd7c0ecafb4a25b1b78fdeb2faf3096186f0e3368efcba1d485e51f6",
+        "e43e3644316b3a5243bbcf487d6ca61704c44c7064a2196eda2849cdf120c62a",
+        "2d679f235728b2791f7a445848d61b8bf7cd7878fc6b0d3c233bafc41de4be2f",
+        "ad18643ead098a1e6445fd2af311394c3c6bd6572613c0513992479487970237",
+        "68d44e56efc51ee34129dfbf928d302796f59481a862919349a268729ca40666",
+        "cfea5ffd8b71e543cd4fab046fb4ea69c5df36531c3b684e50ec49c07ec8c228",
+        "59c38ec910355cb462b07ed0842c3b76553b23c2d801162c6046e1090055a26e",
+        "9aa84ddf0b2bbf82201326698733ff4a1a232f28685ef7e8b1b679251d7f3e5b",
+        "726094d333ba5c7b47dbd7f494ba48af86db7a45a319b3af77fe30f8008f3522",
+        "f47fb8494b86a5ef814c9245038644993932843df1f27cfcda4ec5c0cd8762ce",
+        "d68db4f4c6f9133c8a5c34f7d3f75965a86ec7442d62ff674956fe967fdaedb8",
+        "da9743637b81e2771038523f62575ddc3bf115e17c9095d89db2587cd5d68f3c",
+        "f8520de2d260cdc3bcae68f57551330b2e729065af99bd2c670e0a3c417d314c",
+        "8174ec7eb4db7c7b6b7115c8673304c6a577b2b38199841bd98f4e477c6a7237",
+        "aef0b4a541f8ae96d590e681372a2778dd7d27040bc0d660238f00d30040a938",
+        "f93b537a6e5b8be4870940c79efd615fc21c238e587b845dff101ea03fb52e96",
+        "19cf96dac3cdc731b95090ad62b0277da8515aed738751982311ad0f2584e658"
+      ],
+      "contact_sheet_sha256": "c8c039a04711b6d771867bf76a16892f3c611282d119559e92742671b7f13895",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from 24 sampled actual frames; exact contacts not certified.",
+      "approved": true,
+      "title": "Violin handover, packing and departure",
+      "tracked_entities": [
+        "woman in burgundy",
+        "man in black suit",
+        "violin",
+        "bow",
+        "brown padded instrument case"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            4.88
+          ],
+          "observed": "The woman approaches the seated man with the violin while he steadies the open padded case."
+        },
+        {
+          "seconds": [
+            4.88,
+            10.42
+          ],
+          "observed": "The violin moves into the case and the man arranges the instrument and bow."
+        },
+        {
+          "seconds": [
+            10.42,
+            13.21
+          ],
+          "observed": "They lower the case lid and the man lifts the closed case."
+        },
+        {
+          "seconds": [
+            13.21,
+            16
+          ],
+          "observed": "The man turns away carrying the closed case toward the doorway."
+        }
+      ],
+      "notes": "Cinematic moving footage with connected handover, packing and departure. It includes closer views and apparent shot transitions rather than the requested single continuous wide shot. The actions remain connected, not an unrelated montage. Exact finger contact and latch closure are not certified by these sampled frames.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "One continuous sixteen-second polished live-action film shot with natural real-time motion, stable identities and coherent object contact. Backstage in an elegant concert hall, a musician in a black suit sits holding an open brown violin case on a bench. A woman in a dark-red dress approaches carrying a violin and bow. She places the violin carefully into the padded open case while the seated musician steadies it, then lays the bow in its holder. He closes the case lid and fastens it; she steps aside as he stands and carries the closed case toward a softly lit stage doorway. The camera makes a restrained lateral dolly and keeps the violin, case, hands and both faces visible. Warm theater lighting, natural fabric movement and detailed believable instrument shapes.",
+      "seed": 81235,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 96.98304230498616,
+      "peak_gpu_allocated_bytes": 75411587072,
+      "generation_manifest_sha256": "6ae0182b3a56d5f665968793b42011c537c8004d067eae3507a6ea7ac38f08ee"
+    }
+  },
+  {
+    "id": "ltx23_lab_sample_case_s81235",
+    "title": "Sample case arrives, is opened and carried away",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "8217a7e1492226da31ec0f127f7c51d38a79850cd3150c434853d97a9d878dd5",
+    "preview_sha256": "6b125bedacef457bd471763a407fa91f62f056a0b0f0afb6883e1500d08b6384",
+    "preview": "assets/ltx23_lab_sample_case_s81235.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_lab_sample_case_s81235",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "8217a7e1492226da31ec0f127f7c51d38a79850cd3150c434853d97a9d878dd5",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "520f424c51cee67d4ee10a3dda5bc23994449e3cc26b6816d85bca1f6615b33e",
+        "9735147d1f8dcc8ff17b9fe084af43110d519134b15306d5b1fa695ae1195db8",
+        "1deb271a698490f554d9be5965fa583ae6920f35ef04d764f85c575719819edd",
+        "cebbbb111ec4df6734c402d0fd3fd04931fc3b0ee56464fedfb1da4f6068cdbb",
+        "e0b1a1cc742ce1a5b4716418d1d92e18d654ca6d34f12330344b26e0de186cdc",
+        "2bba4b64307629c6a60433a2a36693b7ffc7b117ef9a931dea79ff103f662c00",
+        "8664f3da1fbb5649499679d87b97c312e7484d57b46b29a16c3d4906f5093cfb",
+        "ca1121f284dbdf028f7ef3480ea136da58bcddcd298239cfff4b175c6dd20dcf",
+        "9ea86e9f8e1b80ab74f870901f1cfab8eb4aed106687b34d871c610a85b503cf",
+        "95d943120c0bc0b641375bf49651f9db305a00d317e9c9f95e3f03e687c747a3",
+        "8bdb044658181be353080ffb6a4771c71d4955e7055fc4650594bdbebc45c298",
+        "78360bed0b4dc74f7fa84f4f9f6b23e77cbb3bc2f13de54b03df8690384ee25e",
+        "0fc9572578115195b7baa104234dcfbee25853043fbe93840bf677c85cc128a2",
+        "6b686aa08ba8299656cef92d9cf92c90bbea118ad6a04372ce7e6c0deb66eeaa",
+        "bf5227c5cc1e431e41e248e0c28a7417713c779e9336610587d6298c167f8a16",
+        "bda72bc48a96cc50fb00537d3b4e101c48cdaa6c80b1b71be5ad95e9ede9ed33",
+        "3f72d846e99071c6c99aa6e839d642668491e4a78a6c6e63e15439fbdfaac85e",
+        "6a3662e703881636c4276372dcac041ca1d6cb824d659482a3348032d89a1dde",
+        "71a46d97af18f13dded8d7f3b37f2ec1e8ab904540d6d5074c5cf97c19abd5c2",
+        "b633a0a2c52968eb96d56057ab1086f621215e9b08236f2df5e539f8772bf9c7",
+        "dcded06d71626ba2158d7ca8c3d5105811c4d3afae7dfd03b0a1954bc0b69199",
+        "d7b5c3b6c8785a7d5896b78cd72319fd8559bc0ccc0ea35c5e6cc4771fae30b6",
+        "6e7444073273b25d07ca237c50e196187dacc3c440f02232608145454a514a95",
+        "4038b99e12dac40230f7d1e9f12a1aff06424bc4b2d43c312719c40eed1a77fe"
+      ],
+      "contact_sheet_sha256": "2c86b823d6d5979616ffcb38327d90ee1ae04ac34df8f067254e0dde940ad0b7",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from 24 sampled actual frames; exact contacts not certified.",
+      "approved": true,
+      "title": "Sample case arrives, is opened and carried away",
+      "tracked_entities": [
+        "scientist in white coat",
+        "colleague in dark-blue coat",
+        "metal case with blue handle",
+        "removable case lid",
+        "notebook"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            4.17
+          ],
+          "observed": "The white-coated scientist carries a rectangular case to the table, sets it down and releases it."
+        },
+        {
+          "seconds": [
+            4.17,
+            7.67
+          ],
+          "observed": "The notebook is set beside the case and moved; the blue-coated colleague reaches for the case."
+        },
+        {
+          "seconds": [
+            7.67,
+            11.83
+          ],
+          "observed": "The colleague lifts the lid, removes it and sets it on the table. The case remains open."
+        },
+        {
+          "seconds": [
+            11.83,
+            16
+          ],
+          "observed": "The scientist points while the colleague lifts the open case and turns away carrying it."
+        }
+      ],
+      "notes": "Polished laboratory footage with a clear object-handling sequence and camera movement. The lid is removed and left on the table rather than closed before departure, contrary to the generation prompt. The interior sample is not identified. Do not annotate a closed-case departure or a particular material inside.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "One continuous sixteen-second polished live-action film shot with natural real-time motion, stable identities and coherent object contact. In a bright modern materials-testing laboratory, a scientist in a white coat brings a closed transparent rectangular sample case with a blue handle to a colleague in a dark-blue lab coat. The colleague clears an empty space on a stainless table by sliding a notebook aside. The scientist sets the case on that clear space, releases the handle and opens its hinged lid. The colleague leans closer to inspect the large metal sample inside, then closes the lid and takes the case by its blue handle. The first scientist points toward a nearby testing cabinet as the colleague turns toward it. Film-quality clean lighting, a gentle camera dolly and clearly visible hands, case and notebook.",
+      "seed": 81235,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 96.09435701597249,
+      "peak_gpu_allocated_bytes": 75411587072,
+      "generation_manifest_sha256": "6ae0182b3a56d5f665968793b42011c537c8004d067eae3507a6ea7ac38f08ee"
+    }
   }
 ]
