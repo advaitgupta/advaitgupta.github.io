@@ -32,8 +32,8 @@
     "seed": 91502,
     "generation_prompt": "A single medium-wide, eye-level, continuous 16-second live-action shot in an elegant party room. On the left a man in a navy-blue blazer is waiting with empty hands. A woman in a burgundy dress walks directly up to him, carrying a single gold present tied with a red ribbon. On the far right, a man in a forest-green sweater stands two full arm lengths away from them beside a window. He remains at the window the entire time and watches from that distance. The woman faces the navy blazer, extends the present directly into his two hands, opens her fingers, takes a full step back with both empty hands visible at her sides. The man in navy draws the box against his own chest and holds it there alone for the rest of the shot. The man in green watches from the window, looks down disappointed and folds his empty arms across his chest. All three remain visible, including all six hands. Stable camera, warm film lighting, natural body movement and soft party conversation.",
     "method": "Text-to-video",
-    "status": "review",
-    "observation": "",
+    "status": "pass",
+    "observation": "She walks up with the present, hands it directly to navy and steps back empty-handed. Green watches from beside the window and later folds his arms. Navy keeps the gift.",
     "video": "retake-videos/ltx23_gift_exchange_s91502.mp4",
     "expected_actions": {
       "cast": "A woman in burgundy walks up with one gold box and a red ribbon. Navy is the recipient. Green is a separate observer.",
@@ -45,6 +45,15 @@
     "source_sha256": "3985363819a30d8aebda5b61a022dd53dd386f567c941d50d99b52ec2a69e2f8",
     "fps": 24.0,
     "duration_seconds": 16.041666666666668,
+    "evidence_seconds": [
+      0,
+      0.71,
+      3.46,
+      4.17,
+      6.5,
+      13.21,
+      16
+    ],
     "release_detail": "retake-videos/ltx23_gift_exchange_s91502-release.jpg"
   },
   {
