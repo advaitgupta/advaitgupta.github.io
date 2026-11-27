@@ -826,5 +826,762 @@
       "peak_gpu_allocated_bytes": 75409965056,
       "generation_manifest_sha256": "f4e843a0b8e06fc673d36f5cb0400e518408caccf0727e7a90309b8ee54cc799"
     }
+  },
+  {
+    "id": "ltx23_crosswalk_yield_s81233",
+    "title": "Car stops as pedestrians cross",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "f2d901e0447ceb82e29fc02ec9f8e10ea236b8c03bcfeb0696e34cae96108667",
+    "preview_sha256": "450c51407aa9b1058e89427dfea5a7058d2ced11b799eab46bdd003c0057aaa7",
+    "preview": "assets/ltx23_crosswalk_yield_s81233.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_crosswalk_yield_s81233",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "f2d901e0447ceb82e29fc02ec9f8e10ea236b8c03bcfeb0696e34cae96108667",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "d01a6771ff30ecf6c1c3218d7d9c8d4f68134e2cece8425abaaa11d79d2230d7",
+        "f28ca2768298e3a30bb409d27ae2489be1d64e3d37095707c0148b40ce00e662",
+        "546c4186a5b51eb25c5dc11244a2665d84edf71b620ec0c3cb17261ecb595888",
+        "591daa13841813380ae783f9f30bbd35eda3e22479ce3edae6718ea84674725e",
+        "acc4e345e1ce5b97177e27013f07f6dcbd06fc28771ebd7ff56b14810c715294",
+        "98a40900bcf0456af5b4fd9e4169c980dc2e35dd8dccbe8ebc9bc61de189cc86",
+        "59db7e6bea5c5d9c3141b09249cf8cf5a56c4695bbe6da54e104509f6a4c10ca",
+        "c78132d80ebf973d62e1e25de4587d1e179dfa918116e7b099aeebf7f2f1f1ef",
+        "78c13abe178681c6fb9c999a1e0729093227a5372ffee4529b88272113dc6bbb",
+        "5695efafebb370b8f4013d898846865254f256b46695b75e98031ff6d3d77bdb",
+        "e160d8e82eac8f460447d52d9820b2407f1094c370b8689e694723aa51215541",
+        "74ab631f27d7954dba37e9d8aac4bffb46c7dc0fc6ded8e9dece0196bfe1ed7b",
+        "3b9772623ffaec3910f3b7429560ab37f1632ce7e208a92b4b70da409d4880ce",
+        "cbd2cff4e8cff1ac7ef49a50c9d377b1469abd11e13bf967c73c116a646171a9",
+        "1c708106f3d3dfc9798bd451d4d80c2a02c1337f28f5d2b8f37fc1a8cca4cf26",
+        "5ac452d176b440a56fd619d8594a671de4b25e5662fbcad5ca21bb5944cf9886",
+        "832e06baa7bf4a2e944dd03a3a1341ad226d202f6a435311f759094fc9600b7f",
+        "d20009d722e61f483b7bba7f5f16a1839bec4247d8cf454f8267e86532b679fd",
+        "3108f1fe26d9d872780d8c2c7babcb20e783817988d787a5abbfbd3b7c7ddcf9",
+        "be8d86fb49b64bae33157afe497a0103751625418fcde642018f01d91fe9913c",
+        "ea43f16b5defcf446bf5ff4ea26657a4bbf4d66a12853e89a73367e897814243",
+        "bd532b2644026006386e6459370499fd8a82847315eab20d7e3e9902353892f2",
+        "b9992792b9a2691471c35a03c19c48b2d07faef9b3d1b963d08e94bc5b7d358f",
+        "f108e77e5fe602b89d652a1b3dfafd1201ce3c2475825923a20756fc968eb4f0"
+      ],
+      "contact_sheet_sha256": "1f3b7427a53b5f39b22b493b0208173988a5f00fd278f3b972878d38f0d79a4b",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from 24 actual frames; not exact contact boundaries.",
+      "title": "Car stops as pedestrians cross",
+      "tracked_entities": [
+        "red compact car",
+        "woman with blue shopping bag",
+        "child in yellow",
+        "crosswalk"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            3.46
+          ],
+          "observed": "The red car approaches and moves onto the marked crossing."
+        },
+        {
+          "seconds": [
+            4.17,
+            6.96
+          ],
+          "observed": "The car comes to a stop as the woman and child approach the road behind it."
+        },
+        {
+          "seconds": [
+            7.67,
+            12.54
+          ],
+          "observed": "The pedestrians pass behind the stationary car, partly occluded by it."
+        },
+        {
+          "seconds": [
+            13.21,
+            16.0
+          ],
+          "observed": "The woman and child emerge beside the rear of the car and continue across."
+        }
+      ],
+      "notes": "Polished generated street scene. The pedestrians cross behind the car, and it does not resume driving in this take. These differ from the prompt and are not relabeled as a correct front-of-car yielding sequence.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true,
+      "approved": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. A red compact car moves slowly along a quiet leafy neighborhood street toward a marked pedestrian crossing. A woman in a beige coat carrying a blue shopping bag waits on the near curb with a child in a yellow jacket. The driver sees them and smoothly stops the car before the crossing. The woman takes the child by the hand, both walk across in front of the stationary car, and they step onto the opposite sidewalk. Only after both are clear, the car rolls forward through the crossing. The camera tracks from the side at street level, keeping the car, the crossing and both pedestrians visible. Afternoon sunlight, moving tree shadows and ordinary street ambience.",
+      "seed": 81233,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 107.4719335239497,
+      "peak_gpu_allocated_bytes": 75397576704,
+      "generation_manifest_sha256": "bd77bef331bb2c1dd2032479abacc6b121073a0ffcdb25dfd55e23c5bc0cb988"
+    }
+  },
+  {
+    "id": "ltx23_airport_baggage_s81233",
+    "title": "Family regroups with luggage and departs",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "5ec45e91bad5351c59d1a368ece3ece5ee607eee6eed46342ef7c31627341b00",
+    "preview_sha256": "f05354b7728fbb86c245294f12e564673ed25a4a3fdeec38535d590813bdb74f",
+    "preview": "assets/ltx23_airport_baggage_s81233.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_airport_baggage_s81233",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "5ec45e91bad5351c59d1a368ece3ece5ee607eee6eed46342ef7c31627341b00",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "d2de553b7f67dcb6eba2980c251bd06036d2347dc4bd6e088dee3bb37f7ecb79",
+        "b633047b8ece7ef21a6a676260f95ab54c6b48922649d1ff1309cd53dc41a1d4",
+        "5d6d8d450c96480e7540e21e791f8eef3ee0290559d8f73c8d355f493e465812",
+        "3cd074d9c8f04dc93c07c6fcd0b8a4dfae9c24d393f1d9e368f1bb384a6f2346",
+        "6cb61e1b4dd6b5b2a58cf6be24065cc5b479f0baeb75266b1167b66d89392c02",
+        "19e01476b4c796e677adda621db7a6292e27fd4ba230625d0f8e9f509489aed2",
+        "de2d5a019cc30316ef3fcda1d6af2665defec0988eb789e0614991a3931d6456",
+        "445d6a9952e58ad0b572c108275ac57a8bcf44cd16fe86c2f4dce3fcc5df497c",
+        "963224cca21b2281b916b14b36536b4ff42d693b63626bdee9d7497fdcb7be88",
+        "0a7da599add7da8bb5d0bdb0cbc73e731493613afaa10305aa5d42a1541381dc",
+        "c9043e6804b85d7e66d8c304e928c85addcb3a7bfd8e288bb2cdbd73f6aa8604",
+        "728c7395c8c2a273258a28f28b678a341cf8e64760c7889cf0a8cddb5cb677c7",
+        "657035f93ca5bf953e2fe9fbef353d37ede714ab16450ab74b43894bc791fc6d",
+        "9076b91c93c01d1196d246cd51f3f345070fc96c47530fff4d4bdfe4c856e892",
+        "0c2601da62a090dc66754db20c1f0fb4f5a847bf837a80af0ab964d8b96cdf4a",
+        "ee72d51d6e272cda4f708b8839f891d849b8f45464d40182bf52697cfa2b7b62",
+        "dd90296c2de11575339c44b8cf951618a0a98c93e656fb2bd2b2bbf73454dda2",
+        "b5f5b5f8d0a90b527e56ba5a7a614bad3b51d01c28cce2a4642558557bbd95cb",
+        "0de4d49288246c5572a3d3b5b71ac213629415f3eea5de0349f25cc97a1d7900",
+        "ba09148375518351a00d80b0705eee495aa59a767dffa0d49ef5e8dd7da5a636",
+        "13034bfcadaa87d8f445716fa2243a848c3055991286d79f79a76e9fee638e5d",
+        "1573569a5a72dc578c8ce96959a5efb4706cb3fbcb7f22e5ab4e3c0e90cee1cf",
+        "7398fed20d633d06e4c8f24d4e015e547658a2da198c0963f7db497db33ddc6f",
+        "eaf8091e244082c445c34268cf4810e311187b8cfa118aa84e220f465a93ddbe"
+      ],
+      "contact_sheet_sha256": "52a507b1816e7bcabfdfb27c0a79777e6b7b59769b8515a6b90134603ebe547d",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from 24 actual frames; not exact contact boundaries.",
+      "title": "Family regroups with luggage and departs",
+      "tracked_entities": [
+        "woman in tan jacket",
+        "man in navy shirt",
+        "child with yellow backpack",
+        "red suitcase",
+        "small black bag"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            2.79
+          ],
+          "observed": "The child approaches the two adults while moving a red suitcase."
+        },
+        {
+          "seconds": [
+            3.46,
+            6.96
+          ],
+          "observed": "The adults reach toward the child and suitcase; the woman comes to support the suitcase handle."
+        },
+        {
+          "seconds": [
+            7.67,
+            10.42
+          ],
+          "observed": "The man turns and lifts a small black bag while the child moves beside him."
+        },
+        {
+          "seconds": [
+            11.12,
+            16.0
+          ],
+          "observed": "The family walks away together; the woman pulls the red suitcase."
+        }
+      ],
+      "notes": "Polished generated airport scene. The child brings the suitcase; a suitcase being lifted from the carousel is not shown. Some hand contacts are occluded, so exact transfer instants are not annotated.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true,
+      "approved": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. At a clean airport baggage carousel, a woman in a tan jacket stands beside a man in a navy shirt and a child with a yellow backpack. A distinctive red suitcase approaches on the moving carousel. The woman points toward it, the man reaches for its handle and lifts the suitcase onto the floor. He extends its telescoping handle and passes the handle to the woman. The child steps beside her while the man picks up a small black shoulder bag from the floor. All three start walking away together, the woman pulling the same red suitcase. Bright terminal windows, other travelers moving softly in the background, a steady wide tracking shot and quiet luggage-wheel sounds.",
+      "seed": 81233,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 97.66376458999002,
+      "peak_gpu_allocated_bytes": 75411587072,
+      "generation_manifest_sha256": "bd77bef331bb2c1dd2032479abacc6b121073a0ffcdb25dfd55e23c5bc0cb988"
+    }
+  },
+  {
+    "id": "ltx23_kitchen_handoff_s81233",
+    "title": "Food preparation, coordinated serving and departure",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "540646713f2be6444dd9d2afab4ecfb1d88fbc52115ff62f6883a9f9ef002da6",
+    "preview_sha256": "a41d6344bd7fb498d3baf81412c7ad81a0d0d6190b57bfc21c95aaac4f3520d9",
+    "preview": "assets/ltx23_kitchen_handoff_s81233.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_kitchen_handoff_s81233",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "540646713f2be6444dd9d2afab4ecfb1d88fbc52115ff62f6883a9f9ef002da6",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "d37743dad3900ec76e5275b57d485890b810283bb8098e2eada674d05ccb668d",
+        "fb85e142a01b84743132715bf4b8453d4dd680b6cb32335bb749beb7b6f649fd",
+        "b81792bd40f4e9b2600e17ae4ac2d8593b32c37ea3f719ce58e46af518a0b04d",
+        "175fe953b9fe2a6ef5912e0c55f7e9f66510696eee0c185b4d9297a5fe2dfa5a",
+        "459692221005e9d6f578b9b2eaa50d5d35640018f197f1ef9f3ac071b8bac0ed",
+        "af7476e304fc7c263c690e773cdd6a5d3097925d4d50f85dc58b914d614d4712",
+        "27261d8ae328c46a83a7de999c00483745ba52d2585f4dbe6c03e55271ce1420",
+        "3f63e9883a37ee941898b5a9d2c23d3ceed47a0c21ad6646dc3b7adf676f372a",
+        "41556990c9c9a172e97ced684fc8e2cf6b05fa6ecfc459d0c6617edf0b1d390c",
+        "e644dbb2616016b23ed699c3c97b7fdb35ce5b2c1959b5fc8f34ed7c87aba912",
+        "e439717d7b5518367710b8acf5640c709bf891841504c4f3e59b0baa3180dafb",
+        "21618e80be1cfc3eeb15f6e6c16ad58cda904268dfc8bcd08b64d6668921e527",
+        "91cad1815d6bb708949cb3ee672d1fed2475780d38b9b5a266ceba8179ea9042",
+        "8ee6dc9827832974e66550e127cc8854352fb3b67ee53bf07eabc9794859d325",
+        "7815c27ea3728f9f42730a4a2e47a90ec53008ce48f5c821bdf862f6961ad450",
+        "f94da5223d89bb80ff67cadf35d0b208eaadc376a4903261441d5b57406d73a2",
+        "87af01fdb74dcc8ff3371581d5545c5f03df8a5830eeebc1f19b0d174e43287d",
+        "8601a1aaf99687fdfd484b3e0220a9cb3e8f20db851c74d5e4e5bf1a18d5c31a",
+        "b5efab6b47d31cf5b3f136316d1daa2bede04396a57fa5225f65339fc18d4881",
+        "089f0e2193dc7e6cc6093e2477ee8c1368c77881a3814704c53b75240a05d827",
+        "37b4dcb901f01bf90d1aa8aa926305593e52c6cddb588776e403cedfe0040a4e",
+        "1457ffa5c1cd6c2aad7b54ae0c4256bec8ff5127c1d7d099e61e772625e58250",
+        "7ff965a879c3f1325028a79a933273a841f4da9c5cac406b9d76a7ed93ff67bb",
+        "8ebb653481e3dc5ef2cfa43ef4a080db7f02014c68a7c1d331341e8c6ef1b90a"
+      ],
+      "contact_sheet_sha256": "a8b4102ff7243a6f71d65f60dea06288e6f7aa6a198b432c1d57f196adbda815",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from 24 actual frames; not exact contact boundaries.",
+      "title": "Food preparation, coordinated serving and departure",
+      "tracked_entities": [
+        "woman in teal shirt",
+        "man in gray apron",
+        "girl in yellow cardigan",
+        "board of vegetables",
+        "pan",
+        "bowls"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            2.79
+          ],
+          "observed": "The woman works at a vegetable board while the man stirs and the girl arranges bowls."
+        },
+        {
+          "seconds": [
+            3.46,
+            6.25
+          ],
+          "observed": "The woman and man bring their hands and the board toward the cooking area; the girl continues working with the bowls."
+        },
+        {
+          "seconds": [
+            6.96,
+            11.12
+          ],
+          "observed": "The man stirs and reaches between the pan and a bowl while the woman returns to the board."
+        },
+        {
+          "seconds": [
+            11.83,
+            16.0
+          ],
+          "observed": "The girl picks up a bowl and moves toward the back; the man turns after her while the woman stays at the counter."
+        }
+      ],
+      "notes": "Attractive continuous generated kitchen scene with coordinated movement. Individual ingredients and exact serving contacts are small in the wide view; their contents remain unverified.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true,
+      "approved": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. In a beautiful bright home kitchen, a woman in a teal shirt chops tomatoes on a wooden board while a man in a gray apron stirs a pan on the stove beside her. A girl in a yellow cardigan places three empty bowls along the counter. The woman finishes chopping, lifts the board and tips the tomatoes into the pan while the man pauses his stirring to make space. The man resumes stirring and then uses a ladle to fill the first bowl. The girl carefully picks up the filled bowl and carries it toward the dining table in the background. Keep the work surface, stove and table visible in a gently moving wide shot, with clear transfer of ingredients and food.",
+      "seed": 81233,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 96.75055157195311,
+      "peak_gpu_allocated_bytes": 75410014208,
+      "generation_manifest_sha256": "bd77bef331bb2c1dd2032479abacc6b121073a0ffcdb25dfd55e23c5bc0cb988"
+    }
+  },
+  {
+    "id": "ltx23_birthday_sharing_s81234",
+    "title": "Birthday cake, candle gesture and plates exchanged",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "75691a9b70d1e10be2fac01bcd831864394cc72fb8c68f37ee9ba0b80b2303c7",
+    "preview_sha256": "fa3d097d97b0820f6eac56f33c5b8acbb7c0857882abe0eae519c151680e616f",
+    "preview": "assets/ltx23_birthday_sharing_s81234.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_birthday_sharing_s81234",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "75691a9b70d1e10be2fac01bcd831864394cc72fb8c68f37ee9ba0b80b2303c7",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "e85d74e72214e833b7cfdffcb38327548f8378eb0ae1781c501e75f90a1a71f3",
+        "c6430d3778405980d0dc661b18f4335f091a2a608191ff2e7c28301a7f3de796",
+        "7f4ffda5afad59515098e5275d33803307775dd167c8f3b5f51f67fd8f52360d",
+        "4c0e67e43a86471171a9aa1c457b2160b2f6f8e3e24a7212b8a42823e85df244",
+        "862110ff7356611479be8fd09aa0233865da7d3c582289a2ef40f4611272695c",
+        "9d186cf44cb3f94c8a8ed6aa301c7dd5a90b5eb66b150151452bd68eeb154cbe",
+        "b9ff4f5827154cf333c07076d8a9ed064ac9c81c2de0c092173470dc2ae439b9",
+        "ba428e750ae89354a19f5f8ff74616ce04d7e8a72e7f329bfa877ddafebbca6e",
+        "d6fdc497dcc3f10f2fbe0ccab5578951b55cd7e99e90b60bc147bfb6396a30d5",
+        "3c385ead790d8913bf7cf837c6b46e2f6f49b26f5ff0364ce8daa96776371a6e",
+        "2ddaba74ea8c5282a044c580b6bb1a4f763fca2712eb9ff740e78d089481fe75",
+        "005eb04a5604bec1f5f149188dd08cfcc25e174778363ecae1ac2b03a6ae42c2",
+        "406c59ba258728fb0f91657ae5f3240f3d19ac4edb4f4860624308751645e1bf",
+        "5025884caf09d177314e5253c4adf32cbfaf9531df5a9239e61f3813a7ae9024",
+        "edf6054375e46c7901f21eb24fa5f24f25c9647d8357b04e450a070d2adbbfc3",
+        "39e2a4ed571691acac85ea07e833a3c1461b3472f5d0e12baa4a93a4e1aaeb37",
+        "98874a00e1be41e95e644718670430911df29b99fc0c8c753ca3ee09b8300648",
+        "b312f31936038b2a28c9dc6e31bd9b046d0e0ac2d19318f3362b66947a29a909",
+        "bbb768844bf353722e878982e2203a56e02774ee7dcfd2794774e632fe93dee9",
+        "f1f063e875fa61c5494239bbbfde5909f956c50496bd8df593b202c8c1c5b9a5",
+        "05b5615fb61126b217dcb8e6acc60260536c11517304484ab7b4f3663ed34954",
+        "501c073f85741498022a314109d47be0f66f48f9343f9764882584d8caec5a9d",
+        "df5c12e10a11b66527758552f9c3a5347f3bbc3109e11fb7d48005475f78d7f1",
+        "04a15063b4a6aaba30cd1de4cf8dbba62af7b4aa18555bb812aa3891958b5e4f"
+      ],
+      "contact_sheet_sha256": "67dafd74b9916393933c589f82b650f48af8c29d19decf5242638b2032dbb9bd",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from 24 actual frames; not exact contact boundaries.",
+      "title": "Birthday cake, candle gesture and plates exchanged",
+      "tracked_entities": [
+        "woman in burgundy",
+        "seated man in gray sweater",
+        "woman in blue",
+        "cake with candles",
+        "plates with cake portions"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            2.79
+          ],
+          "observed": "The burgundy-clad woman places and adjusts the cake before the seated man."
+        },
+        {
+          "seconds": [
+            3.46,
+            6.25
+          ],
+          "observed": "The man leans toward the candles as if blowing while the woman holds a plate nearby."
+        },
+        {
+          "seconds": [
+            6.96,
+            11.12
+          ],
+          "observed": "The women reach toward the cake and handle plates with portions."
+        },
+        {
+          "seconds": [
+            11.83,
+            16.0
+          ],
+          "observed": "The women bring plates together and transfer support of a plate while the man watches."
+        }
+      ],
+      "notes": "Polished generated garden scene. Candle extinction is not established, and portions are visible on plates before some reaching movements; this is not labeled as a verified cutting-and-serving sequence.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true,
+      "approved": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. At an elegant garden birthday table, a woman in a burgundy blouse places a small cake with lit candles in front of a man wearing a light-gray sweater. A friend in a blue shirt stands beside him holding two empty plates. The seated man leans forward and blows out the candles; thin smoke rises. The woman cuts one slice and transfers it to the first plate held by the friend. The friend sets that plate before the seated man, then offers the empty second plate to the woman. Keep the three faces, cake, hands and plates in a stable medium-wide composition, with warm sunset light and the soft movement of garden leaves.",
+      "seed": 81234,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 107.64792772801593,
+      "peak_gpu_allocated_bytes": 75397576704,
+      "generation_manifest_sha256": "7406834ee23d09e9aafdd11a5674ac51bf9dff03aba90eeab89403c25a9cfe86"
+    }
+  },
+  {
+    "id": "ltx23_door_umbrella_s81234",
+    "title": "Pair leaves a doorway and shares an umbrella",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "186f111330ae9f5cf148a362c8fae09070ad3bc241dc91f3c88e5f94a523804d",
+    "preview_sha256": "9e12bd7b43fd72b130c0da50a88758b947c53ffb97dd0ca5d759e028e40bcd08",
+    "preview": "assets/ltx23_door_umbrella_s81234.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_door_umbrella_s81234",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "186f111330ae9f5cf148a362c8fae09070ad3bc241dc91f3c88e5f94a523804d",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "977dae35863885a872b9bc5477a94b74f00922e7ddcd1cbe0a39fe41ead82057",
+        "f2ee6d378b63b9092916377e0209269578e8d1905de678374db97bfd02841ad8",
+        "f76afd031b65323283c63e57f3d223789d98d384a2ae1865f36282ffb6699f59",
+        "ff52a1fae14d4378385b68eb26bb07e44edeacd4c8f0524cf73b9cd52f33fa29",
+        "c264d5b74620aaa1c8da615721f36e7f0e0d436b9a654be36d388d5d2d3ea279",
+        "2c92c586556030e3dcc50a8b671d9e7eb01c2d5be69b8a180cf0d3e5e4d03c6d",
+        "9576b51808a2435a9260daeea03b590123c8f174918f0cac2e5e9ec1950ee35f",
+        "f8d0d4fa547bfbf3cd2071d7eb13afadfb1b6286352597bff66c0d2b02eecafa",
+        "da4e20b3f026a4f7509bc0c59a5fc591b3702658ce29d547ea597ef52c46dd1c",
+        "b600c8305897535f7b15559862b701e047999943f8a36ee4383a391bae935f93",
+        "c6d73eba023730c648e10e12f17f931d09d38c69a2ded3e001936b7616c56916",
+        "25800eaa3f1e23842809d75d8f2be3ca749ebac41965485e750fb1cae26324ef",
+        "74d327e5f99336bdd90f30824df72ef208bf47bea9a366e6bdf566a232980a37",
+        "5e757e472f29e341f8397e563ae3c5bf7ec99dbb70bf1dd1f22e403071543f45",
+        "cde94a39253ba9c4bad8b7ba9a9ed9359d68dcc119677164ba2a9da7c410ba18",
+        "263842d408a80cc41f4031d370c804bb3a63596bf12f034c7bdc253da6aa139f",
+        "0cbf21700d3c6d02384adbf94449ada6032a1dfd984bdf7a471c4031fd750670",
+        "6b2ef7651eeb6371b6368b8a3e88553e3cbfd437428525d2eb0f5d6787036973",
+        "bf90a1d4031ea50f4acf3ef41b179cd2a855ce5293824e573617256276be195c",
+        "0f7e5c554ef356f5468519fa7c97f1127f64d5ef2dfc40c6e7a6bb989caf8b0e",
+        "f18382363f6df2e261ad2e36c128039bd90c677b8016642e9f1cbcbc4facc33b",
+        "4c24b73100f9b9a7a52d5c18bee35f4e9ec6907b3ba98057c15ed3cfe79a953f",
+        "962c3a96de19998c5b8eba6921204c5fb8db08bbded36db203dc871ba686c9f8",
+        "b9ffccac9604b9b7e39dd6e1063b1ee0844a393be291d5970767744492a9050b"
+      ],
+      "contact_sheet_sha256": "31cea8d911e311d1c04cf5327b2329afff432aa714f2c8cfff8a81e4ae4776a9",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from 24 actual frames; not exact contact boundaries.",
+      "title": "Pair leaves a doorway and shares an umbrella",
+      "tracked_entities": [
+        "woman in red coat",
+        "man in navy coat",
+        "dark umbrella",
+        "paper shopping bag",
+        "small parcel"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            2.79
+          ],
+          "observed": "The pair emerge through the doorway; the woman carries a shopping bag and the man holds a parcel."
+        },
+        {
+          "seconds": [
+            3.46,
+            4.88
+          ],
+          "observed": "The woman opens the umbrella above both people."
+        },
+        {
+          "seconds": [
+            5.58,
+            10.42
+          ],
+          "observed": "They step down and walk together beneath the umbrella, retaining their carried objects."
+        },
+        {
+          "seconds": [
+            11.12,
+            16.0
+          ],
+          "observed": "They continue across the wet pavement; the man brings his free hand toward the umbrella handle."
+        }
+      ],
+      "notes": "Polished generated rainy-street interaction. The woman keeps the shopping bag instead of putting it down as requested in the source prompt; the actual visible sequence is used.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true,
+      "approved": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. Outside a stylish apartment entrance during steady rain, a woman in a red coat stands on the doorstep carrying a closed dark umbrella and a paper shopping bag. A man in a navy coat walks up beside her holding a small parcel. The woman sets the shopping bag just inside the doorway, opens the umbrella above both of them and steps toward the pavement. The man joins her beneath the umbrella while keeping the parcel close to his chest. They walk together away from the entrance, sharing the umbrella as rain falls visibly around its edges. The camera glides backward from the doorway and keeps both people and the umbrella fully in view, with wet street reflections and natural rain sound.",
+      "seed": 81234,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 97.80465898499824,
+      "peak_gpu_allocated_bytes": 75410538496,
+      "generation_manifest_sha256": "7406834ee23d09e9aafdd11a5674ac51bf9dff03aba90eeab89403c25a9cfe86"
+    }
+  },
+  {
+    "id": "ltx23_clinic_handoff_s81234",
+    "title": "Therapy objects handled across a table",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "db101ff05121c0ea53494bca9b088d77839941bca28569b483673792d37ddec1",
+    "preview_sha256": "3ff6e69548ebf30a39c895d0141a56222653a1a7a4beb5504193fcc1a11eebc0",
+    "preview": "assets/ltx23_clinic_handoff_s81234.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_clinic_handoff_s81234",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "db101ff05121c0ea53494bca9b088d77839941bca28569b483673792d37ddec1",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "c80b2efc4ca53eef1c68d98a93ffdebb4454c2f1e8c662d03ff3e5a0cbda2e63",
+        "bbaa423df3168b5d217836b8a51bb283a918e14fa2bfbd3daaad7d237166ee62",
+        "7b017284bb86ba7a720b33b7f6aebedcb540733d4de7f521d6229aad9b67af28",
+        "8ba605077bd55bfc7322cfddcc35055ff6080504f0aa5bbaa8dc2a6ef3bfeb85",
+        "8735cc5dd1f29ef3454b1c24868070a5ee1c040b2c6f0f8bed5b6c2939d21463",
+        "645f34b7d1704db28ffed95a70b48d85521a4c2fd1ff01dfc59b64cdcbc94b31",
+        "3cf0074bc6fe136ab7e0a0a0c8a28dcbcc50645a9b762d800e86dc120714f8d3",
+        "2df4ecb8b6386f5f5e2f13938a22cb689f1a4dcebda9c69d4d307640dffd26eb",
+        "f5c95203235a91ca6ca9f9c1b33cc8b7240a770725075377ce3b1e25ad26aa17",
+        "3d105fdc6d00df613d9f12e2ac9a0c09cb7977afeaf13e2ecb2366e368ca8480",
+        "f1ab9099eb3fb36e7522ce5ee9e72ddc8c17e77744558fd70534353737f7dc06",
+        "d3a250fab40ef0dbfa522d40f3659aa289d94d94ee92ba61d64716fa0a65823c",
+        "c5515da0c11491550112c87f4cfe280143b518be79136f4d322fb4d9ddb45f8a",
+        "bef3d1277a7425fb7805c5def73f7a6e6d9429ed49819fb17545567c469fa585",
+        "4c208c92a310f841b29cf6af23e074edd88f41421bb7c10516b711cfb0285ef5",
+        "cf71402f9aa1b134f243aef63b3b7ba41900ee23376d8cb7d92b722f51be2483",
+        "a374bbecbd5dae07696e9fb9f5c3006fecfd95a4afacceec5496d2a2c07d85cf",
+        "da074e39874e0def98090ae4c08d7322fd5e814d56e5ec93e64bba816000a495",
+        "0c56c0b1fbe4f9d91475def692e9f4da7a36446bb26745f5f22e652ec6033d67",
+        "28e5b4a6ed3e9c71a194b1ea77f00ce0b4dc5500c86f42b49dc9263181751549",
+        "4a8096fa088b16f62e3ad24d1df612181791ed8249b2e7f11c7e0fc1f35c61a7",
+        "b4b6d2d3e61d3584538fb43efa1f8626a6ddd8beb7c9f6a0b759dc33ac4dc2c6",
+        "40677e4dda5d293359ecaa37f1f1067696ec7ea556bc1f862084c2c0ae10018c",
+        "8ff6f82b97d1d122f744c9e366d1903a74cdd6cb72ac64cd372306febfd894d8"
+      ],
+      "contact_sheet_sha256": "5d0d908361401c067d0d55a11a4246286b1a3a08aef7714ece1afcb43eda822c",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from 24 actual frames; not exact contact boundaries.",
+      "title": "Therapy objects handled across a table",
+      "tracked_entities": [
+        "patient in pale-blue shirt",
+        "therapist in green polo",
+        "red therapy balls",
+        "basket",
+        "plate",
+        "blue foam cylinders"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            2.79
+          ],
+          "observed": "The therapist reaches across the table as the patient lifts a red ball."
+        },
+        {
+          "seconds": [
+            3.46,
+            6.96
+          ],
+          "observed": "Both handle red balls and bring their hands together over the table."
+        },
+        {
+          "seconds": [
+            7.67,
+            11.12
+          ],
+          "observed": "The therapist places balls near the plate and basket; the patient lowers a hand to the table."
+        },
+        {
+          "seconds": [
+            11.83,
+            16.0
+          ],
+          "observed": "The patient reaches toward the basket area while the therapist lifts a blue foam cylinder and holds it upright."
+        }
+      ],
+      "notes": "Generated rehabilitation scene with several similar red balls already visible. Do not infer that every contact transfers the same single ball, or that the patient receives the cylinder; exact object correspondences need closer verification.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true,
+      "approved": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. In a bright welcoming rehabilitation room, an adult patient in a pale-blue shirt sits beside a low exercise table. A therapist in a green polo shirt brings a small red therapy ball, places it in the patient's open hands and sits opposite. The patient slowly squeezes the ball, then extends both hands forward to return it. The therapist receives the same ball and places it in a basket on the table, then helps the patient reach for a taller blue foam cylinder. Keep both people's faces, hands, the ball, basket and cylinder visible, with gentle daylight, natural body movement and a quiet clinical atmosphere.",
+      "seed": 81234,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 98.68052366800839,
+      "peak_gpu_allocated_bytes": 75410636800,
+      "generation_manifest_sha256": "7406834ee23d09e9aafdd11a5674ac51bf9dff03aba90eeab89403c25a9cfe86"
+    }
+  },
+  {
+    "id": "ltx23_warehouse_scan_s81234",
+    "title": "Carton presented, shelved and checked",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "d6fb84c76e16d2ae6c68414cd2814da681a8580101df46f9b459f072e6068c9c",
+    "preview_sha256": "aa59084d5bf385e7abbe3c198141f5b3f24433b6db5be4184aff4b7f1e63dd09",
+    "preview": "assets/ltx23_warehouse_scan_s81234.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_warehouse_scan_s81234",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "d6fb84c76e16d2ae6c68414cd2814da681a8580101df46f9b459f072e6068c9c",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "aea5836ce46cc183cc8d4805d93bef67dfee81856628ed965e8811f4ebae0bfb",
+        "dd0e135db6acf2280810e11291e1afc66c47448f25a1f4f6806fb9cac7c94dc1",
+        "de6509e8b9c84d3cdbb927eca3439733bc8d411b0261d4bc84941ab2dc5a8610",
+        "5fd355c3669886b5d77a10a93eafc60c3d3d5bbf1de082d01f949ddd78aad7cd",
+        "4cbb4ca08853248c7d6b1142fcbf5fa7ff0d0e6f1c912a83d8d6013d12ace265",
+        "13beaa8c68e86099be2d7f0480e32106d1f8b39587cc75310475a168dbe44cff",
+        "4b26fc81fa384e524776d6e14aac7eaa0d386816ddc5b433f934e961317ccb87",
+        "1eba6455c89c549e0b56222471896599e9554faeb63cade08ae14fd32bba78cc",
+        "8982fc65a45a2f5b1381ff233b56af37f4f8bec8b9e58500df3c9ad937778ab4",
+        "10fdb4dc1eba4e4eeae671d52574dcf357cddab8d48b4408663e95f506bcca7c",
+        "17f36277a0369ab423d83497d02b6ea47afc3918014a0f59039fd085a7dd0b33",
+        "42f1a3387273607dab61ab0a927af3e463c30cd2ed63820283539d4531fab5f8",
+        "6d42528b52db6d4bd4d204b08a9fdbb1b1f05d292b6d5fe26a791b7d088b5783",
+        "9f477d0e623c6dcbdb2cdb964a0c67afefbf43766de8746164877b0e835a56ab",
+        "0a1efd139ff502a058ea931c5829c67d9ce34e354ab483a1d1c2175de46d97c4",
+        "f1c4b47752b62a6d888947690d06fc55cda620b7ccc2ad68e0d819e31b37da6a",
+        "077bff381a5134d5012d042a56fe8da1e6d57ae557dcbe580e04d9556cf32b65",
+        "54eea39b010ad5ce13fa35dd5da68ac5e7b7677414118a843dc000989b2a78e0",
+        "0d0f9cab80a53b78c55732fe48745e7050e9272634d37f80817804b0724aac97",
+        "a00c3e00af08ff3f44a24eb8ad998a035efa487b0d3a27bc49d661fee6dcdb52",
+        "afca4e85deb84950da7ebf20951ebc24bc93868b23bf1e36cd2f888fa1e595a9",
+        "885cacc0aaea470ccb779c578c963f71305f5f7dc87bfefe64291362dcec707f",
+        "e4249bbf07cf6090da5b6ca014a48d7273e72206135cea8e91001ae98a124b58",
+        "6bebe9ec7575ccc67cbfb28384843c2eb75b960c9bf360c1a89596e70233cf36"
+      ],
+      "contact_sheet_sha256": "8ddd917e919d3031bec9de92cc08d23740e23d4b503922269d80bd55d17071b3",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from 24 actual frames; not exact contact boundaries.",
+      "title": "Carton presented, shelved and checked",
+      "tracked_entities": [
+        "worker in red shirt",
+        "colleague in blue vest",
+        "handheld scanner",
+        "cardboard carton",
+        "shelving"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            2.79
+          ],
+          "observed": "The red-shirt worker approaches the shelf carrying a carton."
+        },
+        {
+          "seconds": [
+            3.46,
+            6.25
+          ],
+          "observed": "He presents and rotates the carton near the colleague's handheld device."
+        },
+        {
+          "seconds": [
+            6.96,
+            9.04
+          ],
+          "observed": "He places the carton onto a shelf and releases it."
+        },
+        {
+          "seconds": [
+            10.42,
+            16.0
+          ],
+          "observed": "The workers look toward the shelf; the red-shirt worker reaches for a carton while the colleague consults and raises the device."
+        }
+      ],
+      "notes": "Polished generated logistics scene. The device is presented near a carton, but successful barcode decoding and exact carton identity among similar boxes are not visually proven.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true,
+      "approved": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. In a clean modern distribution center, a worker in a red work shirt pushes a trolley with two taped cardboard cartons toward a colleague in a blue vest holding a handheld scanner. The worker stops the trolley, lifts the smaller carton and turns its barcode toward the colleague. The colleague scans the label, lowers the scanner and points toward an empty position on a waist-high shelf. The worker places the carton on that shelf, then reaches back toward the second carton still on the trolley. Keep the trolley, cartons, scanner, shelf and both workers visible in a slow lateral tracking shot with bright even light.",
+      "seed": 81234,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 97.70768985699397,
+      "peak_gpu_allocated_bytes": 75411587072,
+      "generation_manifest_sha256": "7406834ee23d09e9aafdd11a5674ac51bf9dff03aba90eeab89403c25a9cfe86"
+    }
   }
 ]
