@@ -201,5 +201,630 @@
       ]
     },
     "generation": null
+  },
+  {
+    "id": "pexels_5135470",
+    "title": "Family breakfast: serve, return and help",
+    "media_type": "live_action",
+    "source": "https://www.pexels.com/video/happy-african-american-family-having-meal-together-5135470/",
+    "credit": "Vanessa Loring",
+    "source_sha256": "8385d98398b2e49f2f0c74f3229cdc2712a81f8a0ee549eea4f17b1a3282fe8e",
+    "preview_sha256": "fcf8b1c9bd9d16dfa36f52adb1ea577935b7bef621c65f44f1ce3d5e525327bb",
+    "preview": "assets/pexels_5135470.mp4",
+    "duration_seconds": 19.92,
+    "frames": 498,
+    "source_only": true,
+    "review": {
+      "id": "pexels_5135470",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "8385d98398b2e49f2f0c74f3229cdc2712a81f8a0ee549eea4f17b1a3282fe8e",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "b75313a3e324c24eee5b123f39850a28340e38f0c0e7872674a8097d77f3b2a3",
+        "7a4ee5d6ed995e7effc8d152ce00db72749a94e7a03dc985d198c4f380d98ff0",
+        "9cf47e58688ee3fa5ba0d5e718a34f76099a73787743c29ebeb5544b8cbe67fa",
+        "5f287c059528d394c12f454f528faca2480fd8343781604b4a85a5b166e03e86",
+        "319775de9f0212e596a02bf5a257ac0184f65b556fa4233f4d6fbf338958ba80",
+        "505a8b8f750da4c49c7007ac6af1bd3364747f8aba6f698a451fe081f547e0a6",
+        "844d1d80a7e17b09b73c05a421ffec5a9cce480375cea39c166d95c48966a1fa",
+        "2666e79d6a571cd80ff90b30f75dda3b461a1d246633e5564f6103645bcfb8c7",
+        "9709a2606a96722e596242ab1281f0fcdf000c3cff056ca528d7a2d99475de89",
+        "153a0a5ffc2640fd2de7df7eda51a0bc779928f871b249dff6b3d5db5df58a21",
+        "47e832e1d86454c347c809eda045d48db714520cad5bf1a04c18bbf59d7d9099",
+        "559c7883aaed51e460ffd379687e5e5ee6ee9d7f998242e9baa31c9c369fc747",
+        "c4489962f01d87c7ed8e99c3a245590aea6f022df979267e9344256a138c6d57",
+        "538051490c9915a1678e04fda4de1c41305576fcd323c63d5ff67807ba693f3f",
+        "dd66da30699f2d8e02388519b6900d49a5c3d2b873703b568eafda0462637469",
+        "0b21b2e39335a348d40795abbd4e66e11e01b5d05324091bfdd19fd5fc972d33",
+        "979bde3354120e2c61d94d03a309793e6b172211cc4e0d38214924fcb9699474",
+        "db5fbdf07133af79692595e459c47f8a310fa458ad6b97a5d70b8ad47621030d",
+        "23c74138d33a4f0ebfb8ac1a1a607552b979e320834f2f5bcfeaa260b84a40e2",
+        "80f90b85a2cbc3198d03e19249b822cc8ef4a65b521f342454ad0261665529f0",
+        "aeba3822dbff6f3edc7ba1d29d84b65c29c6624ec2c410ddbb1fc22db7a4a185",
+        "e0ac14603cbb82d99d98e6b9167975d686b3500215f2a36992f86ac2198b9537",
+        "21c898d74dc380b487be6fec68992585839e7de778c8a9549a7dc5b5e9604469",
+        "157997d489f3212a4198bd248a05ba1c6564940b6046850a232d9edce03ac9e9"
+      ],
+      "contact_sheet_sha256": "5a84c46fc1771fed11387acf4adb0ab17818d69bd970ba073495e93e600facaa",
+      "selection_uses_our_model_success": false,
+      "approved": true,
+      "title": "Family breakfast: serve, return and help",
+      "notes": "Bright professional kitchen scene, multiple moving participants and connected serving/assistance. The exact small item handled at the high chair is not resolved by the sampled frames.",
+      "temporal_annotation_precision": "Coarse intervals from 24 sampled actual frames; no exact-boundary claim.",
+      "reviewed_model_edit_outputs": false,
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true,
+      "tracked_entities": [
+        "woman in purple top",
+        "child in high chair",
+        "boy in dark top",
+        "girl in light top",
+        "man in patterned shirt",
+        "child plate",
+        "kitchen island"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            3.44
+          ],
+          "observed": "The woman carries a plate to the child in the high chair and places it on the tray."
+        },
+        {
+          "seconds": [
+            3.44,
+            5.2
+          ],
+          "observed": "She moves her hands back to the kitchen island; the other family members continue eating."
+        },
+        {
+          "seconds": [
+            6.04,
+            11.24
+          ],
+          "observed": "She leans toward the child and reaches to the high-chair tray."
+        },
+        {
+          "seconds": [
+            12.12,
+            19
+          ],
+          "observed": "She continues assisting near the child and tray while the older children reach toward their own food."
+        },
+        {
+          "seconds": [
+            19,
+            19.88
+          ],
+          "observed": "She straightens up again with her hand still near the high chair."
+        }
+      ]
+    },
+    "generation": null
+  },
+  {
+    "id": "pexels_6715794",
+    "title": "Doorstep delivery and device confirmation",
+    "media_type": "live_action",
+    "source": "https://www.pexels.com/video/man-delivering-a-parcel-on-doorstep-6715794/",
+    "credit": "Kampus Production",
+    "source_sha256": "a27b1204d6a36300c1a5199dee6ac9e32fbe200ec617dfe9d4765622bcea3966",
+    "preview_sha256": "6629a3339111c3ed7b2c33cae70ff9b081fa7f9113074d844057a2df96ce9244",
+    "preview": "assets/pexels_6715794.mp4",
+    "duration_seconds": 12.56,
+    "frames": 314,
+    "source_only": true,
+    "review": {
+      "id": "pexels_6715794",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "a27b1204d6a36300c1a5199dee6ac9e32fbe200ec617dfe9d4765622bcea3966",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "667bb96a682e5c24fcb96c6d47411212ed3447c5c5fea7e79d541c21ee6f8ed5",
+        "f815ad4ce428d8b71b45d1103082f836a5123a808051511851374b8c60051be9",
+        "e7cc12c230c30e0ea331b9b0dda8ee2d841d6b5596f17fe57216762d1047d309",
+        "30c2b7c4937b41b10b30d79cb21f41505def85610a8f289659608526061b1771",
+        "4a71d03211a32d60c2f76a311a972e679fd103c0aaf97a6e550719e079a2d4cc",
+        "e8a72b18892df87b225cbda2f7af7f8bd0c98874b19ef038b26e72adfba810c8",
+        "f63a441e730bf4b7fa1a75565e61f28c4112db46d162944e8e919b2134b83134",
+        "c6636414fbb7fb61f400fdb4d21ec37c42392f114c29366de212800a565bcbaf",
+        "6ceefd7c2cf8ff673e84ee103ca8f9f2fa90e9162e01e78e3737d63cea769510",
+        "48b794b36fbbe35e52dcd35faba5cf086f87b101f4dbf9955e2f7f659ee94df6",
+        "cd80f04adf57706e632ace298b4ba9cbeeccd06adca8e144d1b11c5f9d97abc8",
+        "c46fb37aa16677a1e0ecb8d5f31d3166108ea02eb20949ae029af95eee60c940",
+        "5f2b084ee8de4d9918cce4dd396a00ef09ff9566bc730b7317d53e8f04fb47cd",
+        "6ef2b099571c43f261aa3bd06e010cd4517cad46cb0b72b72aa11036cca24d0d",
+        "508275075b86d7590a2566975f593a8187d0fc0b2e9582e4d8856b0067d65de8",
+        "798582acd4d7b356d1b948502e7dcaee0c111df94fee3f1cb577bbf8f2813a7f",
+        "714bf1a8c7e8d4808a5dabfd9c50c951919037843e3887d99331acfd166dedf0",
+        "d6cfb7b63c31278a5f8a900a1dcc318a0ea4df9862e775b47ac0da5e886a9de4",
+        "6527d42af4c97b82b22f35728eae64f8c24a6796987252f56e3829e8e75e8c7c",
+        "91852728f12ef90e28421455a7b982a0563d3e021318a32fbd0925b0d7b591b9",
+        "fac93dfa0f89bddbb86c08e4a591eccfdd8c05e77a524d5a8d437b912b1f5de0",
+        "5de42c97f163d2caf88b4e050e642170dc1436620540cdcb4962c2d4d35e23c6",
+        "88b336bbf5d714e357f78fdce83a62bee5195cbed0999c04b6436502e03f5a36",
+        "23093aa75ed349c5f7dbe74dd92f4675acaf7c6b05103fbc9e44092df2b91e8e"
+      ],
+      "contact_sheet_sha256": "57a3098b73a2516bc0748b360682721cb05c97867ce9f547e3acdf2367b77dcf",
+      "selection_uses_our_model_success": false,
+      "approved": true,
+      "title": "Doorstep delivery and device confirmation",
+      "notes": "Clear connected arrival, transfer and device interaction. Do not infer a successful electronic signature or exact screen content.",
+      "temporal_annotation_precision": "Coarse intervals from 24 sampled actual frames; no exact-boundary claim.",
+      "reviewed_model_edit_outputs": false,
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true,
+      "tracked_entities": [
+        "courier in red uniform",
+        "woman in black",
+        "red parcel",
+        "handheld device",
+        "front door"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            2.72
+          ],
+          "observed": "The courier waits at the closed door and raises the hand holding a device toward it."
+        },
+        {
+          "seconds": [
+            3.28,
+            7.08
+          ],
+          "observed": "The door opens and the recipient appears."
+        },
+        {
+          "seconds": [
+            7.64,
+            9.24
+          ],
+          "observed": "The courier extends the red parcel; the woman takes and supports it."
+        },
+        {
+          "seconds": [
+            9.8,
+            12.52
+          ],
+          "observed": "The courier turns the handheld device toward the recipient and she reaches toward it while holding the parcel."
+        }
+      ]
+    },
+    "generation": null
+  },
+  {
+    "id": "pexels_8938184",
+    "title": "Parcel stack handover followed by device interaction",
+    "media_type": "live_action",
+    "source": "https://www.pexels.com/video/man-delivering-parcels-to-a-woman-8938184/",
+    "credit": "Nataliya Vaitkevich",
+    "source_sha256": "59e47519e3bf022f7f707036db16e75aa45ab281cc23861015a2c5598a3d88f7",
+    "preview_sha256": "12dd21ff7cb8add45c06ab3c0333de2607191fb0604536cb2a5d7c20ca658640",
+    "preview": "assets/pexels_8938184.mp4",
+    "duration_seconds": 15.048366666666666,
+    "frames": 451,
+    "source_only": true,
+    "review": {
+      "id": "pexels_8938184",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "59e47519e3bf022f7f707036db16e75aa45ab281cc23861015a2c5598a3d88f7",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "1678ff95258dcda34553884b9e6d69eb000b8bbd1bdc7b9628f33b6e4f53ad90",
+        "f99165b21fe1953feb25c5a1e0686f523234f587ee5400d299b58f1cb67bb447",
+        "cac95730d81cf1a1ece9e8bdca84c237d95b808f7dd7e5d49fed382dd17b94e5",
+        "d6e6fb1ee7a22795c9eba757084636c85e8570c7345c6292aa8248fe57cce667",
+        "f4ebea02761fc5c97123ae96ed19c44e2b66ec490a17dc95ee20b0fe1da8f09d",
+        "9bc1ad029bb5b89671a8731b43f4e07fa659e7a4168deb914503cafc57e87f2c",
+        "621904d144fb7904ea10eab1260cfb73a8c3b71a711f48170d89e4cd3647b662",
+        "9266ea9142316e9542613f3706e6e6f23261618a1d3f885bfda274cec5825d9d",
+        "6ec2e1de67a48ad5603237e1264674e0e05c84c202bc60de2e5f51ae91e15438",
+        "8315bddafd4174b3b57f4df695a9545aad7cceaa923c063cca3445913e447730",
+        "dbe693ba23c0e7d2c18225e6c3b946d6a5998bcc5d1ce353a1aaf02372cda76b",
+        "8327c46235eebad6e0d223f5edc84522460504cb2153412bf73df04709327cf9",
+        "1b5d8e558ec29bed0c7bb0d0bc066c92708574cf94915d7f7b31f948133b18f9",
+        "0a132c50939a9375d6390dab3f1eeab006cae39badb9ab5159cbb9b57923fb85",
+        "94048fdef83b058eb0434b9a078608071b4a0739b5d41681a403db38cea81087",
+        "e3dd0558d552d4c06e1e74b89a2c14fe36eeb3d896b6035e684feb1587db9e02",
+        "37b5106975176ec2dee3037febf278f9e25a9477b8283904fe2ee0c187c72fbf",
+        "2a64d60b4dfcd0d29a79a084bf51d0fe7bd047c62a46963a3feaed7a1d56846b",
+        "d81f32e9ec1177438062d823543bd33319b6a17eb90e0a46a1da081430f96266",
+        "a3f76167b87d5262bf2a6626e7f885c42d4266b45a331a6aa2493ca542ae23bc",
+        "a0171e452320e6627c55b82b4999723df944a04e329b8b5c9e67d48bc9628241",
+        "5458d8ceebd8df0dd953eb1a222613e98e1e449aa6346984e0f321c2c1b46f4c",
+        "2824dbbae5b919fd66864114d595b960ec88641b17b641fc49182b5633ffe7f6",
+        "742893a77034967c6b1f2711fbd6359224d38f68aca822e4268efe7a843a43da"
+      ],
+      "contact_sheet_sha256": "6a1f5f4f7275a3fb4765b09ea1943347f18f904f7b62f53c0795320fa8b6a8fc",
+      "selection_uses_our_model_success": false,
+      "approved": true,
+      "title": "Parcel stack handover followed by device interaction",
+      "notes": "Polished outdoor lighting, stable identities and visible successive ownership/contact changes. Screen content and signature success are unknown.",
+      "temporal_annotation_precision": "Coarse intervals from 24 sampled actual frames; no exact-boundary claim.",
+      "reviewed_model_edit_outputs": false,
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true,
+      "tracked_entities": [
+        "courier in beige uniform",
+        "woman in blue top",
+        "stack of parcels",
+        "dark rectangular box",
+        "handheld phone",
+        "doorway"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            3.9
+          ],
+          "observed": "The courier approaches the doorway carrying a stack of parcels."
+        },
+        {
+          "seconds": [
+            4.57,
+            6.54
+          ],
+          "observed": "The woman takes the stack against her body and the courier releases his support."
+        },
+        {
+          "seconds": [
+            7.84,
+            10.44
+          ],
+          "observed": "The courier operates a handheld phone while the woman continues holding the stack."
+        },
+        {
+          "seconds": [
+            11.11,
+            14.35
+          ],
+          "observed": "He presents the phone toward the woman, who looks down and reaches toward the screen."
+        },
+        {
+          "seconds": [
+            14.35,
+            15.02
+          ],
+          "observed": "The phone moves back toward the courier while the woman retains the parcels."
+        }
+      ]
+    },
+    "generation": null
+  },
+  {
+    "id": "pexels_5586530",
+    "title": "Basketball drive, shot attempt and recovery",
+    "media_type": "live_action",
+    "source": "https://www.pexels.com/video/men-playing-basketball-on-basketball-court-5586530/",
+    "credit": "Tima Miroshnichenko",
+    "source_sha256": "f78939032ceb0fb5130f6dbdc3694c0e0693e771d324bbe20b838f711b69e003",
+    "preview_sha256": "d42f6a0e944abc872dcf7409a4f4708ec57adbbe7a15de1d2f7cd6a73591ab42",
+    "preview": "assets/pexels_5586530.mp4",
+    "duration_seconds": 12.88,
+    "frames": 322,
+    "source_only": true,
+    "review": {
+      "id": "pexels_5586530",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "f78939032ceb0fb5130f6dbdc3694c0e0693e771d324bbe20b838f711b69e003",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "fbf96ba5c331aa550d8755f1f794d664ace1e323e8010d2da4e56cdc929a998d",
+        "7762e2425b7702905ce8cbd6b6f56a4872ee727791703343b1c5d1d1c3858276",
+        "7457cad5b622756fc5b0af5b336b06ae039ff3c5c6aea59e0e387994ae24c086",
+        "08f5956792b0fe02c04882487454ed1d161a5299a695f681548e74a21c91831a",
+        "9d1daaa8aa7af5496a235589d98aa67ce72f612191b84dee577a265636460371",
+        "32fcfdd2792b91811eba92a33aac67cada90f66da083cc934b247d19f55f8f23",
+        "220f7cd722ee0fec3c29f8554a90f8f0c9be7456124e9942652519aeea161890",
+        "bb6174fd8462f24e98f283af9893f49d5bed6fae0822f9b52a4f9f09bcb59478",
+        "9aa29adffd1c5530658b6a3d0df188731c3df770694ce80c8dd90643d7eac240",
+        "4b0978049c1a68f11d756d0fe442d679f332a9f3e5c0585840191611a6b02047",
+        "b26dd9bef44251ebc36551ce7055df67910c3b5f3691be684df177161fe8268a",
+        "40fa163aaf7e821f7eae5e03cf1bdba092fe05b4add15e5276b8eda51532913f",
+        "cbfc59b2ff0b51a68aa6ebfd7e37733f7b21fcd24284905b3c1664d3af63a605",
+        "d1f2094f9b7d61008b1b282bdce51fee64bb210ee61c4107c14ed939421422c4",
+        "698962fcd355dad086c7a21ab964ac100753e43e2dac9f479345a103cddfe199",
+        "d31708c0a25494cb56f242ac23540beeadf5b23c5c3c857290e2df8931c79820",
+        "2ee0b05165bc742990e8be4a33af18bc106afc1f3a4e0a2e55dd0e4e84690acd",
+        "c1583b03c8ceddc06a9ce685bfef11115cdc88fca104deb25f1b92030d6dbb7b",
+        "ef8f1bc298346c8ca9c07b6df63e53ecdda251321e3923f7eca8eaa4d7a7b158",
+        "b28af9c5b954355974a89806a0a33e8d39016915e4c7fd5992d459b724ea02bf",
+        "49b8c6c28ab5a0a5aae39c609e68db537264e9d2e9e4c20ea0954d0ae81c8095",
+        "7306b6430be9db0cff7ee7180e1553e005e7eea44e5c595f3046b7e7327321cd",
+        "be23ea976d317ccffec62b4f5b12d4d52ccb3e984f185c0f00c8845e10746a59",
+        "e7679c90b0377c3f672fc2b3dc612e6d3fbc7bcd52e1af121888a666399d91c6"
+      ],
+      "contact_sheet_sha256": "cd12271ca15214d9375528d4736c28873ff1787f497bc11902599488817a7422",
+      "selection_uses_our_model_success": false,
+      "approved": true,
+      "title": "Basketball drive, shot attempt and recovery",
+      "notes": "Continuous portrait-format sports action with connected attack, defensive response, attempt and possession recovery. Exact scoring outcome is not annotated from these sparse frames; preserve the native aspect ratio.",
+      "temporal_annotation_precision": "Coarse intervals from 24 sampled actual frames; no exact-boundary claim.",
+      "reviewed_model_edit_outputs": false,
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true,
+      "tracked_entities": [
+        "player in white shirt",
+        "player in black shirt",
+        "basketball",
+        "basket and backboard"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            2.8
+          ],
+          "observed": "The white-shirt player dribbles facing the black-shirt defender."
+        },
+        {
+          "seconds": [
+            3.36,
+            5.04
+          ],
+          "observed": "The attacker drives toward the hoop while the defender turns and follows."
+        },
+        {
+          "seconds": [
+            5.6,
+            7.8
+          ],
+          "observed": "The players jump near the basket during a shot attempt."
+        },
+        {
+          "seconds": [
+            8.36,
+            10.6
+          ],
+          "observed": "The black-shirt player reaches toward the ball beneath the hoop as the players separate."
+        },
+        {
+          "seconds": [
+            11.16,
+            12.84
+          ],
+          "observed": "The black-shirt player bends for the ball and returns toward the camera holding it."
+        }
+      ]
+    },
+    "generation": null
+  },
+  {
+    "id": "ltx23_gift_exchange_s81231",
+    "title": "Gift offered across a three-person conversation",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "7aa7dc52ab65a529dbf500ade0bb824c60766bad854889691458c1845b641896",
+    "preview_sha256": "f1f9231cf1a96d905b0a34cca4b64bb4c2e907915caa91c9c01698b7d2fc85a7",
+    "preview": "assets/ltx23_gift_exchange_s81231.mp4",
+    "duration_seconds": 12.041666666666666,
+    "frames": 289,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_gift_exchange_s81231",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "7aa7dc52ab65a529dbf500ade0bb824c60766bad854889691458c1845b641896",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "280074341928c83e14b69ad969094dbdb68a6f21772fa1d405adb3e73c3d8821",
+        "501015a0f4d6b2b4adb5cb0830007494d72d3f71369187f4e73b9c9c3e6e3782",
+        "0f993fc87afe01e78e566031ee5f7078ff5053369fcacdf7ff10e4cd979968fd",
+        "6b1f23f06067eb3e8781c3a30094222e25d53a11bb730354fbe3807a95538f6e",
+        "aac59dd4064bd97c1c44ba737f6fb03f8f1af14fba189848b0007befa5f02bc8",
+        "923e11adb859360070eb81d61f7a31db1968337bd1434aada1433d3339a6bce7",
+        "560a80aa2f7bdcf3706395513f436e42c7973771de50516655daa88ecfb6133b",
+        "7b464fe41d6000db92233303d6770e8d312ea59781c01517b70e08845d86c165",
+        "af4e88abb22e2e7974c2f9b079192fbdddd9dbcbdef56815351bbfbe55b642ac",
+        "5501c4374a6f8122fa8e905918aadd64d6171c7d277ed71855ae44ccae7b7534",
+        "7181ef62fab0e296d4cd94e5602f2bcb10ab72a3947bfb08160e2996f22e0409",
+        "cc36382a90059c6c7e0b32c77b5d8cf6cf11c11d97e69e7775c69a35188cff3b",
+        "aec04e9fa3923eed5593621d0c4712e87b5b5659caf56c6f04bddd8f189dc14f",
+        "cf2931d8510a80301fdfae9111747ffa3f89d629a1d7487c609c5c564db03933",
+        "30ab028b0909006331b6605cbea224889aeadde27f513a1f6a1e1c0e3d5c5e3f",
+        "64c1033025cc72b21812f4233d6bcb657a7d2f931ba2b4c8faf14b7121835c79",
+        "7eb4b7df34137a7bbfe4ee768d539a2ce2d36e9749687c18b9ef5c120e857a97",
+        "c42dccb47a5b86e36d0d2820bd6d76d33af8b27111ab250ee2925ceede234228",
+        "55c9d969a51834a41adba6575a5211ebe04ffd062fd283a7fe67fcb21fd2085b",
+        "d9ced71e6cdf5744ea6e1076fbe35f0e00297176d402f3c6a5ad70dd0bc361a3",
+        "aa83399bcfff35ed82591c7b3c66f87b57b8f1df82c77236136ba93455ccb4da",
+        "f7be74dfb47967e849d4cd7881898846b353234964be8757476e7af3d6f475f6",
+        "f8460033ec48c6e30870cd681f0bd1c38a4010203524154facec0ae40aad8bde",
+        "9a5b3926a6b525c7ea465842443e87b22a8e4344b1fba22fd9abbbd17bf3a77e"
+      ],
+      "contact_sheet_sha256": "b95802d8e2033085eb445a2bd03764ac2186a039a8d3ab536949d405e04e7506",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse sampled-frame intervals; no exact-boundary claim.",
+      "title": "Gift offered across a three-person conversation",
+      "tracked_entities": [
+        "woman in burgundy dress",
+        "man in navy jacket",
+        "man in green sweater",
+        "gold gift with red ribbon"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            1.58
+          ],
+          "observed": "The woman brings the gift between the two men; the man in green reaches to touch it."
+        },
+        {
+          "seconds": [
+            2.08,
+            3.67
+          ],
+          "observed": "The woman supports the gift as she turns toward the man in navy; the man in green lowers his hands."
+        },
+        {
+          "seconds": [
+            4.17,
+            7.83
+          ],
+          "observed": "The man in navy reaches across and supports the gift with the woman."
+        },
+        {
+          "seconds": [
+            8.33,
+            12.0
+          ],
+          "observed": "The woman and man in navy look at one another and the gift; the man in green lowers his gaze and folds his arms."
+        }
+      ],
+      "notes": "Polished generated scene with three moving people and visible changes in attention and hand contact. The actual take includes an initial contact with the green-sweater man, which differs from the intended prompt. Shared support of the gift remains visible; do not annotate a clean sole-owner transfer.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true,
+      "approved": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "A polished live-action film scene unfolds in one continuous medium-wide shot at an elegant evening gathering, with warm amber lamps, natural skin tones and a softly moving party in the background. A woman with shoulder-length dark hair in a burgundy dress approaches two friends, a man in a navy jacket on the left and a man in a forest-green sweater on the right, carrying one gold gift box with a red ribbon in both hands. She stops between them and extends the box toward the man in navy, who reaches forward, receives it with both hands and smiles at her. The woman releases the box and lowers her now-empty hands while the man in navy holds the same box steadily in front of him. The man in green looks from the gift to the woman, his smile fades and he folds his empty arms against his chest as the other two continue their conversation. The camera makes a gentle lateral dolly while keeping all three faces, hands and the gift visible, with natural real-time movement, soft party chatter and the quiet rustle of wrapping paper.",
+      "seed": 81231,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 289,
+      "native_fps": 24,
+      "generation_seconds": 181.47241024300456,
+      "peak_gpu_allocated_bytes": 75397576704,
+      "generation_manifest_sha256": "f4e843a0b8e06fc673d36f5cb0400e518408caccf0727e7a90309b8ee54cc799"
+    }
+  },
+  {
+    "id": "ltx23_restaurant_service_s81231",
+    "title": "Two diners served before the waiter departs",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "87054abd00bb16ae2afc74f58b7c6d7256393a9bbf0d476223c9cf4159748ca1",
+    "preview_sha256": "35743636ac96d95e406b44852951809b28ec9ae5b56094296bd1bf640349697f",
+    "preview": "assets/ltx23_restaurant_service_s81231.mp4",
+    "duration_seconds": 12.041666666666666,
+    "frames": 289,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_restaurant_service_s81231",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "87054abd00bb16ae2afc74f58b7c6d7256393a9bbf0d476223c9cf4159748ca1",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "7669fd7cdcfbde4ecf36d2d983585bb5eee6328a91292ae4e8443346416a6a8f",
+        "8e68ef641d3c185c6833f9c5c2b868126a2e988ff65e550e6c1aabacfcb1201d",
+        "ce6042548090a5f3b29b9d73402f4eb2a86512498fcbf4e37c04cbd2dd97660f",
+        "4da5109c93e34ec10753349a8a751c8e221407d73d1696a96c46b20467eb9136",
+        "11b95fbc3a93615cc249c46fca97756790bb3ab599f465e200d2ee8f79b016b3",
+        "ddace9c70f527869549cc0d65f982d60bf1169e0553784bb47321f25adc34642",
+        "a407035bca4e4efc36ecabf2db299e56f42789fbe47d70f4935144109bcb031c",
+        "fbc380fa81f2bba7f7795d8dcb67a9f5b2814144f8f39e51d5eef915d54ed308",
+        "fade4573fe0f2c3035567a47b50e6b88c02638bb9bf2ca76e526c55b2b9ea65b",
+        "65705ce2a785b61c5305dc48dba23c3edb917110a4ddedea97516917fdc32a6b",
+        "dffb6882f0a2d39cda76cde878a5a8a7ee3b174a85695f40cd7f8b80c981a8dd",
+        "a4caa079efc9acef2ba2e2f0231e2f9f22ac81959c10cb20b58efc150a0acc7a",
+        "760b189cc1a9c28619adc1098d17c649fd26f9b1a4ef74f8443fd1babf0ac94e",
+        "d24ccd4021327eb9d336aabfe4339f78fae1183e635f7867a72290b2d5fe085d",
+        "5c0c87bf074b34ddf5030ced50a50f6d2120911c8543c40e905c178a31ea964d",
+        "129d8f5e2325f9d222a608d7ef0e0cda402e999512dadca5e274a015f2102ea4",
+        "c31c7be5af16bc5e55691b95a9597613854c39610a84c1c4d485a4795a0c5d85",
+        "e343227d35abcd9a1c1ed93a5e60614a83b23d5b80cd6e2c8db78ab10c24685d",
+        "8c16ef502b020137704574d2cad8232499c83d5396ab0c056915e3df3a4763f3",
+        "395b6ccee4782083050a17ecd60be333353f3f24630ff8ae368284e5061ffe68",
+        "2c2c3fcafcdfd112e9203c0015603b8fa8fa08957a9cb6c740820080f9745464",
+        "829e034eb5607354209957b016e30100ef1cb62589f6038e62968c4578f35212",
+        "cd1fa1206ca57ce38e455cfb38be011eb6a77f038fe4163f8b82cb9e9d0be295",
+        "3459c5ce0cccff8f7b0f233f341b9980ff6ed975f46089e83ea697dd0d12ffba"
+      ],
+      "contact_sheet_sha256": "b2f30cef921e45e8eb88a050ddd63054a24f88f3156d3bc473f2888906e19de0",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse sampled-frame intervals; no exact-boundary claim.",
+      "title": "Two diners served before the waiter departs",
+      "tracked_entities": [
+        "waiter in white shirt and dark apron",
+        "woman in rust blouse",
+        "man in pale-blue shirt",
+        "dining table",
+        "plates and glasses"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            2.08
+          ],
+          "observed": "The waiter approaches the seated pair carrying dishes."
+        },
+        {
+          "seconds": [
+            2.62,
+            5.21
+          ],
+          "observed": "He leans across the table and places a dish near the man."
+        },
+        {
+          "seconds": [
+            5.75,
+            8.33
+          ],
+          "observed": "He moves toward the woman and reaches down at her place; the man brings his hands toward his meal."
+        },
+        {
+          "seconds": [
+            8.88,
+            10.42
+          ],
+          "observed": "The waiter steps away carrying a tray while the diners remain at the table."
+        },
+        {
+          "seconds": [
+            10.96,
+            12.0
+          ],
+          "observed": "The diners lean toward their meals and move their utensils."
+        }
+      ],
+      "notes": "Photorealistic generated restaurant scene. Service order differs from the prompt, and small plate contents or exact hand contacts are sometimes occluded. Annotate visible service and movement, not the requested bread-basket exchange.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true,
+      "approved": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "A polished live-action restaurant scene in a continuous medium-wide cinematic shot shows a warmly lit garden terrace with white table linen, green plants and soft late-afternoon sunlight. A waiter in a white shirt and dark apron approaches a table where a woman in a rust-colored blouse and a man in a pale-blue shirt sit facing each other, carrying a tray with two white plates of food. The woman moves her water glass aside as the waiter stops beside her and carefully places the first plate in front of her. The waiter then transfers the second plate from the same tray onto the table in front of the man, who draws his chair slightly closer and picks up his fork. With both plates on the table, the waiter lifts the empty tray and steps back while the woman passes a small bread basket across the table to her companion. The camera glides gently sideways, keeping the handovers and all three people clearly visible, with natural real-time motion, quiet conversation, birds and soft clinks of cutlery.",
+      "seed": 81231,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 289,
+      "native_fps": 24,
+      "generation_seconds": 78.79680886497954,
+      "peak_gpu_allocated_bytes": 75409965056,
+      "generation_manifest_sha256": "f4e843a0b8e06fc673d36f5cb0400e518408caccf0727e7a90309b8ee54cc799"
+    }
   }
 ]
