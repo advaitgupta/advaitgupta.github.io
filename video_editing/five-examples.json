@@ -55,7 +55,12 @@
         2.294978141784668
       ]
     },
-    "observed_result": "Around 7\u20139 seconds, the man in green picks up a pale present with a blue bow and comes back. He holds it while the man in navy holds the original gold present. At 9.38 seconds another blue bow is still visible on the table, so the two recipients are clear but the continuity of the extra package is ambiguous."
+    "observed_result": "Around 7\u20139 seconds, the man in green picks up a pale present with a blue bow and comes back. He holds it while the man in navy holds the original gold present. At 9.38 seconds another blue bow is still visible on the table, so the two recipients are clear but the continuity of the extra package is ambiguous.",
+    "original_prompt_review": {
+      "decision": "mismatch",
+      "eligible": false,
+      "review": "original-review.html#ltx23_gift_exchange_s81231"
+    }
   },
   {
     "id": "robot",
@@ -76,7 +81,12 @@
     "request": "This time the worker gives a clear palm-out stop signal instead of approving the box.",
     "duration_seconds": 16.041666666666668,
     "source_observations": "The robot sets a white box on a table. A worker gestures, and the robot picks the box up again and carries it toward the shelving.",
-    "model": "Qwen3-VL-8B with the revision LoRA, public Qwen3-VL-32B compiler, LTX-2.3 Retake"
+    "model": "Qwen3-VL-8B with the revision LoRA, public Qwen3-VL-32B compiler, LTX-2.3 Retake",
+    "original_prompt_review": {
+      "decision": "mismatch",
+      "eligible": false,
+      "review": "original-review.html#ltx23_robot_box_inspection_s81237"
+    }
   },
   {
     "id": "railway",
@@ -97,7 +107,12 @@
     "request": "Have the traveler with the red backpack decide to wait for the next train. Let the older woman board as before.",
     "duration_seconds": 16.041666666666668,
     "source_observations": "An older woman boards first. A traveler wearing a red backpack follows her through the same doorway.",
-    "model": "Qwen3-VL-8B with the revision LoRA, public Qwen3-VL-32B compiler, LTX-2.3 Retake"
+    "model": "Qwen3-VL-8B with the revision LoRA, public Qwen3-VL-32B compiler, LTX-2.3 Retake",
+    "original_prompt_review": {
+      "decision": "mismatch",
+      "eligible": false,
+      "review": "original-review.html#ltx23_platform_assistance_s81238"
+    }
   },
   {
     "id": "studio",
@@ -118,7 +133,12 @@
     "request": "For the next portrait, have the assistant hold the panel in front of the window instead of parking it against the wall.",
     "duration_seconds": 16.041666666666668,
     "source_observations": "An assistant moves a large light panel to the wall. The light across the seated model changes, and the photographer raises his camera again.",
-    "model": "Qwen3-VL-8B with the revision LoRA, public Qwen3-VL-32B compiler, LTX-2.3 Retake"
+    "model": "Qwen3-VL-8B with the revision LoRA, public Qwen3-VL-32B compiler, LTX-2.3 Retake",
+    "original_prompt_review": {
+      "decision": "unconfirmed",
+      "eligible": false,
+      "review": "original-review.html#ltx23_photo_studio_s81238"
+    }
   },
   {
     "id": "workshop",
@@ -139,6 +159,11 @@
     "request": "Have the arriving colleague bring a closed case and pass it straight to the mechanic. Leave it closed for the rest of the shot.",
     "duration_seconds": 16.041666666666668,
     "source_observations": "A colleague brings an open case to the mechanic, who takes a tool and reaches toward the bicycle.",
-    "model": "Qwen3-VL-8B with the revision LoRA, public Qwen3-VL-32B compiler, LTX-2.3 Retake"
+    "model": "Qwen3-VL-8B with the revision LoRA, public Qwen3-VL-32B compiler, LTX-2.3 Retake",
+    "original_prompt_review": {
+      "decision": "mismatch",
+      "eligible": false,
+      "review": "original-review.html#ltx23_workshop_tool_s81238"
+    }
   }
 ]

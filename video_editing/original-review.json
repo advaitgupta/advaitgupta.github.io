@@ -1,0 +1,1634 @@
+[
+  {
+    "decision": "mismatch",
+    "source_sha256": "7aa7dc52ab65a529dbf500ade0bb824c60766bad854889691458c1845b641896",
+    "prompt_sha256": "d61d5a6e2062580932f724381bdbd0a2bcd82304fc39ddab3f4086ab8fddb88b",
+    "required_event": "The gold box must go directly from the woman to the man in navy, with green staying empty-handed.",
+    "observed": "The man in green supports the box before the man in navy reaches it. The woman is still supporting it near the end.",
+    "evidence": [
+      {
+        "frame": 25,
+        "seconds_from_frame_rate": 1.0416666666666667,
+        "sha256": "0f993fc87afe01e78e566031ee5f7078ff5053369fcacdf7ff10e4cd979968fd"
+      },
+      {
+        "frame": 75,
+        "seconds_from_frame_rate": 3.125,
+        "sha256": "560a80aa2f7bdcf3706395513f436e42c7973771de50516655daa88ecfb6133b"
+      },
+      {
+        "frame": 263,
+        "seconds_from_frame_rate": 10.958333333333334,
+        "sha256": "f7be74dfb47967e849d4cd7881898846b353234964be8757476e7af3d6f475f6"
+      }
+    ],
+    "sheet_sha256": "b95802d8e2033085eb445a2bd03764ac2186a039a8d3ab536949d405e04e7506",
+    "eligible": false,
+    "id": "ltx23_gift_exchange_s81231",
+    "seed": 81231,
+    "generation_prompt": "A polished live-action film scene unfolds in one continuous medium-wide shot at an elegant evening gathering, with warm amber lamps, natural skin tones and a softly moving party in the background. A woman with shoulder-length dark hair in a burgundy dress approaches two friends, a man in a navy jacket on the left and a man in a forest-green sweater on the right, carrying one gold gift box with a red ribbon in both hands. She stops between them and extends the box toward the man in navy, who reaches forward, receives it with both hands and smiles at her. The woman releases the box and lowers her now-empty hands while the man in navy holds the same box steadily in front of him. The man in green looks from the gift to the woman, his smile fades and he folds his empty arms against his chest as the other two continue their conversation. The camera makes a gentle lateral dolly while keeping all three faces, hands and the gift visible, with natural real-time movement, soft party chatter and the quiet rustle of wrapping paper.",
+    "image": "original-evidence/ltx23_gift_exchange_s81231.jpg",
+    "image_sha256": "6c5cb5e844f4b2de07e74af50fe0e068ef832c2698ad91db1e65fc8103b3d9db",
+    "original_preview": "assets/ltx23_gift_exchange_s81231.mp4"
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "87054abd00bb16ae2afc74f58b7c6d7256393a9bbf0d476223c9cf4159748ca1",
+    "prompt_sha256": "14160432337dc1bdfd470535d2659e580e1216f4ef43c003381ab8eb976c9622",
+    "required_event": "The woman should be served first and the man second.",
+    "observed": "The waiter lowers the first plate on the man's side, then moves to the woman's side.",
+    "evidence": [
+      {
+        "frame": 100,
+        "seconds_from_frame_rate": 4.166666666666667,
+        "sha256": "fade4573fe0f2c3035567a47b50e6b88c02638bb9bf2ca76e526c55b2b9ea65b"
+      },
+      {
+        "frame": 163,
+        "seconds_from_frame_rate": 6.791666666666667,
+        "sha256": "d24ccd4021327eb9d336aabfe4339f78fae1183e635f7867a72290b2d5fe085d"
+      },
+      {
+        "frame": 263,
+        "seconds_from_frame_rate": 10.958333333333334,
+        "sha256": "829e034eb5607354209957b016e30100ef1cb62589f6038e62968c4578f35212"
+      }
+    ],
+    "sheet_sha256": "b2f30cef921e45e8eb88a050ddd63054a24f88f3156d3bc473f2888906e19de0",
+    "eligible": false,
+    "id": "ltx23_restaurant_service_s81231",
+    "seed": 81231,
+    "generation_prompt": "A polished live-action restaurant scene in a continuous medium-wide cinematic shot shows a warmly lit garden terrace with white table linen, green plants and soft late-afternoon sunlight. A waiter in a white shirt and dark apron approaches a table where a woman in a rust-colored blouse and a man in a pale-blue shirt sit facing each other, carrying a tray with two white plates of food. The woman moves her water glass aside as the waiter stops beside her and carefully places the first plate in front of her. The waiter then transfers the second plate from the same tray onto the table in front of the man, who draws his chair slightly closer and picks up his fork. With both plates on the table, the waiter lifts the empty tray and steps back while the woman passes a small bread basket across the table to her companion. The camera glides gently sideways, keeping the handovers and all three people clearly visible, with natural real-time motion, quiet conversation, birds and soft clinks of cutlery.",
+    "image": "original-evidence/ltx23_restaurant_service_s81231.jpg",
+    "image_sha256": "b8b224a4e5e6f41d9ffa197dbbfeeb839d2af3585c44da695980fad66af58114",
+    "original_preview": "assets/ltx23_restaurant_service_s81231.mp4"
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "19b03f51af9e5ddb9f46f7b98dbbcd7d5dfb1fcf5723c0e89a554ba8696973ac",
+    "prompt_sha256": "b8d88f150192708e2d32f7831507d60022cf1f77dbb86016db8dfcc8b571e518",
+    "required_event": "The silver bottle should stay inside the sealed box carried away by the colleague.",
+    "observed": "A silver bottle remains upright on the bench after the box leaves.",
+    "evidence": [
+      {
+        "frame": 125,
+        "seconds_from_frame_rate": 5.208333333333333,
+        "sha256": "5d7fb682d64565bd2161c0cedc73736a070a34b5825de5f313aaddf81d0ddcfe"
+      },
+      {
+        "frame": 238,
+        "seconds_from_frame_rate": 9.916666666666666,
+        "sha256": "e6aa32de2af12ba836da2af4516906db17cad827172dfeef22b242f29a9dfb32"
+      },
+      {
+        "frame": 288,
+        "seconds_from_frame_rate": 12.0,
+        "sha256": "968a0fcd628612df7ea51abb8b6fef6e0728dd4d6657038221078474a037be03"
+      }
+    ],
+    "sheet_sha256": "e677469b0184d842bb75b981a7bbd8f0d8b775f329785e87aa354063905a19ee",
+    "eligible": false,
+    "id": "ltx23_coordinated_packing_s81231",
+    "seed": 81231,
+    "generation_prompt": "A polished live-action commercial scene shows a bright modern product-packing studio in one continuous medium-wide shot, with soft window light, clean wooden workbenches and shelves of neatly arranged cartons. A worker in a red overshirt stands on the left beside an open cardboard box with paper cushioning, while a colleague in a navy work jacket stands on the right holding a small silver metal bottle. The colleague turns the bottle in their hands to inspect its surface and then holds it out across the workbench to the worker in red. The worker receives the bottle, lowers it upright into the open box and folds the paper cushioning around it while the colleague places a matching lid on the workbench. The worker closes the box flaps, presses a strip of brown tape across the top and slides the sealed box toward the colleague, who lifts it from the table and turns toward the storage shelf. A gentle camera dolly keeps both workers and the entire packing surface in view, with natural real-time movement, realistic hand contact, paper rustling and the sound of tape being pulled.",
+    "image": "original-evidence/ltx23_coordinated_packing_s81231.jpg",
+    "image_sha256": "18c2183047e0db470aca630b5b79deabcd8dcdddd4921420925852b14f051f56",
+    "original_preview": null
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "f2d901e0447ceb82e29fc02ec9f8e10ea236b8c03bcfeb0696e34cae96108667",
+    "prompt_sha256": "7c5f8e11825c4e888062e7e6097e28003c77a88f6e5822d2499a3ab97393b2a9",
+    "required_event": "The pair should cross in front of the stopped car before it resumes.",
+    "observed": "They emerge behind the car, and the car is still there at the end.",
+    "evidence": [
+      {
+        "frame": 150,
+        "seconds_from_frame_rate": 6.25,
+        "sha256": "5695efafebb370b8f4013d898846865254f256b46695b75e98031ff6d3d77bdb"
+      },
+      {
+        "frame": 317,
+        "seconds_from_frame_rate": 13.208333333333334,
+        "sha256": "be8d86fb49b64bae33157afe497a0103751625418fcde642018f01d91fe9913c"
+      },
+      {
+        "frame": 384,
+        "seconds_from_frame_rate": 16.0,
+        "sha256": "f108e77e5fe602b89d652a1b3dfafd1201ce3c2475825923a20756fc968eb4f0"
+      }
+    ],
+    "sheet_sha256": "1f3b7427a53b5f39b22b493b0208173988a5f00fd278f3b972878d38f0d79a4b",
+    "eligible": false,
+    "id": "ltx23_crosswalk_yield_s81233",
+    "seed": 81233,
+    "generation_prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. A red compact car moves slowly along a quiet leafy neighborhood street toward a marked pedestrian crossing. A woman in a beige coat carrying a blue shopping bag waits on the near curb with a child in a yellow jacket. The driver sees them and smoothly stops the car before the crossing. The woman takes the child by the hand, both walk across in front of the stationary car, and they step onto the opposite sidewalk. Only after both are clear, the car rolls forward through the crossing. The camera tracks from the side at street level, keeping the car, the crossing and both pedestrians visible. Afternoon sunlight, moving tree shadows and ordinary street ambience.",
+    "image": "original-evidence/ltx23_crosswalk_yield_s81233.jpg",
+    "image_sha256": "445c6370761642028c1ebf581f285748c8ce4740985ba16ec192508b1fa0221d",
+    "original_preview": "assets/ltx23_crosswalk_yield_s81233.mp4"
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "2b2a449bfeeb3a750b47499b2d812dc12854e4cb4352eafca702b2d43422155d",
+    "prompt_sha256": "0900f81792cf79cdf86e429562896c9bdbc347a8ff8fc9c135dcda380689a03d",
+    "required_event": "The gripper should pick up the inspected can and put it on the shelf.",
+    "observed": "The gripper moves empty while the can remains on the worker's side of the table at the end.",
+    "evidence": [
+      {
+        "frame": 150,
+        "seconds_from_frame_rate": 6.25,
+        "sha256": "88df672a3b31803ed76c845ee8b896121c9c1422ff5082ae78672fe3c9fc7bb4"
+      },
+      {
+        "frame": 284,
+        "seconds_from_frame_rate": 11.833333333333334,
+        "sha256": "677de399edbc37547fffbcbb67af730d332de683386ebbfbea7c712f340f99a4"
+      },
+      {
+        "frame": 384,
+        "seconds_from_frame_rate": 16.0,
+        "sha256": "6de879ffd80e403130b5fea5966b811794bc5314b173fa0b2a09207cbfd054c9"
+      }
+    ],
+    "sheet_sha256": "c5fc3596a378dd647093aa30e8e2bfca9cecf209ec0944938e6d57ae59aa9cbf",
+    "eligible": false,
+    "id": "ltx23_robot_inspection_s81233",
+    "seed": 81233,
+    "generation_prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. In a bright modern work cell, an orange industrial robot arm on the left lifts a sealed silver can from a short conveyor and holds it over a white inspection table. A technician in a red polo shirt and safety glasses stands on the right. The robot places the can on the table and withdraws its gripper, open and still. The technician picks up the can, rotates it to inspect the seam, puts it back upright at the same place and makes a clear thumbs-up gesture. After the gesture, the robot grips the can, lifts it away and sets it on an empty shelf behind the table. Keep the technician, the complete robot gripper, the can and shelf in the same wide composition; visible pauses make the handoffs readable. Quiet machinery and a light metal contact sound.",
+    "image": "original-evidence/ltx23_robot_inspection_s81233.jpg",
+    "image_sha256": "67b71a772367d674321b1d09c8f0b5fe30c919a61d8a88e0def8aaa5c5adf48f",
+    "original_preview": null
+  },
+  {
+    "decision": "unconfirmed",
+    "source_sha256": "c93a760865ea05d3cc9e1986f3e1e394a3f598c7a4f38a39793f940ff3c27b7f",
+    "prompt_sha256": "b37eb2093a70791044e03cc08dd5baf08900b89b394a49a2b01dbfc0d69115c2",
+    "required_event": "The blue-coated customer should leave with cup and saucer, followed by service to the mustard-clad customer.",
+    "observed": "The blue coat reappears near the counter. I cannot establish a distinct second cup reaching the waiting customer.",
+    "evidence": [
+      {
+        "frame": 167,
+        "seconds_from_frame_rate": 6.958333333333333,
+        "sha256": "b9fcaad3881ac0c5fbf6db3c79fe27b3acb7974e5176dd6770d9bdfb9c44d2b7"
+      },
+      {
+        "frame": 284,
+        "seconds_from_frame_rate": 11.833333333333334,
+        "sha256": "64322104cbcf0854a0c27881b0b66269fe077ebedd62403e30c806165ba596af"
+      },
+      {
+        "frame": 384,
+        "seconds_from_frame_rate": 16.0,
+        "sha256": "d3d941cb147eb3f6c33e046a440362a692e010d669ea3720d8d894cc5865c43b"
+      }
+    ],
+    "sheet_sha256": "144ecc191c01ec5fb9ff5ee433207f74a436ee5d786cac4493a074424e003742",
+    "eligible": false,
+    "id": "ltx23_cafe_order_s81233",
+    "seed": 81233,
+    "generation_prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. Inside an elegant sunlit cafe, a barista wearing a dark green apron stands behind a wooden counter opposite a customer in a light-blue coat. A second customer in a mustard sweater waits beside them. The barista sets a white cup and saucer in front of the blue-coated customer, who slides a payment card toward the terminal and taps it. The customer picks up the cup and saucer and moves toward the window. The barista then turns to the waiting customer, retrieves a second cup from the machine and puts it on the counter. Keep all three people, the cups and the terminal visible, with a subtle camera dolly and steam rising from the coffee machine.",
+    "image": "original-evidence/ltx23_cafe_order_s81233.jpg",
+    "image_sha256": "1638ce5459f6b5392ee749653714fab75e147349dda80fd64529d9501a7ff08b",
+    "original_preview": null
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "5ec45e91bad5351c59d1a368ece3ece5ee607eee6eed46342ef7c31627341b00",
+    "prompt_sha256": "db84469d3a174d1052c1e2cebd641f74812dff281289afd33b1d471edda6e9f9",
+    "required_event": "The suitcase should arrive on the belt and the man should lift it off.",
+    "observed": "The child brings a red suitcase along the floor to the adults.",
+    "evidence": [
+      {
+        "frame": 17,
+        "seconds_from_frame_rate": 0.7083333333333334,
+        "sha256": "b633047b8ece7ef21a6a676260f95ab54c6b48922649d1ff1309cd53dc41a1d4"
+      },
+      {
+        "frame": 67,
+        "seconds_from_frame_rate": 2.7916666666666665,
+        "sha256": "6cb61e1b4dd6b5b2a58cf6be24065cc5b479f0baeb75266b1167b66d89392c02"
+      },
+      {
+        "frame": 150,
+        "seconds_from_frame_rate": 6.25,
+        "sha256": "0a7da599add7da8bb5d0bdb0cbc73e731493613afaa10305aa5d42a1541381dc"
+      }
+    ],
+    "sheet_sha256": "52a507b1816e7bcabfdfb27c0a79777e6b7b59769b8515a6b90134603ebe547d",
+    "eligible": false,
+    "id": "ltx23_airport_baggage_s81233",
+    "seed": 81233,
+    "generation_prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. At a clean airport baggage carousel, a woman in a tan jacket stands beside a man in a navy shirt and a child with a yellow backpack. A distinctive red suitcase approaches on the moving carousel. The woman points toward it, the man reaches for its handle and lifts the suitcase onto the floor. He extends its telescoping handle and passes the handle to the woman. The child steps beside her while the man picks up a small black shoulder bag from the floor. All three start walking away together, the woman pulling the same red suitcase. Bright terminal windows, other travelers moving softly in the background, a steady wide tracking shot and quiet luggage-wheel sounds.",
+    "image": "original-evidence/ltx23_airport_baggage_s81233.jpg",
+    "image_sha256": "9ae838a880522cb049b44f791355c8a438d4aba448f6337e14e922fb321fad8f",
+    "original_preview": "assets/ltx23_airport_baggage_s81233.mp4"
+  },
+  {
+    "decision": "unconfirmed",
+    "source_sha256": "540646713f2be6444dd9d2afab4ecfb1d88fbc52115ff62f6883a9f9ef002da6",
+    "prompt_sha256": "4d9f015119c4648ef0d4089501fc4b51cf56433a16acbf23158ec9e4d3a67dda",
+    "required_event": "The board should tip tomatoes into the pan and the ladled food should go into the bowl the girl takes.",
+    "observed": "The participants handle food and the girl leaves, but the contents and the exact board-to-pan and pan-to-bowl transfers are unclear.",
+    "evidence": [
+      {
+        "frame": 117,
+        "seconds_from_frame_rate": 4.875,
+        "sha256": "3f63e9883a37ee941898b5a9d2c23d3ceed47a0c21ad6646dc3b7adf676f372a"
+      },
+      {
+        "frame": 267,
+        "seconds_from_frame_rate": 11.125,
+        "sha256": "87af01fdb74dcc8ff3371581d5545c5f03df8a5830eeebc1f19b0d174e43287d"
+      },
+      {
+        "frame": 367,
+        "seconds_from_frame_rate": 15.291666666666666,
+        "sha256": "7ff965a879c3f1325028a79a933273a841f4da9c5cac406b9d76a7ed93ff67bb"
+      }
+    ],
+    "sheet_sha256": "a8b4102ff7243a6f71d65f60dea06288e6f7aa6a198b432c1d57f196adbda815",
+    "eligible": false,
+    "id": "ltx23_kitchen_handoff_s81233",
+    "seed": 81233,
+    "generation_prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. In a beautiful bright home kitchen, a woman in a teal shirt chops tomatoes on a wooden board while a man in a gray apron stirs a pan on the stove beside her. A girl in a yellow cardigan places three empty bowls along the counter. The woman finishes chopping, lifts the board and tips the tomatoes into the pan while the man pauses his stirring to make space. The man resumes stirring and then uses a ladle to fill the first bowl. The girl carefully picks up the filled bowl and carries it toward the dining table in the background. Keep the work surface, stove and table visible in a gently moving wide shot, with clear transfer of ingredients and food.",
+    "image": "original-evidence/ltx23_kitchen_handoff_s81233.jpg",
+    "image_sha256": "c8a2528a61033d76ecd6dcdcb32fa2896822dcfbd1df4ae59a84a80a3e705d7e",
+    "original_preview": "assets/ltx23_kitchen_handoff_s81233.mp4"
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "036960d08467b6d2f0170778a46bb6e45f29a9f93c2d22cf03347842deef636b",
+    "prompt_sha256": "d15137521755439e6c036687b469ede44c27c79bd777f3a87de1916878e12cdc",
+    "required_event": "The runner in white should receive the blue baton and leave the exchange zone holding it.",
+    "observed": "The red runner is still holding a blue baton near the coach after the other runner has left.",
+    "evidence": [
+      {
+        "frame": 150,
+        "seconds_from_frame_rate": 6.25,
+        "sha256": "e4716206884d79c21714b2074853de88624d65679a7315ebbfa411e944734f87"
+      },
+      {
+        "frame": 234,
+        "seconds_from_frame_rate": 9.75,
+        "sha256": "bc12f85760364d51f7f969572d2c57913c90ec9c041a0d5bc8c2442d6c17acea"
+      },
+      {
+        "frame": 367,
+        "seconds_from_frame_rate": 15.291666666666666,
+        "sha256": "4f36cfbb46ec77dc98ecdc9723673fabb5d2a6f995f27302018d6de46b511975"
+      }
+    ],
+    "sheet_sha256": "ee47ec160a55c0d5d7e07fa8923ca7f153067bf65b615eb7909982fe86a71118",
+    "eligible": false,
+    "id": "ltx23_relay_exchange_s81233",
+    "seed": 81233,
+    "generation_prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. On a sunlit athletics track, a runner in a red jersey approaches a marked exchange zone holding a blue relay baton in the right hand. A second runner in a white jersey looks over their shoulder, starts jogging forward and extends their left hand backward. The red runner catches up and places the baton into that open hand. The white runner closes their hand around it and accelerates down the lane, while the red runner slows to a walk and lowers their now-empty hand. A coach in a navy tracksuit stands beside the zone and watches the exchange. Use a smooth side-tracking camera that follows the runners and keeps the blue baton visible during the transfer.",
+    "image": "original-evidence/ltx23_relay_exchange_s81233.jpg",
+    "image_sha256": "cc673db5e79ed2d5985dff4912578ff890487f1d0dc9c5d0cbeabef4337e1348",
+    "original_preview": null
+  },
+  {
+    "decision": "unconfirmed",
+    "source_sha256": "75691a9b70d1e10be2fac01bcd831864394cc72fb8c68f37ee9ba0b80b2303c7",
+    "prompt_sha256": "f67fe1f0ec15d3970d35ccc5bb749a6fa4b8dd894e15be661aaaa123b8b09ffa",
+    "required_event": "The candles should go out before a slice is cut and passed to the seated man.",
+    "observed": "Portions already appear on plates during the exchanges. The extinguishing, cutting and delivery of one traceable slice are unclear.",
+    "evidence": [
+      {
+        "frame": 17,
+        "seconds_from_frame_rate": 0.7083333333333334,
+        "sha256": "c6430d3778405980d0dc661b18f4335f091a2a608191ff2e7c28301a7f3de796"
+      },
+      {
+        "frame": 167,
+        "seconds_from_frame_rate": 6.958333333333333,
+        "sha256": "2ddaba74ea8c5282a044c580b6bb1a4f763fca2712eb9ff740e78d089481fe75"
+      },
+      {
+        "frame": 367,
+        "seconds_from_frame_rate": 15.291666666666666,
+        "sha256": "df5c12e10a11b66527758552f9c3a5347f3bbc3109e11fb7d48005475f78d7f1"
+      }
+    ],
+    "sheet_sha256": "67dafd74b9916393933c589f82b650f48af8c29d19decf5242638b2032dbb9bd",
+    "eligible": false,
+    "id": "ltx23_birthday_sharing_s81234",
+    "seed": 81234,
+    "generation_prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. At an elegant garden birthday table, a woman in a burgundy blouse places a small cake with lit candles in front of a man wearing a light-gray sweater. A friend in a blue shirt stands beside him holding two empty plates. The seated man leans forward and blows out the candles; thin smoke rises. The woman cuts one slice and transfers it to the first plate held by the friend. The friend sets that plate before the seated man, then offers the empty second plate to the woman. Keep the three faces, cake, hands and plates in a stable medium-wide composition, with warm sunset light and the soft movement of garden leaves.",
+    "image": "original-evidence/ltx23_birthday_sharing_s81234.jpg",
+    "image_sha256": "517c34dfff4ab1fcde5a1930e0a3b159f1fd7d4313000e8406051af2f8680958",
+    "original_preview": "assets/ltx23_birthday_sharing_s81234.mp4"
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "186f111330ae9f5cf148a362c8fae09070ad3bc241dc91f3c88e5f94a523804d",
+    "prompt_sha256": "9602251beb9f14d176fcd6790b11168c59170af5bad9d3606001285959e6a494",
+    "required_event": "The woman should leave her shopping bag inside before walking out under the umbrella.",
+    "observed": "She carries the shopping bag away with her.",
+    "evidence": [
+      {
+        "frame": 117,
+        "seconds_from_frame_rate": 4.875,
+        "sha256": "f8d0d4fa547bfbf3cd2071d7eb13afadfb1b6286352597bff66c0d2b02eecafa"
+      },
+      {
+        "frame": 267,
+        "seconds_from_frame_rate": 11.125,
+        "sha256": "0cbf21700d3c6d02384adbf94449ada6032a1dfd984bdf7a471c4031fd750670"
+      },
+      {
+        "frame": 384,
+        "seconds_from_frame_rate": 16.0,
+        "sha256": "b9ffccac9604b9b7e39dd6e1063b1ee0844a393be291d5970767744492a9050b"
+      }
+    ],
+    "sheet_sha256": "31cea8d911e311d1c04cf5327b2329afff432aa714f2c8cfff8a81e4ae4776a9",
+    "eligible": false,
+    "id": "ltx23_door_umbrella_s81234",
+    "seed": 81234,
+    "generation_prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. Outside a stylish apartment entrance during steady rain, a woman in a red coat stands on the doorstep carrying a closed dark umbrella and a paper shopping bag. A man in a navy coat walks up beside her holding a small parcel. The woman sets the shopping bag just inside the doorway, opens the umbrella above both of them and steps toward the pavement. The man joins her beneath the umbrella while keeping the parcel close to his chest. They walk together away from the entrance, sharing the umbrella as rain falls visibly around its edges. The camera glides backward from the doorway and keeps both people and the umbrella fully in view, with wet street reflections and natural rain sound.",
+    "image": "original-evidence/ltx23_door_umbrella_s81234.jpg",
+    "image_sha256": "67d7ae0fbdefb04469abaa021a9c061fd109bdf703a452a3d9f1e9826aa22be5",
+    "original_preview": "assets/ltx23_door_umbrella_s81234.mp4"
+  },
+  {
+    "decision": "unconfirmed",
+    "source_sha256": "db101ff05121c0ea53494bca9b088d77839941bca28569b483673792d37ddec1",
+    "prompt_sha256": "2347d505646701e6e49080853dbe7502d8c3b285ed7e5bbf7bc8b878c4342b63",
+    "required_event": "The patient should return the same red ball for placement in the basket before reaching for the cylinder.",
+    "observed": "Several red balls are visible at once. The ball in the patient's hand cannot be followed through the full return.",
+    "evidence": [
+      {
+        "frame": 17,
+        "seconds_from_frame_rate": 0.7083333333333334,
+        "sha256": "bbaa423df3168b5d217836b8a51bb283a918e14fa2bfbd3daaad7d237166ee62"
+      },
+      {
+        "frame": 150,
+        "seconds_from_frame_rate": 6.25,
+        "sha256": "3d105fdc6d00df613d9f12e2ac9a0c09cb7977afeaf13e2ecb2366e368ca8480"
+      },
+      {
+        "frame": 367,
+        "seconds_from_frame_rate": 15.291666666666666,
+        "sha256": "40677e4dda5d293359ecaa37f1f1067696ec7ea556bc1f862084c2c0ae10018c"
+      }
+    ],
+    "sheet_sha256": "5d0d908361401c067d0d55a11a4246286b1a3a08aef7714ece1afcb43eda822c",
+    "eligible": false,
+    "id": "ltx23_clinic_handoff_s81234",
+    "seed": 81234,
+    "generation_prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. In a bright welcoming rehabilitation room, an adult patient in a pale-blue shirt sits beside a low exercise table. A therapist in a green polo shirt brings a small red therapy ball, places it in the patient's open hands and sits opposite. The patient slowly squeezes the ball, then extends both hands forward to return it. The therapist receives the same ball and places it in a basket on the table, then helps the patient reach for a taller blue foam cylinder. Keep both people's faces, hands, the ball, basket and cylinder visible, with gentle daylight, natural body movement and a quiet clinical atmosphere.",
+    "image": "original-evidence/ltx23_clinic_handoff_s81234.jpg",
+    "image_sha256": "820db5f086ab96c7d8efcaad786a18f43cba6bde833dbb7f3c976ba944ff134f",
+    "original_preview": "assets/ltx23_clinic_handoff_s81234.mp4"
+  },
+  {
+    "decision": "unconfirmed",
+    "source_sha256": "d6fb84c76e16d2ae6c68414cd2814da681a8580101df46f9b459f072e6068c9c",
+    "prompt_sha256": "af448d1ad88caf0a7bae2fefbe595b6a01fda6adea8a0c07fb0d08571746535e",
+    "required_event": "The smaller carton should be presented to the scanner and stay in the indicated shelf position before the next carton is reached for.",
+    "observed": "The worker handles several similar boxes along the shelf. Continuous identity of the scanned carton and its final position are unclear.",
+    "evidence": [
+      {
+        "frame": 100,
+        "seconds_from_frame_rate": 4.166666666666667,
+        "sha256": "4b26fc81fa384e524776d6e14aac7eaa0d386816ddc5b433f934e961317ccb87"
+      },
+      {
+        "frame": 217,
+        "seconds_from_frame_rate": 9.041666666666666,
+        "sha256": "9f477d0e623c6dcbdb2cdb964a0c67afefbf43766de8746164877b0e835a56ab"
+      },
+      {
+        "frame": 384,
+        "seconds_from_frame_rate": 16.0,
+        "sha256": "6bebe9ec7575ccc67cbfb28384843c2eb75b960c9bf360c1a89596e70233cf36"
+      }
+    ],
+    "sheet_sha256": "8ddd917e919d3031bec9de92cc08d23740e23d4b503922269d80bd55d17071b3",
+    "eligible": false,
+    "id": "ltx23_warehouse_scan_s81234",
+    "seed": 81234,
+    "generation_prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. In a clean modern distribution center, a worker in a red work shirt pushes a trolley with two taped cardboard cartons toward a colleague in a blue vest holding a handheld scanner. The worker stops the trolley, lifts the smaller carton and turns its barcode toward the colleague. The colleague scans the label, lowers the scanner and points toward an empty position on a waist-high shelf. The worker places the carton on that shelf, then reaches back toward the second carton still on the trolley. Keep the trolley, cartons, scanner, shelf and both workers visible in a slow lateral tracking shot with bright even light.",
+    "image": "original-evidence/ltx23_warehouse_scan_s81234.jpg",
+    "image_sha256": "91a45777451e63a5f1ff7c8712815a2de39e3a777deba8729a0441e14dc37bb2",
+    "original_preview": "assets/ltx23_warehouse_scan_s81234.mp4"
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "81371efca7013e1f66e1f87edfe0c24fd37747a892d2e0d95ac59e9984a870e2",
+    "prompt_sha256": "6ab32fa3b70eb380b9b13a77be467fc157ed06609e4c19c507fea500f850b127",
+    "required_event": "One orange ball should travel from the man to the dog to the woman and back to the man.",
+    "observed": "Two orange balls are visible together by the crouching woman and the dog.",
+    "evidence": [
+      {
+        "frame": 217,
+        "seconds_from_frame_rate": 9.041666666666666,
+        "sha256": "bf06234ebc273181cdc42da45c80107d06e7d8276be869f03d01ab1581d848e6"
+      },
+      {
+        "frame": 234,
+        "seconds_from_frame_rate": 9.75,
+        "sha256": "3b85ed55e3388fd64efe5196f80bd6267d6fbc9864e3481d338a39c707a359a5"
+      },
+      {
+        "frame": 334,
+        "seconds_from_frame_rate": 13.916666666666666,
+        "sha256": "d1986b94697a56d89b4f3bb8c6ef1153ca8dad445be0d085dc42896f93ac3695"
+      }
+    ],
+    "sheet_sha256": "bcce50b76ac12a00cf872e1113b3557f24a5acfd84aef087e915c19282df152a",
+    "eligible": false,
+    "id": "ltx23_dog_retrieval_s81234",
+    "seed": 81234,
+    "generation_prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. In a beautiful green park, a woman in a blue outdoor jacket stands beside a man in a tan sweater holding an orange ball. A golden retriever waits in front of them. The man throws the ball a short distance across the grass, the dog runs after it, picks it up and trots back. The woman crouches and holds out an open hand; the dog drops the same ball into her hand. She stands and passes the ball to the man while the dog waits between them. Keep the throw, retrieval and return in one continuous wide shot with a gentle camera pan, warm afternoon light and realistic running motion.",
+    "image": "original-evidence/ltx23_dog_retrieval_s81234.jpg",
+    "image_sha256": "2ab41b8c998b92f9b3daf4d123fba889e39a1d31412064f4c08991506629c173",
+    "original_preview": null
+  },
+  {
+    "decision": "unconfirmed",
+    "source_sha256": "d28c173e9d2b31c181705184b60b5954d8f03590438ec161e4ee793409effa51",
+    "prompt_sha256": "470b281688588caab84116fb393431fe1d71b7c6c3238ef8cf54f45870b588ec",
+    "required_event": "The guest should pass the key-card sleeve from the receptionist to the companion before both leave.",
+    "observed": "The camera cuts to a different view. The relay of the sleeve to the companion is unclear.",
+    "evidence": [
+      {
+        "frame": 167,
+        "seconds_from_frame_rate": 6.958333333333333,
+        "sha256": "d79d8c2c9db4e7739a8fc257ddc5c96650492a3daeddecc494a7c4f84ab4485a"
+      },
+      {
+        "frame": 234,
+        "seconds_from_frame_rate": 9.75,
+        "sha256": "6a863f7897512f7a470540d422c73508d2864513eff8379604461fd1e602466f"
+      },
+      {
+        "frame": 317,
+        "seconds_from_frame_rate": 13.208333333333334,
+        "sha256": "184bca1f8e68faaa68d9a2e86a6b028ff9c706d7154ffb8db6655a4323846ec0"
+      }
+    ],
+    "sheet_sha256": "b810407639a69800bbeebacd6770efe560d312ea0e34769c0fbd12b6662fb84f",
+    "eligible": false,
+    "id": "ltx23_hotel_checkin_s81234",
+    "seed": 81234,
+    "generation_prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. In a refined hotel lobby, a guest in a gray coat approaches a wooden reception desk pulling a dark-green suitcase. A receptionist in a navy jacket smiles, checks a small card on the desk and slides a key-card sleeve toward the guest. The guest takes it, turns to a companion in a cream sweater and passes the sleeve to them. The companion examines it while the guest grips the suitcase handle again. Both turn and walk toward the hallway together, the guest pulling the suitcase and the companion retaining the key card. A smooth sideward camera movement keeps the desk, both guests and the suitcase visible throughout, with soft lobby ambience.",
+    "image": "original-evidence/ltx23_hotel_checkin_s81234.jpg",
+    "image_sha256": "2f0a09462a5af190dda5780dc2f8c5ed69e1cad16f05efd9955b6d9dcb4e711c",
+    "original_preview": null
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "db167d256a120a580e2e8a24f88a39362857d1a7755be485d1b94c913dcb803e",
+    "prompt_sha256": "c69e93d8a9d48c3592e46012139177f29c4c04ee219fac75a5bcf24c379bcad4",
+    "required_event": "The fixed side camera should show the same crossing while the blue cyclist waits and resumes.",
+    "observed": "The camera follows the car toward the bridge. The opening view does not keep the bridge and exit in frame.",
+    "evidence": [
+      {
+        "frame": 17,
+        "seconds_from_frame_rate": 0.7083333333333334,
+        "sha256": "287b19257c58d5e83f17195c4bae8093608448706c7d1885865d04bcfaf17f0a"
+      },
+      {
+        "frame": 167,
+        "seconds_from_frame_rate": 6.958333333333333,
+        "sha256": "cc50eb04943b203dc7c2197a8e88e1aff0e3fa77759e1c0735f45abe1aebdd40"
+      },
+      {
+        "frame": 367,
+        "seconds_from_frame_rate": 15.291666666666666,
+        "sha256": "8a60095cd5e246a50b0f2d8bff4209108d2a5e6925d56ad5be1cac0de755c21e"
+      }
+    ],
+    "sheet_sha256": "cf4dcfd5a62b9d8bbc5fa734fed2b23b3ac1c4b42dae4d05d68fd73aa47742cb",
+    "eligible": false,
+    "id": "ltx23_bridge_drive_s81235",
+    "seed": 81235,
+    "generation_prompt": "One continuous sixteen-second polished live-action film shot with natural real-time motion, stable identities and coherent object contact. A real red compact sedan with a narrow silver stripe drives along a quiet tree-lined road toward a broad stone railway bridge. A stationary wide side-view camera sees the approach, the shaded underpass and the sunlit exit in the same frame. The sedan approaches slowly from the left in sunshine, passes completely through the dark shade beneath the bridge, and emerges into warm sunlight on the right. A blue cyclist on a separate path pauses beside the bridge and resumes riding after the sedan has passed. Keep the car visible under the bridge through its open arch; show the changing illumination on its red paint without changing its identity. Film-quality golden-hour light, realistic foliage movement and wheel rotation.",
+    "image": "original-evidence/ltx23_bridge_drive_s81235.jpg",
+    "image_sha256": "11c3d7d504d2e7f7a643fd604092f125341017ba90d692a42da579f8cb6e7127",
+    "original_preview": "assets/ltx23_bridge_drive_s81235.mp4"
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "c8166fddf71fbee73b14c8a62967b04bf58c3be1b4377a1975c1bceed7151183",
+    "prompt_sha256": "f7f9f86cbc38c5523fc6ec3e4282345c88df250d1b2a69cf8bb41c7415f4e4b8",
+    "required_event": "The technician should inspect the one white carton the arm set down.",
+    "observed": "The worker carries a second carton while the first remains on the table.",
+    "evidence": [
+      {
+        "frame": 117,
+        "seconds_from_frame_rate": 4.875,
+        "sha256": "8d5a51c95cb6848b5613b27c24fb7b6473ffe600fe287a65b30a837cc82bcde1"
+      },
+      {
+        "frame": 217,
+        "seconds_from_frame_rate": 9.041666666666666,
+        "sha256": "35ae9118c63201c793f358a8226c99288e1aca730e5311e679943277e0ebec32"
+      },
+      {
+        "frame": 234,
+        "seconds_from_frame_rate": 9.75,
+        "sha256": "5d922c9ca24d8d5262e5e4ad13145c5a58cd62b81959ca875c86df9196032d29"
+      }
+    ],
+    "sheet_sha256": "c5c339538cc84bf293171ac3d1b9baed7b4ae25afbcb4de168693776ec74391d",
+    "eligible": false,
+    "id": "ltx23_robot_box_inspection_s81235",
+    "seed": 81235,
+    "generation_prompt": "One continuous sixteen-second polished live-action film shot with natural real-time motion, stable identities and coherent object contact. In a spotless modern factory inspection cell, a large orange industrial robot arm with a broad two-finger gripper holds a single shoebox-sized white carton above a waist-high metal table. A technician in a red work shirt stands on the opposite side, with an empty shelf to his right. The robot lowers the carton onto the table and opens its gripper after the carton is supported. The technician turns the carton a quarter turn, examines its visible side, and gives a clear thumbs-up. The robot closes its gripper around the same carton, lifts it from the table and pivots toward the adjacent shelf. A stable wide composition keeps the robot base, gripper, technician, carton and shelf visible. Soft commercial industrial lighting, realistic rigid machinery and deliberate slow physical motions.",
+    "image": "original-evidence/ltx23_robot_box_inspection_s81235.jpg",
+    "image_sha256": "896a70fb6e537cc4726adb88c81d29552c64c7e1751b8d16c020f3d38ad1f05c",
+    "original_preview": "assets/ltx23_robot_box_inspection_s81235.mp4"
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "41a5907eb8fdad7215cd26265bfafa9fb637864b21659a90bd10b0e0f4dfd53a",
+    "prompt_sha256": "24a1993d69f662d9782201b1463ea37def8dd4219c31deae8e15082f22d466ee",
+    "required_event": "One woman with the blue suitcase should board before the man with the duffel approaches the door.",
+    "observed": "Two women in very similar mustard coats appear by the platform and doorway in the same shot.",
+    "evidence": [
+      {
+        "frame": 67,
+        "seconds_from_frame_rate": 2.7916666666666665,
+        "sha256": "164b3eefc750378e0fa7256c281e2813a9a20673fcb1cc7fe881c79c260d8bab"
+      },
+      {
+        "frame": 167,
+        "seconds_from_frame_rate": 6.958333333333333,
+        "sha256": "6891f037e8e45f7ada865f3c5c914c2c150fdae0ab0360cfd7b18a4e1ffaf624"
+      },
+      {
+        "frame": 317,
+        "seconds_from_frame_rate": 13.208333333333334,
+        "sha256": "adb2de48f8d6219d5f989b436fe72c7aaab7b62f29af1c5ac8cdf96160c7622e"
+      }
+    ],
+    "sheet_sha256": "129ceccd00e9cb760c9c2cae128695fe2c28c22862e7cb8f018beff42bca4c8b",
+    "eligible": false,
+    "id": "ltx23_station_boarding_s81235",
+    "seed": 81235,
+    "generation_prompt": "One continuous sixteen-second polished live-action film shot with natural real-time motion, stable identities and coherent object contact. On a clean European railway platform in daylight, a woman in a mustard coat stands beside an open stationary train door with a blue rolling suitcase. A railway attendant in a navy uniform stands next to the door. A man in a gray jacket approaches behind her with a brown duffel bag. The woman rolls her suitcase to the step, the attendant holds the handle steady while she boards, and she takes the suitcase inside. The man waits until the doorway is clear, then lifts his own duffel and steps toward the train. The train remains stationary, the door stays open and the camera tracks gently parallel to the platform, keeping all three people and both pieces of luggage legible.",
+    "image": "original-evidence/ltx23_station_boarding_s81235.jpg",
+    "image_sha256": "ec17601dd8d1e8f362b5d400b900c43168b8f6c46a936010e570069271e9954b",
+    "original_preview": null
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "04288b7c840ebbb8792b71e28afa552270232a93ce1c16f2ea4df6f99ff2c2ca",
+    "prompt_sha256": "d27223e964942388da177a915780b4ef17335378b1149875c83189a1f0567633",
+    "required_event": "The woman's violin and bow placement should be visible in a single continuous wide shot.",
+    "observed": "The film cuts to close-ups of the case, and the seated musician handles the bow and case.",
+    "evidence": [
+      {
+        "frame": 67,
+        "seconds_from_frame_rate": 2.7916666666666665,
+        "sha256": "fb7e3a60ad3636a22f8487596c6241a833a8a053a4ad6434fac6b0935b2ed879"
+      },
+      {
+        "frame": 167,
+        "seconds_from_frame_rate": 6.958333333333333,
+        "sha256": "ad18643ead098a1e6445fd2af311394c3c6bd6572613c0513992479487970237"
+      },
+      {
+        "frame": 284,
+        "seconds_from_frame_rate": 11.833333333333334,
+        "sha256": "d68db4f4c6f9133c8a5c34f7d3f75965a86ec7442d62ff674956fe967fdaedb8"
+      }
+    ],
+    "sheet_sha256": "c8c039a04711b6d771867bf76a16892f3c611282d119559e92742671b7f13895",
+    "eligible": false,
+    "id": "ltx23_music_case_exchange_s81235",
+    "seed": 81235,
+    "generation_prompt": "One continuous sixteen-second polished live-action film shot with natural real-time motion, stable identities and coherent object contact. Backstage in an elegant concert hall, a musician in a black suit sits holding an open brown violin case on a bench. A woman in a dark-red dress approaches carrying a violin and bow. She places the violin carefully into the padded open case while the seated musician steadies it, then lays the bow in its holder. He closes the case lid and fastens it; she steps aside as he stands and carries the closed case toward a softly lit stage doorway. The camera makes a restrained lateral dolly and keeps the violin, case, hands and both faces visible. Warm theater lighting, natural fabric movement and detailed believable instrument shapes.",
+    "image": "original-evidence/ltx23_music_case_exchange_s81235.jpg",
+    "image_sha256": "5e9c13492f28a0fc95521aa3fcb7fb897836add3abd4d5c24d3bfd9cd6c905b8",
+    "original_preview": "assets/ltx23_music_case_exchange_s81235.mp4"
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "a3a6012eb87f75c5d49745984b76a739fbf1b292996c3e02951275c84b4cbb1e",
+    "prompt_sha256": "d02cdda5c277ccf33c3e1d9b16f3448ab963315840f1af3ff668392d049ad716",
+    "required_event": "A single ball should travel from the woman to the man and then the girl.",
+    "observed": "A second ball appears airborne while the woman still holds a ball. Later two balls are visible near the man.",
+    "evidence": [
+      {
+        "frame": 0,
+        "seconds_from_frame_rate": 0.0,
+        "sha256": "744a61271088fa00c2d60428eea00e2dfa58f26d6342d32596e2389aa7c959c9"
+      },
+      {
+        "frame": 67,
+        "seconds_from_frame_rate": 2.7916666666666665,
+        "sha256": "77d3089302c365211c070c4b9ca05bd402ff3fda9f8a0db844023ba5b6c9ec36"
+      },
+      {
+        "frame": 217,
+        "seconds_from_frame_rate": 9.041666666666666,
+        "sha256": "ffc7a4e3ade66b51bc60190693ab3aead75e6874c7c5850f185d5d363c97f76a"
+      }
+    ],
+    "sheet_sha256": "76125d5ab5c887d7795a6d983ea4656448bdd9914219677cd9859671e24a5ff0",
+    "eligible": false,
+    "id": "ltx23_courtyard_game_s81235",
+    "seed": 81235,
+    "generation_prompt": "One continuous sixteen-second polished live-action film shot with natural real-time motion, stable identities and coherent object contact. In a sunny courtyard outside a family home, a woman in a green shirt holds an orange basketball while a man in a blue shirt and a teenage girl in a yellow shirt stand several steps apart. The woman makes a two-handed bounce pass to the man. He catches the same ball, takes one dribble, then passes it to the girl. The girl catches it with both hands and turns toward a visible low basketball hoop while the adults step to either side to give her room. Use a stable medium-wide camera with all three people, their hands and the ball trajectory visible. Natural body weight and footwork, warm commercial-film lighting and no cuts.",
+    "image": "original-evidence/ltx23_courtyard_game_s81235.jpg",
+    "image_sha256": "15ebcbc077e054ae6e1977d0bea99ade43cb87f273c32a8e8cb430b450ad60fc",
+    "original_preview": null
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "8217a7e1492226da31ec0f127f7c51d38a79850cd3150c434853d97a9d878dd5",
+    "prompt_sha256": "5a499c30ac5d98dcf75da32da7d2e1155058e0cd770fd29be4b19a2ad05b131d",
+    "required_event": "The colleague should close the case and leave with it by the handle.",
+    "observed": "The removed lid and its blue handle remain on the table as the colleague carries the open container away.",
+    "evidence": [
+      {
+        "frame": 217,
+        "seconds_from_frame_rate": 9.041666666666666,
+        "sha256": "6b686aa08ba8299656cef92d9cf92c90bbea118ad6a04372ce7e6c0deb66eeaa"
+      },
+      {
+        "frame": 284,
+        "seconds_from_frame_rate": 11.833333333333334,
+        "sha256": "6a3662e703881636c4276372dcac041ca1d6cb824d659482a3348032d89a1dde"
+      },
+      {
+        "frame": 334,
+        "seconds_from_frame_rate": 13.916666666666666,
+        "sha256": "dcded06d71626ba2158d7ca8c3d5105811c4d3afae7dfd03b0a1954bc0b69199"
+      }
+    ],
+    "sheet_sha256": "2c86b823d6d5979616ffcb38327d90ee1ae04ac34df8f067254e0dde940ad0b7",
+    "eligible": false,
+    "id": "ltx23_lab_sample_case_s81235",
+    "seed": 81235,
+    "generation_prompt": "One continuous sixteen-second polished live-action film shot with natural real-time motion, stable identities and coherent object contact. In a bright modern materials-testing laboratory, a scientist in a white coat brings a closed transparent rectangular sample case with a blue handle to a colleague in a dark-blue lab coat. The colleague clears an empty space on a stainless table by sliding a notebook aside. The scientist sets the case on that clear space, releases the handle and opens its hinged lid. The colleague leans closer to inspect the large metal sample inside, then closes the lid and takes the case by its blue handle. The first scientist points toward a nearby testing cabinet as the colleague turns toward it. Film-quality clean lighting, a gentle camera dolly and clearly visible hands, case and notebook.",
+    "image": "original-evidence/ltx23_lab_sample_case_s81235.jpg",
+    "image_sha256": "e5e58090012a340a744e7d6ef646f80bd7b3d5c3f8d2da6b7cc0137b638095a5",
+    "original_preview": "assets/ltx23_lab_sample_case_s81235.mp4"
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "6b4fe52aed0617683d9c02b4bd3514c05f1dcbb18c036680be6cb7a1f2789bc2",
+    "prompt_sha256": "d61d5a6e2062580932f724381bdbd0a2bcd82304fc39ddab3f4086ab8fddb88b",
+    "required_event": "Only navy should receive the gold gift and he should keep it.",
+    "observed": "Both men reach for the same box. The woman ends up holding it again while navy's hands are empty.",
+    "evidence": [
+      {
+        "frame": 100,
+        "seconds_from_frame_rate": 4.166666666666667,
+        "sha256": "a666d0907c2950681b7be3ea9e9b6fe83496ab36a9ae8afc734a3241395fef1a"
+      },
+      {
+        "frame": 217,
+        "seconds_from_frame_rate": 9.041666666666666,
+        "sha256": "43406554485a0a24e8a91d97a05376f0135ce8da0525f428764c58c2e1e1308a"
+      },
+      {
+        "frame": 384,
+        "seconds_from_frame_rate": 16.0,
+        "sha256": "7d16ffc62ddac11c5383ba54bb0d5770967b07f77f789bdccf8bcad1e1c48644"
+      }
+    ],
+    "sheet_sha256": "0250175abe500158de68acb0b84da6063cb552711c7178dba29c517295e60cdb",
+    "eligible": false,
+    "id": "ltx23_gift_exchange_s81236",
+    "seed": 81236,
+    "generation_prompt": "A polished live-action film scene unfolds in one continuous medium-wide shot at an elegant evening gathering, with warm amber lamps, natural skin tones and a softly moving party in the background. A woman with shoulder-length dark hair in a burgundy dress approaches two friends, a man in a navy jacket on the left and a man in a forest-green sweater on the right, carrying one gold gift box with a red ribbon in both hands. She stops between them and extends the box toward the man in navy, who reaches forward, receives it with both hands and smiles at her. The woman releases the box and lowers her now-empty hands while the man in navy holds the same box steadily in front of him. The man in green looks from the gift to the woman, his smile fades and he folds his empty arms against his chest as the other two continue their conversation. The camera makes a gentle lateral dolly while keeping all three faces, hands and the gift visible, with natural real-time movement, soft party chatter and the quiet rustle of wrapping paper.",
+    "image": "original-evidence/ltx23_gift_exchange_s81236.jpg",
+    "image_sha256": "c4b62d106a413bc805e199c788a4505f98b5dbd9783e759532532de36a637e39",
+    "original_preview": "assets/ltx23_gift_exchange_s81236.mp4"
+  },
+  {
+    "decision": "unconfirmed",
+    "source_sha256": "34fca02e0dea998fcca78680d7161e9bae686d8c37dd5dd53f2bb8d5bbeef1df",
+    "prompt_sha256": "14160432337dc1bdfd470535d2659e580e1216f4ef43c003381ab8eb976c9622",
+    "required_event": "After both diners are served, the woman should pass the bread basket to the man.",
+    "observed": "The first two placements are readable. She moves a dish near the middle, but transfer of the basket to the man is unclear.",
+    "evidence": [
+      {
+        "frame": 67,
+        "seconds_from_frame_rate": 2.7916666666666665,
+        "sha256": "f213c6d817633733269cfd6fceae952f2d854b0e5253dcb9900d80c148bb12ee"
+      },
+      {
+        "frame": 284,
+        "seconds_from_frame_rate": 11.833333333333334,
+        "sha256": "c527f673ce835ba8fe52d9082f3ca3168ed8920f51f2937fc5bafbf9eb21bc98"
+      },
+      {
+        "frame": 384,
+        "seconds_from_frame_rate": 16.0,
+        "sha256": "3ad5de7a03bcee1e232fb7e5c8df0b32558de087aa70c24d901c01e9bb453887"
+      }
+    ],
+    "sheet_sha256": "f89a08b2bb9eea5336189c327415866e95108706bd0e90819063e976e57fbdfa",
+    "eligible": false,
+    "id": "ltx23_restaurant_service_s81236",
+    "seed": 81236,
+    "generation_prompt": "A polished live-action restaurant scene in a continuous medium-wide cinematic shot shows a warmly lit garden terrace with white table linen, green plants and soft late-afternoon sunlight. A waiter in a white shirt and dark apron approaches a table where a woman in a rust-colored blouse and a man in a pale-blue shirt sit facing each other, carrying a tray with two white plates of food. The woman moves her water glass aside as the waiter stops beside her and carefully places the first plate in front of her. The waiter then transfers the second plate from the same tray onto the table in front of the man, who draws his chair slightly closer and picks up his fork. With both plates on the table, the waiter lifts the empty tray and steps back while the woman passes a small bread basket across the table to her companion. The camera glides gently sideways, keeping the handovers and all three people clearly visible, with natural real-time motion, quiet conversation, birds and soft clinks of cutlery.",
+    "image": "original-evidence/ltx23_restaurant_service_s81236.jpg",
+    "image_sha256": "42b1e1c0d0f67b7b0a1d7c2bfec016463e4b50174de239ea776d3429c932672c",
+    "original_preview": "assets/ltx23_restaurant_service_s81236.mp4"
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "0b0e96450d13abeabdb76e360b85b7e13b168a6f13dfc310003449a638389b88",
+    "prompt_sha256": "4d9f015119c4648ef0d4089501fc4b51cf56433a16acbf23158ec9e4d3a67dda",
+    "required_event": "The girl should carry the filled bowl away from the worktop to the dining table.",
+    "observed": "She remains by the bowls at the worktop in the closing frames.",
+    "evidence": [
+      {
+        "frame": 150,
+        "seconds_from_frame_rate": 6.25,
+        "sha256": "4630a0a0c3c2a5d434d9c9ab35764528e8b157d06e1661248b237132473f610c"
+      },
+      {
+        "frame": 317,
+        "seconds_from_frame_rate": 13.208333333333334,
+        "sha256": "fc49cea0d7e31c6e500d958dbb68764ecf421b0641b0192237f4337e8c0bc884"
+      },
+      {
+        "frame": 384,
+        "seconds_from_frame_rate": 16.0,
+        "sha256": "7125e519a8b7997a3b87a2c29ccfac2f79951752b6a89faa7dfb471c4186d355"
+      }
+    ],
+    "sheet_sha256": "1a9c20a11c8e43395bda5c5f7f44ae8b0abcd0dbccf123ae73bc14e1930f671a",
+    "eligible": false,
+    "id": "ltx23_kitchen_handoff_s81236",
+    "seed": 81236,
+    "generation_prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. In a beautiful bright home kitchen, a woman in a teal shirt chops tomatoes on a wooden board while a man in a gray apron stirs a pan on the stove beside her. A girl in a yellow cardigan places three empty bowls along the counter. The woman finishes chopping, lifts the board and tips the tomatoes into the pan while the man pauses his stirring to make space. The man resumes stirring and then uses a ladle to fill the first bowl. The girl carefully picks up the filled bowl and carries it toward the dining table in the background. Keep the work surface, stove and table visible in a gently moving wide shot, with clear transfer of ingredients and food.",
+    "image": "original-evidence/ltx23_kitchen_handoff_s81236.jpg",
+    "image_sha256": "ff7a433678b93fd1e9039cc5ebadd6a6c12b85459e02ae17494f9ab3add1609b",
+    "original_preview": null
+  },
+  {
+    "decision": "unconfirmed",
+    "source_sha256": "b5ca5a6d9228a4a9711d39cc742915917245f9f116821561eebf2f3ca79a1e44",
+    "prompt_sha256": "f67fe1f0ec15d3970d35ccc5bb749a6fa4b8dd894e15be661aaaa123b8b09ffa",
+    "required_event": "The seated man should extinguish the candles and the friend should put a slice in front of him.",
+    "observed": "The adults reach across several plates. Extinction and a slice reaching the intended plate are unclear.",
+    "evidence": [
+      {
+        "frame": 117,
+        "seconds_from_frame_rate": 4.875,
+        "sha256": "2dc03ead59d5b4b6a8fff13f75e58e92daed121e8ddfe3dfcedd34d1ad2970b3"
+      },
+      {
+        "frame": 284,
+        "seconds_from_frame_rate": 11.833333333333334,
+        "sha256": "09241ce63eb097a23fc114cd40dbc1219dced04be2b855ab5b19fcaec7844107"
+      },
+      {
+        "frame": 384,
+        "seconds_from_frame_rate": 16.0,
+        "sha256": "f88d993cfcbc21631449e358b17c97696423c13d55f43c734e2ff2fdca81d2e8"
+      }
+    ],
+    "sheet_sha256": "6fd067aab25c5d5e07066eb55a5af55a9b3de10259bcb690da4248988ea2c5af",
+    "eligible": false,
+    "id": "ltx23_birthday_sharing_s81236",
+    "seed": 81236,
+    "generation_prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. At an elegant garden birthday table, a woman in a burgundy blouse places a small cake with lit candles in front of a man wearing a light-gray sweater. A friend in a blue shirt stands beside him holding two empty plates. The seated man leans forward and blows out the candles; thin smoke rises. The woman cuts one slice and transfers it to the first plate held by the friend. The friend sets that plate before the seated man, then offers the empty second plate to the woman. Keep the three faces, cake, hands and plates in a stable medium-wide composition, with warm sunset light and the soft movement of garden leaves.",
+    "image": "original-evidence/ltx23_birthday_sharing_s81236.jpg",
+    "image_sha256": "62958a1bcaffec6e57a4d73a6c0ac5add1877e16506ffe11807e0162ac99d4a2",
+    "original_preview": "assets/ltx23_birthday_sharing_s81236.mp4"
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "3edbf22cac376ad1885d768748467fac248305b7b98af5d1433e089dbb21efbb",
+    "prompt_sha256": "9602251beb9f14d176fcd6790b11168c59170af5bad9d3606001285959e6a494",
+    "required_event": "The woman should set down her bag and open her closed umbrella.",
+    "observed": "The man arrives at the doorway holding an already open umbrella.",
+    "evidence": [
+      {
+        "frame": 67,
+        "seconds_from_frame_rate": 2.7916666666666665,
+        "sha256": "c9d371c40e431784d4d1e0d24a312cf43fd426c3ef6ff51892bbb53dfc87cf2a"
+      },
+      {
+        "frame": 117,
+        "seconds_from_frame_rate": 4.875,
+        "sha256": "cf409757c0c080fbc57df408580dfed080001ecb65df755831f4e72443292bea"
+      },
+      {
+        "frame": 217,
+        "seconds_from_frame_rate": 9.041666666666666,
+        "sha256": "c81b842e1db161da6f2c94383f3783bce40b418994d3a38f4f01153ae6b9df57"
+      }
+    ],
+    "sheet_sha256": "793b194ef799b972fd63e281fba009e071b7ef96fa024442f65d3d16dad16407",
+    "eligible": false,
+    "id": "ltx23_door_umbrella_s81236",
+    "seed": 81236,
+    "generation_prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. Outside a stylish apartment entrance during steady rain, a woman in a red coat stands on the doorstep carrying a closed dark umbrella and a paper shopping bag. A man in a navy coat walks up beside her holding a small parcel. The woman sets the shopping bag just inside the doorway, opens the umbrella above both of them and steps toward the pavement. The man joins her beneath the umbrella while keeping the parcel close to his chest. They walk together away from the entrance, sharing the umbrella as rain falls visibly around its edges. The camera glides backward from the doorway and keeps both people and the umbrella fully in view, with wet street reflections and natural rain sound.",
+    "image": "original-evidence/ltx23_door_umbrella_s81236.jpg",
+    "image_sha256": "7487b43740e6be79f5a377e2456a3b92c65717dfd0d65fe64e3b5eec34c84d12",
+    "original_preview": "assets/ltx23_door_umbrella_s81236.mp4"
+  },
+  {
+    "decision": "unconfirmed",
+    "source_sha256": "d14f48f9dd3b2a7b829cd3c12246b6559cc3f4964c834faa602d4c8d0ddcfae6",
+    "prompt_sha256": "af448d1ad88caf0a7bae2fefbe595b6a01fda6adea8a0c07fb0d08571746535e",
+    "required_event": "The indicated smaller carton should remain on the designated shelf after scanning.",
+    "observed": "Cartons move between the two people and a crowded trolley. A completed placement of that carton is unclear.",
+    "evidence": [
+      {
+        "frame": 217,
+        "seconds_from_frame_rate": 9.041666666666666,
+        "sha256": "70c68c6db89afe0ac442a959d294d4163fc77273dabdd7e08459590e9778179b"
+      },
+      {
+        "frame": 317,
+        "seconds_from_frame_rate": 13.208333333333334,
+        "sha256": "d731eac1ee1e2ede8607bddece641049e96621ad99dfedc17e808267e539bd35"
+      },
+      {
+        "frame": 384,
+        "seconds_from_frame_rate": 16.0,
+        "sha256": "75f57723a1ad3dde6cef41990e5c6405b0a60cda7cdfc51d2d9d6fcb6605e3ac"
+      }
+    ],
+    "sheet_sha256": "5546c2f49193660d2903b2a59e76cff781c32930659043e575e8371fd3d07746",
+    "eligible": false,
+    "id": "ltx23_warehouse_scan_s81236",
+    "seed": 81236,
+    "generation_prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. In a clean modern distribution center, a worker in a red work shirt pushes a trolley with two taped cardboard cartons toward a colleague in a blue vest holding a handheld scanner. The worker stops the trolley, lifts the smaller carton and turns its barcode toward the colleague. The colleague scans the label, lowers the scanner and points toward an empty position on a waist-high shelf. The worker places the carton on that shelf, then reaches back toward the second carton still on the trolley. Keep the trolley, cartons, scanner, shelf and both workers visible in a slow lateral tracking shot with bright even light.",
+    "image": "original-evidence/ltx23_warehouse_scan_s81236.jpg",
+    "image_sha256": "81f1651a2e2e53fed765a2b9d9e91aaa8318dade50411c7c09e3fef9899564fe",
+    "original_preview": "assets/ltx23_warehouse_scan_s81236.mp4"
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "cc0844d5a5991c37329eeba532c4f3e66237317812deed08fe7abe09d7c799fe",
+    "prompt_sha256": "d61d5a6e2062580932f724381bdbd0a2bcd82304fc39ddab3f4086ab8fddb88b",
+    "required_event": "The woman should give the gold box directly to navy while green only watches.",
+    "observed": "Green puts both hands on the box before navy takes sole possession.",
+    "evidence": [
+      {
+        "frame": 100,
+        "seconds_from_frame_rate": 4.166666666666667,
+        "sha256": "dc5521da37c96de156faf972d10eb7e50013d9802391ffcf4c26331bcae80faf"
+      },
+      {
+        "frame": 184,
+        "seconds_from_frame_rate": 7.666666666666667,
+        "sha256": "4a0f37ecb4ce9f922c2ea698ab2e9569042b54c2e157d153611e64d519583e4a"
+      },
+      {
+        "frame": 317,
+        "seconds_from_frame_rate": 13.208333333333334,
+        "sha256": "469744928a178322fa77ecce2aa2d42ac4ac41aaaa96ae6bec4612164f837ce0"
+      }
+    ],
+    "sheet_sha256": "13f6e82998338a92033595fdddacece5726b57a4453d77e56c9dfd58d49c5727",
+    "eligible": false,
+    "id": "ltx23_gift_exchange_s81237",
+    "seed": 81237,
+    "generation_prompt": "A polished live-action film scene unfolds in one continuous medium-wide shot at an elegant evening gathering, with warm amber lamps, natural skin tones and a softly moving party in the background. A woman with shoulder-length dark hair in a burgundy dress approaches two friends, a man in a navy jacket on the left and a man in a forest-green sweater on the right, carrying one gold gift box with a red ribbon in both hands. She stops between them and extends the box toward the man in navy, who reaches forward, receives it with both hands and smiles at her. The woman releases the box and lowers her now-empty hands while the man in navy holds the same box steadily in front of him. The man in green looks from the gift to the woman, his smile fades and he folds his empty arms against his chest as the other two continue their conversation. The camera makes a gentle lateral dolly while keeping all three faces, hands and the gift visible, with natural real-time movement, soft party chatter and the quiet rustle of wrapping paper.",
+    "image": "original-evidence/ltx23_gift_exchange_s81237.jpg",
+    "image_sha256": "61972d7da6a2b1f0a32dd31344355cd5374deca01348a3594705cc4eb198382b",
+    "original_preview": "assets/ltx23_gift_exchange_s81237.mp4"
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "377967ab896001501a4f17dec479dd3429cacccc55d2a6708c7df6f98b2de9d0",
+    "prompt_sha256": "14160432337dc1bdfd470535d2659e580e1216f4ef43c003381ab8eb976c9622",
+    "required_event": "The woman should pass the bread basket to her seated companion.",
+    "observed": "She gets up and leaves holding a plate. The man remains at the table.",
+    "evidence": [
+      {
+        "frame": 267,
+        "seconds_from_frame_rate": 11.125,
+        "sha256": "f19748e8b74e0739a07fe88c62a709a067461ad031e4e24e8f54393b4275d665"
+      },
+      {
+        "frame": 317,
+        "seconds_from_frame_rate": 13.208333333333334,
+        "sha256": "3e9a0ccf512da5d438614527d3c2cb7e6af276808c226eb74dcdd66941bcd542"
+      },
+      {
+        "frame": 384,
+        "seconds_from_frame_rate": 16.0,
+        "sha256": "8b6a03287588bd9be3b1c306aaf56598c3549f3982e5ecb33891d63f9b7961cb"
+      }
+    ],
+    "sheet_sha256": "8986714dc850bb2726329fe53cc7dd1f04ccea6d6147c765905d81f3689bc2c9",
+    "eligible": false,
+    "id": "ltx23_restaurant_service_s81237",
+    "seed": 81237,
+    "generation_prompt": "A polished live-action restaurant scene in a continuous medium-wide cinematic shot shows a warmly lit garden terrace with white table linen, green plants and soft late-afternoon sunlight. A waiter in a white shirt and dark apron approaches a table where a woman in a rust-colored blouse and a man in a pale-blue shirt sit facing each other, carrying a tray with two white plates of food. The woman moves her water glass aside as the waiter stops beside her and carefully places the first plate in front of her. The waiter then transfers the second plate from the same tray onto the table in front of the man, who draws his chair slightly closer and picks up his fork. With both plates on the table, the waiter lifts the empty tray and steps back while the woman passes a small bread basket across the table to her companion. The camera glides gently sideways, keeping the handovers and all three people clearly visible, with natural real-time motion, quiet conversation, birds and soft clinks of cutlery.",
+    "image": "original-evidence/ltx23_restaurant_service_s81237.jpg",
+    "image_sha256": "895a932cc495976b44cd33120fe473a46166dcefcc37db799155bbf120377d34",
+    "original_preview": "assets/ltx23_restaurant_service_s81237.mp4"
+  },
+  {
+    "decision": "unconfirmed",
+    "source_sha256": "291103039d60d91ee41afec5d9b1cc01fa2a765e0fd0538ce8d9ea81bf299c44",
+    "prompt_sha256": "4d9f015119c4648ef0d4089501fc4b51cf56433a16acbf23158ec9e4d3a67dda",
+    "required_event": "The man should pause for the tomato transfer, fill the first bowl and the girl should carry that filled bowl away.",
+    "observed": "She departs carrying a bowl, but its filling and the man's pause are unclear.",
+    "evidence": [
+      {
+        "frame": 117,
+        "seconds_from_frame_rate": 4.875,
+        "sha256": "998bae8357c055315211b8d8483daa4630e19d23a1445e158744fbb8e2bceb72"
+      },
+      {
+        "frame": 267,
+        "seconds_from_frame_rate": 11.125,
+        "sha256": "ffef62df0e720f75fc47443b8ec8a8fa065029c6f3548805f5a82c4ac313d9cc"
+      },
+      {
+        "frame": 367,
+        "seconds_from_frame_rate": 15.291666666666666,
+        "sha256": "b287d6910aec459c033b8c45128a12fac9295a2fba90173affe432fb2c0454f7"
+      }
+    ],
+    "sheet_sha256": "0367017ef79e55b0c5804e603ae2370b82d5908cf83b889da0338177090e0708",
+    "eligible": false,
+    "id": "ltx23_kitchen_handoff_s81237",
+    "seed": 81237,
+    "generation_prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. In a beautiful bright home kitchen, a woman in a teal shirt chops tomatoes on a wooden board while a man in a gray apron stirs a pan on the stove beside her. A girl in a yellow cardigan places three empty bowls along the counter. The woman finishes chopping, lifts the board and tips the tomatoes into the pan while the man pauses his stirring to make space. The man resumes stirring and then uses a ladle to fill the first bowl. The girl carefully picks up the filled bowl and carries it toward the dining table in the background. Keep the work surface, stove and table visible in a gently moving wide shot, with clear transfer of ingredients and food.",
+    "image": "original-evidence/ltx23_kitchen_handoff_s81237.jpg",
+    "image_sha256": "b233d342e02584fec776d408b78d3928d334d69d62fb0becc77097a59f6ea116",
+    "original_preview": "assets/ltx23_kitchen_handoff_s81237.mp4"
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "e30bd10a1849297785d36ff74348e44b0b2f803025c6150a0a0d2c701f178aa7",
+    "prompt_sha256": "f67fe1f0ec15d3970d35ccc5bb749a6fa4b8dd894e15be661aaaa123b8b09ffa",
+    "required_event": "The friend should leave the first served slice before the man and offer a second empty plate.",
+    "observed": "The friend is still holding a slice and another plate at the end of the shot.",
+    "evidence": [
+      {
+        "frame": 234,
+        "seconds_from_frame_rate": 9.75,
+        "sha256": "76f7d38f410e2c3826755daeaace6f1349337c705c3b20ccd97de3a4399f82e6"
+      },
+      {
+        "frame": 317,
+        "seconds_from_frame_rate": 13.208333333333334,
+        "sha256": "86039f9707b7655242b4a477a012dbd86250ff8a3e2d3b18fa7afd65e1746e35"
+      },
+      {
+        "frame": 384,
+        "seconds_from_frame_rate": 16.0,
+        "sha256": "076d11d9c2c5514d7f41fa09ac9fbce0bf931bda8926d06f388c69e22e7466d1"
+      }
+    ],
+    "sheet_sha256": "603c4efee3aab946c30683a206d395fffb5f6b5aae6ab48af0a8cd798265b105",
+    "eligible": false,
+    "id": "ltx23_birthday_sharing_s81237",
+    "seed": 81237,
+    "generation_prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. At an elegant garden birthday table, a woman in a burgundy blouse places a small cake with lit candles in front of a man wearing a light-gray sweater. A friend in a blue shirt stands beside him holding two empty plates. The seated man leans forward and blows out the candles; thin smoke rises. The woman cuts one slice and transfers it to the first plate held by the friend. The friend sets that plate before the seated man, then offers the empty second plate to the woman. Keep the three faces, cake, hands and plates in a stable medium-wide composition, with warm sunset light and the soft movement of garden leaves.",
+    "image": "original-evidence/ltx23_birthday_sharing_s81237.jpg",
+    "image_sha256": "d142f1d534bea00172c94c9dbf6d84758a000891fcffa049f93091672f0d2a58",
+    "original_preview": "assets/ltx23_birthday_sharing_s81237.mp4"
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "870c91453d3e05730aa1b81099a55dc9edb103e668bd2b7ee747531f78e6e705",
+    "prompt_sha256": "9602251beb9f14d176fcd6790b11168c59170af5bad9d3606001285959e6a494",
+    "required_event": "The woman should leave her shopping bag inside before opening the umbrella.",
+    "observed": "She raises the bag as she opens the umbrella and is still holding it in the doorway afterwards.",
+    "evidence": [
+      {
+        "frame": 67,
+        "seconds_from_frame_rate": 2.7916666666666665,
+        "sha256": "465ded366c630f303883348459d6ae13eee7a9abf64b6d7d235d5f94139439a2"
+      },
+      {
+        "frame": 117,
+        "seconds_from_frame_rate": 4.875,
+        "sha256": "c7657084a599e71025a20f385e0a21b0303975b364ba54aecb145c3d17e375fe"
+      },
+      {
+        "frame": 167,
+        "seconds_from_frame_rate": 6.958333333333333,
+        "sha256": "a2495a4d6a65d3c4364caaaf8afd370f6cff3749d8bc6725af4b9abadcf0687b"
+      }
+    ],
+    "sheet_sha256": "c249b134e64d46253f482915a416ba74850e3781278169c7f5bd38c8017b0c12",
+    "eligible": false,
+    "id": "ltx23_door_umbrella_s81237",
+    "seed": 81237,
+    "generation_prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. Outside a stylish apartment entrance during steady rain, a woman in a red coat stands on the doorstep carrying a closed dark umbrella and a paper shopping bag. A man in a navy coat walks up beside her holding a small parcel. The woman sets the shopping bag just inside the doorway, opens the umbrella above both of them and steps toward the pavement. The man joins her beneath the umbrella while keeping the parcel close to his chest. They walk together away from the entrance, sharing the umbrella as rain falls visibly around its edges. The camera glides backward from the doorway and keeps both people and the umbrella fully in view, with wet street reflections and natural rain sound.",
+    "image": "original-evidence/ltx23_door_umbrella_s81237.jpg",
+    "image_sha256": "1f9566f48565fc4d69eb990464bcf1716f33615b1640819213a3f01e12da8c35",
+    "original_preview": "assets/ltx23_door_umbrella_s81237.mp4"
+  },
+  {
+    "decision": "unconfirmed",
+    "source_sha256": "9e7d4b28a8ded5c5641bba6786161509a3c3816ecccc3232fafab9faf810a23b",
+    "prompt_sha256": "af448d1ad88caf0a7bae2fefbe595b6a01fda6adea8a0c07fb0d08571746535e",
+    "required_event": "The smaller carton's barcode presentation and shelf placement must precede reaching for the next one.",
+    "observed": "The blue-vested worker uses the scanner, but the smaller carton's route from trolley to shelf is unclear.",
+    "evidence": [
+      {
+        "frame": 117,
+        "seconds_from_frame_rate": 4.875,
+        "sha256": "25887a26680ce2227d6a149bf47d6311a2400b7a7683f2df5e741a96e7cf30e0"
+      },
+      {
+        "frame": 267,
+        "seconds_from_frame_rate": 11.125,
+        "sha256": "d95e0c719b190c8e2ca397f2c91f79f2d5faee0ea12b85651e456c4ef5cd9300"
+      },
+      {
+        "frame": 384,
+        "seconds_from_frame_rate": 16.0,
+        "sha256": "df3f9f9ad84c451e9f16ae873293cc3d66cfb4b18a4dee52898dc5d37c53fc89"
+      }
+    ],
+    "sheet_sha256": "c460ddcd909894a45d8fcf1a4d117bbd25ec6a71bd560c59a0a5229e9f5ec0a9",
+    "eligible": false,
+    "id": "ltx23_warehouse_scan_s81237",
+    "seed": 81237,
+    "generation_prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. In a clean modern distribution center, a worker in a red work shirt pushes a trolley with two taped cardboard cartons toward a colleague in a blue vest holding a handheld scanner. The worker stops the trolley, lifts the smaller carton and turns its barcode toward the colleague. The colleague scans the label, lowers the scanner and points toward an empty position on a waist-high shelf. The worker places the carton on that shelf, then reaches back toward the second carton still on the trolley. Keep the trolley, cartons, scanner, shelf and both workers visible in a slow lateral tracking shot with bright even light.",
+    "image": "original-evidence/ltx23_warehouse_scan_s81237.jpg",
+    "image_sha256": "e69b0b7636c4786f4f512692d883d1eb7f4807796b647a128ecad288af7bc1f9",
+    "original_preview": "assets/ltx23_warehouse_scan_s81237.mp4"
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "33b2375874fc7d378d547c1222c9d9fa0b2225d60980a7470a07be000ccb166d",
+    "prompt_sha256": "7c5f8e11825c4e888062e7e6097e28003c77a88f6e5822d2499a3ab97393b2a9",
+    "required_event": "The car should stop before the crossing and wait for both pedestrians to clear it.",
+    "observed": "The red car stops on the crossing markings. The pair crosses ahead of it and it later moves off.",
+    "evidence": [
+      {
+        "frame": 167,
+        "seconds_from_frame_rate": 6.958333333333333,
+        "sha256": "68cfdaadd375778d5f35858b5a2a8f3b6d417c2012a15f9e7c9877c4d98d25a7"
+      },
+      {
+        "frame": 284,
+        "seconds_from_frame_rate": 11.833333333333334,
+        "sha256": "905e369a3b4a6c161af9ed4de0476dc50ddc921c81ac1c105b20359a64c800b0"
+      },
+      {
+        "frame": 334,
+        "seconds_from_frame_rate": 13.916666666666666,
+        "sha256": "94476de1d5011073da7265fd7f1c72463bfbc2e930887ec365f52937701f9022"
+      }
+    ],
+    "sheet_sha256": "4e43664e25b6a843d5deccf79edaba8cad8f268074f7799d3cbb04d788db3d65",
+    "eligible": false,
+    "id": "ltx23_crosswalk_yield_s81236",
+    "seed": 81236,
+    "generation_prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. A red compact car moves slowly along a quiet leafy neighborhood street toward a marked pedestrian crossing. A woman in a beige coat carrying a blue shopping bag waits on the near curb with a child in a yellow jacket. The driver sees them and smoothly stops the car before the crossing. The woman takes the child by the hand, both walk across in front of the stationary car, and they step onto the opposite sidewalk. Only after both are clear, the car rolls forward through the crossing. The camera tracks from the side at street level, keeping the car, the crossing and both pedestrians visible. Afternoon sunlight, moving tree shadows and ordinary street ambience.",
+    "image": "original-evidence/ltx23_crosswalk_yield_s81236.jpg",
+    "image_sha256": "88626e56519e0a3c0a205fc7226067ca2103a9f8383a977c19e6ea67e6fad590",
+    "original_preview": "assets/ltx23_crosswalk_yield_s81236.mp4"
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "2832ae9de1768f39b2337be9dcc8735afa62630ae64c7ec5381e663ca23a32c1",
+    "prompt_sha256": "db84469d3a174d1052c1e2cebd641f74812dff281289afd33b1d471edda6e9f9",
+    "required_event": "The man should pick up one black shoulder bag and the woman should leave with the red suitcase.",
+    "observed": "A second dark bag appears in the man's other hand as he walks away. The child walks up to the adults after the lift has begun.",
+    "evidence": [
+      {
+        "frame": 67,
+        "seconds_from_frame_rate": 2.7916666666666665,
+        "sha256": "ca09d7c54d1405f4f930045e371af2541a6b23f97ee6fc25fa6c920b47b8a161"
+      },
+      {
+        "frame": 284,
+        "seconds_from_frame_rate": 11.833333333333334,
+        "sha256": "5c1182f00010f27af6f4251ea86fa3b837899e75e9c00ecc7f8f07eb2693cd55"
+      },
+      {
+        "frame": 367,
+        "seconds_from_frame_rate": 15.291666666666666,
+        "sha256": "82a8c27b2b7b3c2d259ecaae0b67ab667ef90cffc9e061e6dcf79e28c285e4dd"
+      }
+    ],
+    "sheet_sha256": "76439ad67a9fa8aba621c4fb322559ccdc67af1bd5e2d1d5722120857ac2de9e",
+    "eligible": false,
+    "id": "ltx23_airport_baggage_s81236",
+    "seed": 81236,
+    "generation_prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. At a clean airport baggage carousel, a woman in a tan jacket stands beside a man in a navy shirt and a child with a yellow backpack. A distinctive red suitcase approaches on the moving carousel. The woman points toward it, the man reaches for its handle and lifts the suitcase onto the floor. He extends its telescoping handle and passes the handle to the woman. The child steps beside her while the man picks up a small black shoulder bag from the floor. All three start walking away together, the woman pulling the same red suitcase. Bright terminal windows, other travelers moving softly in the background, a steady wide tracking shot and quiet luggage-wheel sounds.",
+    "image": "original-evidence/ltx23_airport_baggage_s81236.jpg",
+    "image_sha256": "170654c2c414013aa091163d6b86ce34e55538a59a0d895515404cd0569b5a4c",
+    "original_preview": "assets/ltx23_airport_baggage_s81236.mp4"
+  },
+  {
+    "decision": "unconfirmed",
+    "source_sha256": "c245bfc814298093d5ced10333a46607f27a62fa4380c03c5893e57c9011660a",
+    "prompt_sha256": "2347d505646701e6e49080853dbe7502d8c3b285ed7e5bbf7bc8b878c4342b63",
+    "required_event": "The patient should squeeze and return the same ball before it is placed in the basket.",
+    "observed": "There are contacts with the ball and the pair later handles the cylinder. A squeeze and the same ball's complete return to the basket are unclear.",
+    "evidence": [
+      {
+        "frame": 100,
+        "seconds_from_frame_rate": 4.166666666666667,
+        "sha256": "7c4fe71cd8277ff27830b60ff81b8dd8affc5db360afe6cc3ffbe34588a4cc08"
+      },
+      {
+        "frame": 217,
+        "seconds_from_frame_rate": 9.041666666666666,
+        "sha256": "dcab76271a7524b4c00940ab75c4cb4aa1c95a0bedc820c6916ecf18ee2ff652"
+      },
+      {
+        "frame": 284,
+        "seconds_from_frame_rate": 11.833333333333334,
+        "sha256": "ef8f13f679d0deece2d8135ee3d60d0048116690f94772383a76a010912af42d"
+      }
+    ],
+    "sheet_sha256": "221686cc58831ac8bd054c092f2d8f221af12793a50d31caca58a31a711cf1e4",
+    "eligible": false,
+    "id": "ltx23_clinic_handoff_s81236",
+    "seed": 81236,
+    "generation_prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. In a bright welcoming rehabilitation room, an adult patient in a pale-blue shirt sits beside a low exercise table. A therapist in a green polo shirt brings a small red therapy ball, places it in the patient's open hands and sits opposite. The patient slowly squeezes the ball, then extends both hands forward to return it. The therapist receives the same ball and places it in a basket on the table, then helps the patient reach for a taller blue foam cylinder. Keep both people's faces, hands, the ball, basket and cylinder visible, with gentle daylight, natural body movement and a quiet clinical atmosphere.",
+    "image": "original-evidence/ltx23_clinic_handoff_s81236.jpg",
+    "image_sha256": "75017e8963dedbbf5d59aa648e5d989cb26f47ba343083fb4a1d98af96ff69e7",
+    "original_preview": "assets/ltx23_clinic_handoff_s81236.mp4"
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "a6993b9b7a3a0d9a9e819d2c9044f746f6e3fc903198ac4e7577e2cb7c535334",
+    "prompt_sha256": "c69e93d8a9d48c3592e46012139177f29c4c04ee219fac75a5bcf24c379bcad4",
+    "required_event": "A fixed side camera should keep the entire bridge crossing and exit in the same composition.",
+    "observed": "The camera follows the emerging car and the bridge moves out of the composition.",
+    "evidence": [
+      {
+        "frame": 50,
+        "seconds_from_frame_rate": 2.0833333333333335,
+        "sha256": "20b921f13066de71a7a79fa158525b36884a3c838080138a5f3a65ab6089ac83"
+      },
+      {
+        "frame": 167,
+        "seconds_from_frame_rate": 6.958333333333333,
+        "sha256": "62bc718b70fbe0872aef6478985986fd036441a1fb3753c5f34424c18dc062c2"
+      },
+      {
+        "frame": 334,
+        "seconds_from_frame_rate": 13.916666666666666,
+        "sha256": "af0f4b15dbfa763d4e85f37409fdf5696d7c9bb38ba1554663a30d18b2ce6860"
+      }
+    ],
+    "sheet_sha256": "94d7f1d0d0b2ce8dc3fc901e6bce2f65948b22b10a0410d13d6f8f66d809d937",
+    "eligible": false,
+    "id": "ltx23_bridge_drive_s81236",
+    "seed": 81236,
+    "generation_prompt": "One continuous sixteen-second polished live-action film shot with natural real-time motion, stable identities and coherent object contact. A real red compact sedan with a narrow silver stripe drives along a quiet tree-lined road toward a broad stone railway bridge. A stationary wide side-view camera sees the approach, the shaded underpass and the sunlit exit in the same frame. The sedan approaches slowly from the left in sunshine, passes completely through the dark shade beneath the bridge, and emerges into warm sunlight on the right. A blue cyclist on a separate path pauses beside the bridge and resumes riding after the sedan has passed. Keep the car visible under the bridge through its open arch; show the changing illumination on its red paint without changing its identity. Film-quality golden-hour light, realistic foliage movement and wheel rotation.",
+    "image": "original-evidence/ltx23_bridge_drive_s81236.jpg",
+    "image_sha256": "b4423f0b856468c8e5fce27d962b9472cf2d85c835b95378196b19daf232b7a6",
+    "original_preview": "assets/ltx23_bridge_drive_s81236.mp4"
+  },
+  {
+    "decision": "unconfirmed",
+    "source_sha256": "89c1dbf47cd287ee44b7aba5d926c82ea05ae7b585ddbd08a4b2c5f835a7e7d4",
+    "prompt_sha256": "f7f9f86cbc38c5523fc6ec3e4282345c88df250d1b2a69cf8bb41c7415f4e4b8",
+    "required_event": "The technician should rotate the released carton before giving a clear thumbs-up.",
+    "observed": "The worker gestures before the arm descends again. A quarter turn of the carton by his hands is unclear.",
+    "evidence": [
+      {
+        "frame": 117,
+        "seconds_from_frame_rate": 4.875,
+        "sha256": "a9c8a4f5a8c8be675e0bb38a55301f46fc67bb3ba59c3afacb6b752baa5086fd"
+      },
+      {
+        "frame": 167,
+        "seconds_from_frame_rate": 6.958333333333333,
+        "sha256": "42a95857310e0f846252428503004d86e221bbc0e1d6bbf69e3fbc1efb346dee"
+      },
+      {
+        "frame": 267,
+        "seconds_from_frame_rate": 11.125,
+        "sha256": "68b83494f8d5af7d1f2b19ab416b653265a089745976f97a564f7eb00ad9189a"
+      }
+    ],
+    "sheet_sha256": "5dae0e63e1d9fd5fb49961e372af63304195c8798ce6e7b69edb2d50e36d8bbd",
+    "eligible": false,
+    "id": "ltx23_robot_box_inspection_s81236",
+    "seed": 81236,
+    "generation_prompt": "One continuous sixteen-second polished live-action film shot with natural real-time motion, stable identities and coherent object contact. In a spotless modern factory inspection cell, a large orange industrial robot arm with a broad two-finger gripper holds a single shoebox-sized white carton above a waist-high metal table. A technician in a red work shirt stands on the opposite side, with an empty shelf to his right. The robot lowers the carton onto the table and opens its gripper after the carton is supported. The technician turns the carton a quarter turn, examines its visible side, and gives a clear thumbs-up. The robot closes its gripper around the same carton, lifts it from the table and pivots toward the adjacent shelf. A stable wide composition keeps the robot base, gripper, technician, carton and shelf visible. Soft commercial industrial lighting, realistic rigid machinery and deliberate slow physical motions.",
+    "image": "original-evidence/ltx23_robot_box_inspection_s81236.jpg",
+    "image_sha256": "e3cb99aaaca96e361f02bf50e9064d6c5ee0ece932846ee4285ffe413ef3894d",
+    "original_preview": "assets/ltx23_robot_box_inspection_s81236.mp4"
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "cddff199b3b9fbddbfa1a991290aa308c0b4bbf0d28e417e5319c5f402de7c8f",
+    "prompt_sha256": "5a499c30ac5d98dcf75da32da7d2e1155058e0cd770fd29be4b19a2ad05b131d",
+    "required_event": "The colleague in blue should clear the notebook and the white-coated scientist should open the case.",
+    "observed": "Blue receives the case in his hands and opens it. White handles the notebook.",
+    "evidence": [
+      {
+        "frame": 0,
+        "seconds_from_frame_rate": 0.0,
+        "sha256": "a02d94ad02c49b6dc7ecf8f15edd3f08bc123b249e170afd458ec62f6d0e842a"
+      },
+      {
+        "frame": 117,
+        "seconds_from_frame_rate": 4.875,
+        "sha256": "83038f11d5c6c495e1a1852298f6e00c88bfc885fda1de9c7149ab512485c9f4"
+      },
+      {
+        "frame": 217,
+        "seconds_from_frame_rate": 9.041666666666666,
+        "sha256": "ef82482156138a5df4e0c69edcc1161dd7dbde53ca9a678d2c5e44a1c209d825"
+      }
+    ],
+    "sheet_sha256": "f75a8e0a76499a65ec67d04b33bd69a7de95b0d1e222fe1e4b285fd802a00c47",
+    "eligible": false,
+    "id": "ltx23_lab_sample_case_s81236",
+    "seed": 81236,
+    "generation_prompt": "One continuous sixteen-second polished live-action film shot with natural real-time motion, stable identities and coherent object contact. In a bright modern materials-testing laboratory, a scientist in a white coat brings a closed transparent rectangular sample case with a blue handle to a colleague in a dark-blue lab coat. The colleague clears an empty space on a stainless table by sliding a notebook aside. The scientist sets the case on that clear space, releases the handle and opens its hinged lid. The colleague leans closer to inspect the large metal sample inside, then closes the lid and takes the case by its blue handle. The first scientist points toward a nearby testing cabinet as the colleague turns toward it. Film-quality clean lighting, a gentle camera dolly and clearly visible hands, case and notebook.",
+    "image": "original-evidence/ltx23_lab_sample_case_s81236.jpg",
+    "image_sha256": "09b26545126792bf9e1284911426ad9a21e6039299545ef1f7c22253d1fe7112",
+    "original_preview": "assets/ltx23_lab_sample_case_s81236.mp4"
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "faa982b2af45625413be82bde63b310d364444841a7800cfb9e8168b872b2904",
+    "prompt_sha256": "7c5f8e11825c4e888062e7e6097e28003c77a88f6e5822d2499a3ab97393b2a9",
+    "required_event": "The woman and child should cross in front of the stationary car.",
+    "observed": "They cross behind the vehicle.",
+    "evidence": [
+      {
+        "frame": 117,
+        "seconds_from_frame_rate": 4.875,
+        "sha256": "ffa999320bbbcaa8ed8644cb91d67c91ef47f03fe6f9775a4070882551a057f1"
+      },
+      {
+        "frame": 217,
+        "seconds_from_frame_rate": 9.041666666666666,
+        "sha256": "4273c0d82ab030aeedecafbbcda5d1a3364531173296b0b2ef8990a10b8a8da0"
+      },
+      {
+        "frame": 317,
+        "seconds_from_frame_rate": 13.208333333333334,
+        "sha256": "9a6f75002a0bea7041abe5b19b8818e9f87dfc4ba97716d814a9094b4f4dcc02"
+      }
+    ],
+    "sheet_sha256": "b3a73c3b9b9f04d4d05677e5bafd98261a790a56c266f70259907067ccff1d4e",
+    "eligible": false,
+    "id": "ltx23_crosswalk_yield_s81237",
+    "seed": 81237,
+    "generation_prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. A red compact car moves slowly along a quiet leafy neighborhood street toward a marked pedestrian crossing. A woman in a beige coat carrying a blue shopping bag waits on the near curb with a child in a yellow jacket. The driver sees them and smoothly stops the car before the crossing. The woman takes the child by the hand, both walk across in front of the stationary car, and they step onto the opposite sidewalk. Only after both are clear, the car rolls forward through the crossing. The camera tracks from the side at street level, keeping the car, the crossing and both pedestrians visible. Afternoon sunlight, moving tree shadows and ordinary street ambience.",
+    "image": "original-evidence/ltx23_crosswalk_yield_s81237.jpg",
+    "image_sha256": "45906c8b0f5df7527a12129ff4dfc4bf68d07c3cf845fa5a67828fee48d3ccad",
+    "original_preview": null
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "80468ca8f7b0b50eeb6947b4fab0f070477824bbc453c129661216befa0e8768",
+    "prompt_sha256": "db84469d3a174d1052c1e2cebd641f74812dff281289afd33b1d471edda6e9f9",
+    "required_event": "One red suitcase should reach the party on the carousel and be removed and passed along.",
+    "observed": "There is already an upright red suitcase with the child when another red suitcase approaches.",
+    "evidence": [
+      {
+        "frame": 0,
+        "seconds_from_frame_rate": 0.0,
+        "sha256": "e32a55a9f2e85bb71c7db7023ac9b1b3f6037a0a9a8b4b3f4460b59f8ea83834"
+      },
+      {
+        "frame": 100,
+        "seconds_from_frame_rate": 4.166666666666667,
+        "sha256": "8947335ddf3ea29b587a2608d77d3bea4f82749cdfff92684232f869ab8ccc80"
+      },
+      {
+        "frame": 234,
+        "seconds_from_frame_rate": 9.75,
+        "sha256": "e62212e746951408b571d26dc29170671950447d59cea787dbd6d488b9cf3026"
+      }
+    ],
+    "sheet_sha256": "6fac563258c2c773ca4e1f730e8dc163b97174241b50b3ee6146c9878ee3e07b",
+    "eligible": false,
+    "id": "ltx23_airport_baggage_s81237",
+    "seed": 81237,
+    "generation_prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. At a clean airport baggage carousel, a woman in a tan jacket stands beside a man in a navy shirt and a child with a yellow backpack. A distinctive red suitcase approaches on the moving carousel. The woman points toward it, the man reaches for its handle and lifts the suitcase onto the floor. He extends its telescoping handle and passes the handle to the woman. The child steps beside her while the man picks up a small black shoulder bag from the floor. All three start walking away together, the woman pulling the same red suitcase. Bright terminal windows, other travelers moving softly in the background, a steady wide tracking shot and quiet luggage-wheel sounds.",
+    "image": "original-evidence/ltx23_airport_baggage_s81237.jpg",
+    "image_sha256": "59a5b42a802bde7d5365137321082cea8b3b152e5a3730f45736b2edd32ac19f",
+    "original_preview": null
+  },
+  {
+    "decision": "unconfirmed",
+    "source_sha256": "eb0404327b106e40dc30914d9b965c1e5c4b36dd1590c81fc9d3fd60077fceab",
+    "prompt_sha256": "2347d505646701e6e49080853dbe7502d8c3b285ed7e5bbf7bc8b878c4342b63",
+    "required_event": "The patient should squeeze and return the therapist's ball for placement in the basket.",
+    "observed": "The therapist holds a ball for much of the scene and another is in the basket. Possession through the required return is unclear.",
+    "evidence": [
+      {
+        "frame": 67,
+        "seconds_from_frame_rate": 2.7916666666666665,
+        "sha256": "a070ea71a22b9ca95cb254502d0521d0c6b21faba554e115d70417ef3b214283"
+      },
+      {
+        "frame": 234,
+        "seconds_from_frame_rate": 9.75,
+        "sha256": "e9783227c93d90f5322591ff7e5b668d9bb411aded5c2f9f2d0e0e5ce30bbba3"
+      },
+      {
+        "frame": 317,
+        "seconds_from_frame_rate": 13.208333333333334,
+        "sha256": "273a9a9fbdb8b82dc9a41d29c4cae49a7b218c5b01579882e9745c0602d19d4b"
+      }
+    ],
+    "sheet_sha256": "ccdf36ce3283e55ace244fc7c76de14377d5fe625c82ae266fdd98a7fdc337a1",
+    "eligible": false,
+    "id": "ltx23_clinic_handoff_s81237",
+    "seed": 81237,
+    "generation_prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. In a bright welcoming rehabilitation room, an adult patient in a pale-blue shirt sits beside a low exercise table. A therapist in a green polo shirt brings a small red therapy ball, places it in the patient's open hands and sits opposite. The patient slowly squeezes the ball, then extends both hands forward to return it. The therapist receives the same ball and places it in a basket on the table, then helps the patient reach for a taller blue foam cylinder. Keep both people's faces, hands, the ball, basket and cylinder visible, with gentle daylight, natural body movement and a quiet clinical atmosphere.",
+    "image": "original-evidence/ltx23_clinic_handoff_s81237.jpg",
+    "image_sha256": "2b4281e83d96c39d9668300e908bfe0f15205a524cd73e15c5622aa3760211cb",
+    "original_preview": null
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "e38562615bd0c111831e4bb9b142fadd83bf49466b4a98ecf91d816c4437be9f",
+    "prompt_sha256": "c69e93d8a9d48c3592e46012139177f29c4c04ee219fac75a5bcf24c379bcad4",
+    "required_event": "The side camera should hold the bridge in frame while the cyclist waits for the car to pass.",
+    "observed": "The camera follows the car and leaves the bridge and cyclist behind.",
+    "evidence": [
+      {
+        "frame": 50,
+        "seconds_from_frame_rate": 2.0833333333333335,
+        "sha256": "18679b60f87a39e747b56974b22a65bfa716b5c77482b12f1835742341f8fa2f"
+      },
+      {
+        "frame": 217,
+        "seconds_from_frame_rate": 9.041666666666666,
+        "sha256": "be390e3a1d29ca3616b01c97339d4c86cf996a75e65c1b8dd57e51040163d41e"
+      },
+      {
+        "frame": 367,
+        "seconds_from_frame_rate": 15.291666666666666,
+        "sha256": "d8f21038125837fbbb08803b46d41bb6b50ab9894b3026f8212c9f74f5f37ea2"
+      }
+    ],
+    "sheet_sha256": "a8774263eeade8574343562c08f3c58636deaf3af182d129b9b3f77b1766f34d",
+    "eligible": false,
+    "id": "ltx23_bridge_drive_s81237",
+    "seed": 81237,
+    "generation_prompt": "One continuous sixteen-second polished live-action film shot with natural real-time motion, stable identities and coherent object contact. A real red compact sedan with a narrow silver stripe drives along a quiet tree-lined road toward a broad stone railway bridge. A stationary wide side-view camera sees the approach, the shaded underpass and the sunlit exit in the same frame. The sedan approaches slowly from the left in sunshine, passes completely through the dark shade beneath the bridge, and emerges into warm sunlight on the right. A blue cyclist on a separate path pauses beside the bridge and resumes riding after the sedan has passed. Keep the car visible under the bridge through its open arch; show the changing illumination on its red paint without changing its identity. Film-quality golden-hour light, realistic foliage movement and wheel rotation.",
+    "image": "original-evidence/ltx23_bridge_drive_s81237.jpg",
+    "image_sha256": "bd0f6fb51f953351178dc2beba624fed1e1c5f917fed82d862872c21cf24a489",
+    "original_preview": "assets/ltx23_bridge_drive_s81237.mp4"
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "1504a827dc51581c3700a3b30a3fe85150e764516cc736bfb53abfbdc3b81e39",
+    "prompt_sha256": "f7f9f86cbc38c5523fc6ec3e4282345c88df250d1b2a69cf8bb41c7415f4e4b8",
+    "required_event": "The technician should rotate the box on the table before approving it.",
+    "observed": "He stands clear of the carton and gestures. The arm returns without the required inspection turn.",
+    "evidence": [
+      {
+        "frame": 100,
+        "seconds_from_frame_rate": 4.166666666666667,
+        "sha256": "7a5c9cd433d91cb642891e76f6ad4e6011c5786cf67c3a2cacf300bacf290965"
+      },
+      {
+        "frame": 167,
+        "seconds_from_frame_rate": 6.958333333333333,
+        "sha256": "288798fc04313716f2d1a7efd61d9869937136d031e15b49aca9b71be3954114"
+      },
+      {
+        "frame": 217,
+        "seconds_from_frame_rate": 9.041666666666666,
+        "sha256": "9d46d8cba8848cef7efd3562cccc8ae2991748b3712ffd2ca8646d17ec1538f1"
+      }
+    ],
+    "sheet_sha256": "e35e2906c96370ff581b20b333e3e538d7f3e4c4ec289fa2e62d833125368a7f",
+    "eligible": false,
+    "id": "ltx23_robot_box_inspection_s81237",
+    "seed": 81237,
+    "generation_prompt": "One continuous sixteen-second polished live-action film shot with natural real-time motion, stable identities and coherent object contact. In a spotless modern factory inspection cell, a large orange industrial robot arm with a broad two-finger gripper holds a single shoebox-sized white carton above a waist-high metal table. A technician in a red work shirt stands on the opposite side, with an empty shelf to his right. The robot lowers the carton onto the table and opens its gripper after the carton is supported. The technician turns the carton a quarter turn, examines its visible side, and gives a clear thumbs-up. The robot closes its gripper around the same carton, lifts it from the table and pivots toward the adjacent shelf. A stable wide composition keeps the robot base, gripper, technician, carton and shelf visible. Soft commercial industrial lighting, realistic rigid machinery and deliberate slow physical motions.",
+    "image": "original-evidence/ltx23_robot_box_inspection_s81237.jpg",
+    "image_sha256": "6a6b535206e938628df35eb6cba4a77ede15328103a205b5cc3dd1fe9e8087a4",
+    "original_preview": "assets/ltx23_robot_box_inspection_s81237.mp4"
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "8adf3e1094782e6c8a2703dca85ebb90e12226ad0b18ab223aa94ee298cc8e10",
+    "prompt_sha256": "5a499c30ac5d98dcf75da32da7d2e1155058e0cd770fd29be4b19a2ad05b131d",
+    "required_event": "The scientist in white should open the case after placing it; the colleague should close it and carry it away.",
+    "observed": "Blue takes the case in hand, sets it down and opens it himself.",
+    "evidence": [
+      {
+        "frame": 50,
+        "seconds_from_frame_rate": 2.0833333333333335,
+        "sha256": "aa371b22e12fbdf4e31e6ae20e927309507e51e9fbf5554b5f83e779aaddef6f"
+      },
+      {
+        "frame": 167,
+        "seconds_from_frame_rate": 6.958333333333333,
+        "sha256": "9607f643fbc7110d416369c1f764bb92c777f943f2d8c8b262ff130aff2877a8"
+      },
+      {
+        "frame": 267,
+        "seconds_from_frame_rate": 11.125,
+        "sha256": "41d6a706dbe3c9edf0f4d342953f5df77aad63c4855b143986cb7c4f4d7939e1"
+      }
+    ],
+    "sheet_sha256": "356c49473af42f264b205f131bca5f159608242f0d05e8afa729dd879a9390a3",
+    "eligible": false,
+    "id": "ltx23_lab_sample_case_s81237",
+    "seed": 81237,
+    "generation_prompt": "One continuous sixteen-second polished live-action film shot with natural real-time motion, stable identities and coherent object contact. In a bright modern materials-testing laboratory, a scientist in a white coat brings a closed transparent rectangular sample case with a blue handle to a colleague in a dark-blue lab coat. The colleague clears an empty space on a stainless table by sliding a notebook aside. The scientist sets the case on that clear space, releases the handle and opens its hinged lid. The colleague leans closer to inspect the large metal sample inside, then closes the lid and takes the case by its blue handle. The first scientist points toward a nearby testing cabinet as the colleague turns toward it. Film-quality clean lighting, a gentle camera dolly and clearly visible hands, case and notebook.",
+    "image": "original-evidence/ltx23_lab_sample_case_s81237.jpg",
+    "image_sha256": "14188ccade2124e46be80529fe368c50a1fda842cd20f7a7b2c6dfca30d64cfb",
+    "original_preview": "assets/ltx23_lab_sample_case_s81237.mp4"
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "d12b6230f8c20c9d24e21d212f489a41c30f7e129802a995a598bd2b8caa70a8",
+    "prompt_sha256": "e978ff69fe898892d8ec712500752a2d0cb71b932bd936cf11119aa6f7677c06",
+    "required_event": "The same parcel should pass from courier to woman to teen and then go indoors.",
+    "observed": "The parcel disappears during the exchange and reappears between the adults. The teen remains there at the end.",
+    "evidence": [
+      {
+        "frame": 217,
+        "seconds_from_frame_rate": 9.041666666666666,
+        "sha256": "3bfb1de9beea84f2a6b9b2c05318688264ed72b4ceb7ee2adfa92d82a9e756cd"
+      },
+      {
+        "frame": 234,
+        "seconds_from_frame_rate": 9.75,
+        "sha256": "722bed1fa092108bbe538baecfd2aa309ca6d476b7897e44dc1625eac0e6dd9a"
+      },
+      {
+        "frame": 367,
+        "seconds_from_frame_rate": 15.291666666666666,
+        "sha256": "07c2fa0bfb905feaf18c86a75ad862b2771e457fd8988119f3f2bfaac2c15049"
+      }
+    ],
+    "sheet_sha256": "3a649127d1b7ab34785ece7c845fa518af765892f3948ec7c038709364acb4cf",
+    "eligible": false,
+    "id": "ltx23_courier_family_s81238",
+    "seed": 81238,
+    "generation_prompt": "Photorealistic moving footage, natural real-time pace, exactly sixteen seconds with several connected actions and stable people and objects. A cinematic medium-wide continuous shot at a beautiful sunlit house entrance. A courier in a navy jacket arrives carrying one cardboard parcel in both hands. A woman in a cream cardigan opens the door; a teenager in a mustard sweater stands just behind her holding a small potted plant. The courier waits until the teenager sets the plant safely on a side table. The woman accepts the parcel, then passes this same parcel to the teenager, whose hands are now empty. The courier lowers the delivery tablet toward the woman, who taps it while the teenager carries the parcel inside. Show the parcel continuously supported through each handover, the plant staying on the side table, and all three people moving naturally. Elegant warm light, believable faces and hands, film-quality shallow depth of field while the actions remain readable.",
+    "image": "original-evidence/ltx23_courier_family_s81238.jpg",
+    "image_sha256": "cb6a5d24963f04b4e04fa23bbbf682fc66c72357b290ea7f65f2b78a3118ff66",
+    "original_preview": null
+  },
+  {
+    "decision": "unconfirmed",
+    "source_sha256": "e3c33604b24cb551cef31b1df756aaa412a5d9402de6d55df619fdcefafb80e6",
+    "prompt_sha256": "3ef8e004d7985481c3d674cad39336c9bd51b37fab8f448d0b2d20463386711a",
+    "required_event": "The photographer should cue the panel change, take another portrait and show the screen to the model.",
+    "observed": "The panel moves to the wall, the light changes and the photographer raises the camera. He approaches while looking at the screen. The window cue and showing the screen to the model are unclear.",
+    "evidence": [
+      {
+        "frame": 67,
+        "seconds_from_frame_rate": 2.7916666666666665,
+        "sha256": "e27ca19fcd7ab8ff0a3315d2e4da94b0b724fddb4667a13f3bd947334f2ae027"
+      },
+      {
+        "frame": 234,
+        "seconds_from_frame_rate": 9.75,
+        "sha256": "d09fb985d0a990ed3b7f322b9c015b86410f0cf9a365b33a2a9e3a5e9d54ccae"
+      },
+      {
+        "frame": 384,
+        "seconds_from_frame_rate": 16.0,
+        "sha256": "280d5c095537f0d587db8e8278cb941e49c37e5eb68ad1169ca76358b08e2e2f"
+      }
+    ],
+    "sheet_sha256": "980935c46c1b1f7c94f12af050228fdd0e9ec4664d6250fe261289826c3996ce",
+    "eligible": false,
+    "id": "ltx23_photo_studio_s81238",
+    "seed": 81238,
+    "generation_prompt": "Photorealistic moving footage, natural real-time pace, exactly sixteen seconds with several connected actions and stable people and objects. One cinematic continuous medium-wide shot inside a beautifully lit professional portrait studio. A model in a burgundy dress sits beside a cream backdrop, a photographer in black holds a camera, and an assistant in a blue shirt holds a large white diffusion panel between a window and the model. The photographer lowers the camera and gestures toward the window. The assistant moves the panel away and leans it safely against the wall, revealing a warmer, harder patch of sunlight across the model. The model turns her face slightly into the light. The photographer lifts the camera, takes another portrait, then lowers it to show the screen to the model. Keep the three identities and panel position continuous. Realistic studio detail, attractive cinematic light and visible purposeful movements, no slideshow or montage.",
+    "image": "original-evidence/ltx23_photo_studio_s81238.jpg",
+    "image_sha256": "d733c8b530e4eba68f7d1bc1489438ded98a8414618555aacf35a5bf3ee46156",
+    "original_preview": "assets/ltx23_photo_studio_s81238.mp4"
+  },
+  {
+    "decision": "unconfirmed",
+    "source_sha256": "dfd5438b5754e1b0974fa046b7e9b5e666c84aa99534b1628648f037d051ca97",
+    "prompt_sha256": "c575776e15cb6cc211773d1a205971892df444ea5dee8050caca19bbd49c04d2",
+    "required_event": "The man's menu movement should tip the glass before the waiter sets it upright and wipes the spill.",
+    "observed": "Water is visible on the table and the waiter wipes it. The original tip and restoration of the glass are unclear.",
+    "evidence": [
+      {
+        "frame": 0,
+        "seconds_from_frame_rate": 0.0,
+        "sha256": "e95b262e80fb6e02112ea7263cc6000651f4ac5e2a618606dbebf5a4fc7c181e"
+      },
+      {
+        "frame": 150,
+        "seconds_from_frame_rate": 6.25,
+        "sha256": "b27a4a2648fc61c0ea39f07950211b7d0bdaf979ead3579440480b00eeed527e"
+      },
+      {
+        "frame": 284,
+        "seconds_from_frame_rate": 11.833333333333334,
+        "sha256": "3d8e047c67a17f1ce8c15896ef54d243eb183f679dd21d7c03f8c08601e8d676"
+      }
+    ],
+    "sheet_sha256": "66b30a2ae19305e92f5281d78a803c0dd0c9c0deb3a0c9533f8fea56b3213730",
+    "eligible": false,
+    "id": "ltx23_cafe_spill_s81238",
+    "seed": 81238,
+    "generation_prompt": "Photorealistic moving footage, natural real-time pace, exactly sixteen seconds with several connected actions and stable people and objects. One continuous polished live-action film shot at a stylish outdoor cafe in warm afternoon light. A woman in an ochre blouse sits opposite a man in a navy shirt. A waiter in a white shirt stands nearby holding a folded white cloth. The man reaches for a menu and accidentally nudges his small glass of water, tipping it onto the table. The woman quickly lifts her book away from the spreading water. The waiter leans in, sets the glass upright and wipes the spill with the cloth. The man moves the menu to the dry side and the woman sets the book back on the dry table. Keep exactly these three main people and one tipped glass, show continuous hand contact and a visible wet area. The camera slowly tracks sideways, keeping the table and all participants visible.",
+    "image": "original-evidence/ltx23_cafe_spill_s81238.jpg",
+    "image_sha256": "c6b613d9b5b1d43ea7bba6cda86d3813bea2027e3455dcb91422c4aa95f856e6",
+    "original_preview": "assets/ltx23_cafe_spill_s81238.mp4"
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "7ed2072bde8e16cc4cf8d0b5dcbc8df8f9649ba9541c1bdfd0c40462557f088c",
+    "prompt_sha256": "b6ffba47c3f2f03df8c019c024d929a4ac2004f49f7be169e6507dd39468bc68",
+    "required_event": "The apprentice should arrive with a closed case, put it on the bench, then open it.",
+    "observed": "An extra person brings in an already-open case and holds it out to the mechanic.",
+    "evidence": [
+      {
+        "frame": 100,
+        "seconds_from_frame_rate": 4.166666666666667,
+        "sha256": "42b20e56ebe8d920649fbf6334de5dfb6440f68a12b9d006da03f44701b6cb3b"
+      },
+      {
+        "frame": 167,
+        "seconds_from_frame_rate": 6.958333333333333,
+        "sha256": "a2d808a9c7f5c78ebbce96652b22f46b20abf8cc14a93ccd4236e305b93ff56c"
+      },
+      {
+        "frame": 234,
+        "seconds_from_frame_rate": 9.75,
+        "sha256": "528e66a6be518ec143cd53ca7873edf31a3e69fa82a108a14f84ec8072f6b300"
+      }
+    ],
+    "sheet_sha256": "0b53104058febf8febc7677acbb6f41bdb6f2f9e2dba1bff6b11aa6d98df8726",
+    "eligible": false,
+    "id": "ltx23_workshop_tool_s81238",
+    "seed": 81238,
+    "generation_prompt": "Photorealistic moving footage, natural real-time pace, exactly sixteen seconds with several connected actions and stable people and objects. A sixteen-second cinematic live-action medium-wide shot in a clean, beautifully lit bicycle workshop. An experienced mechanic in a red work shirt stands beside a bicycle on a repair stand. An apprentice in a blue apron arrives holding a closed metal tool case with both hands. The apprentice sets the case on a nearby bench and opens it. The mechanic takes one silver wrench from the open case, uses it briefly at the bicycle handlebar, then hands the wrench back to the apprentice. The apprentice places the same wrench back in the case and closes the lid. Make each exchange and object support readable, with no additional duplicate wrench. The bicycle stays on the stand. Natural hand motion, warm side lighting, realistic faces and a gentle camera push toward the workbench.",
+    "image": "original-evidence/ltx23_workshop_tool_s81238.jpg",
+    "image_sha256": "c5cd713ec81f946aa5cf668288b66b59a152df0b8634467e7e2e783b866ea422",
+    "original_preview": "assets/ltx23_workshop_tool_s81238.mp4"
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "ed1b182d014e177b064fa5a0fdb28a1c79789661be959043e5687f9d701437fb",
+    "prompt_sha256": "2f2b38188cf6af75ca3fd372d6b57444b5b11b102dff3439c4c4f1291a4f247f",
+    "required_event": "The attendant should take the older woman's brown suitcase so she can board empty-handed.",
+    "observed": "The attendant carries a different case while the woman approaches the train still holding hers.",
+    "evidence": [
+      {
+        "frame": 100,
+        "seconds_from_frame_rate": 4.166666666666667,
+        "sha256": "fac383208c7af695f867879bf3a2c09cf3d1af8f333ea9774ef5ae0ba2aa757f"
+      },
+      {
+        "frame": 167,
+        "seconds_from_frame_rate": 6.958333333333333,
+        "sha256": "cdc34b7c4be38ee130b75e135b8174c5b62cd9429484451973abe9fed07b04fd"
+      },
+      {
+        "frame": 217,
+        "seconds_from_frame_rate": 9.041666666666666,
+        "sha256": "d4c6f4597c07458974a8a35a7a4ee480d23e4cd717cb92ff873751cc65af1320"
+      }
+    ],
+    "sheet_sha256": "91af6877304d514a172fbc1baecad1391553dce19f2f1497ea422937badc67d4",
+    "eligible": false,
+    "id": "ltx23_platform_assistance_s81238",
+    "seed": 81238,
+    "generation_prompt": "Photorealistic moving footage, natural real-time pace, exactly sixteen seconds with several connected actions and stable people and objects. A cinematic continuous side-tracking shot on a clean railway platform beside a stationary train with an open door. An older woman in a teal coat approaches carrying a brown suitcase. A railway attendant in a navy uniform stands at the door, and a younger traveler in a tan jacket waits behind her with a red backpack. The attendant steps down, takes the brown suitcase from the woman, and places it on the train floor just inside the open doorway. With her hands free, the older woman uses the handrail and steps into the train. The younger traveler waits until she is inside, then follows with the red backpack. Keep the suitcase visible and supported through the handover and placement, with stable identities and no duplicated travelers. Warm morning light and natural human movements, visually clear boarding sequence.",
+    "image": "original-evidence/ltx23_platform_assistance_s81238.jpg",
+    "image_sha256": "179ced37043291d368f900183c7ee086ea97d572abb86983979ef3eb178d150b",
+    "original_preview": "assets/ltx23_platform_assistance_s81238.mp4"
+  },
+  {
+    "decision": "mismatch",
+    "source_sha256": "99c7b1aa5214bdef28afb045c32d22cb3a9022357619cc7ccf9c1069f2ae339f",
+    "prompt_sha256": "2033601a122aaa6044ee896774e857965f6a32c1724f6c5ad6cfe8884413ed14",
+    "required_event": "One apple should be scanned and handed over last.",
+    "observed": "Two red apples appear at once, one in the basket and one on the counter.",
+    "evidence": [
+      {
+        "frame": 167,
+        "seconds_from_frame_rate": 6.958333333333333,
+        "sha256": "d6110c0fce5d804e164cb43afe70b8e1b420835d1ed6ebdee0095ea144338f9a"
+      },
+      {
+        "frame": 217,
+        "seconds_from_frame_rate": 9.041666666666666,
+        "sha256": "7f710779aeda6eac9fcb54266b7e9462c5777959456084beb2662646324e0a07"
+      },
+      {
+        "frame": 234,
+        "seconds_from_frame_rate": 9.75,
+        "sha256": "eff669258ef8746e22b2703277e35f510fe323d90d56f77ce6520b5eedb30597"
+      }
+    ],
+    "sheet_sha256": "429d5d41c91d8ee063794285c4d68788b48115d981ebcf0a1d994d82a716b40f",
+    "eligible": false,
+    "id": "ltx23_market_checkout_s81238",
+    "seed": 81238,
+    "generation_prompt": "Photorealistic moving footage, natural real-time pace, exactly sixteen seconds with several connected actions and stable people and objects. A polished continuous live-action medium-wide shot in an attractive neighborhood grocery shop. A cashier in a green apron stands behind a wooden counter. A shopper in a light blue shirt arrives with a basket containing a red apple, a loaf of bread and a closed milk carton; a second shopper in a yellow jacket waits behind with a cloth tote. The first shopper sets the basket on the counter. The cashier lifts the three items one at a time and passes them across the scanner, placing each on the dry counter on the shopper side. The first shopper opens a paper bag and packs the bread and milk while the cashier hands over the apple last. The waiting shopper steps forward after the first gathers the bag. Keep the item identities and hand contacts coherent. Warm film lighting, natural motion and a slow camera drift that keeps the main exchange visible.",
+    "image": "original-evidence/ltx23_market_checkout_s81238.jpg",
+    "image_sha256": "250c18acf757769ee52770860d687d4c5ee7b8061a80dfff8315b5cc937580a9",
+    "original_preview": null
+  }
+]
