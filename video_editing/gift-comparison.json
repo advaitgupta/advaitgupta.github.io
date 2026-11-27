@@ -1,0 +1,92 @@
+[
+  {
+    "id": "gift_both_recipients_event_public_full_history",
+    "arm": "public_full_history",
+    "source_sha256": "7aa7dc52ab65a529dbf500ade0bb824c60766bad854889691458c1845b641896",
+    "output_sha256": "9d7f4defeae2359309916aecb442fab2c0cf4c20ca3a926349d0b56f6ad6eabb",
+    "video": "gift-assets/gift_both_recipients_event_public_full_history.mp4",
+    "prompt": "Within the edit window from 4.0 to 12.04 seconds, the man in navy (man1) continues holding the gold gift box with red ribbon, which he has already given to the woman (woman1) as per prior events. At approximately 5.0 seconds, the man in green (man2) turns slightly toward the party table behind him, where a second, identical gold gift box with red ribbon is placed. He reaches for it with his right hand, and at 5.5 seconds, he lifts it with both hands, maintaining continuous hand contact. Just before receiving the gift, he releases his folded arms and extends his hands forward in preparation. Upon securing the gift, he relaxes his posture, turns toward the woman and man in navy, and smiles, rejoining the conversation. The woman continues holding her gift, and the man in navy remains in possession of the original gift box, which he had already transferred to her. The warm party setting, camera movement, and identities remain unchanged. No confetti appears. The man in green\u2019s arms remain relaxed for the remainder of the scene, consistent with his new ownership of the gift.",
+    "seed": 81231,
+    "window_seconds": [
+      4.0,
+      12.041666666666666
+    ],
+    "provisional_assistant_observation": "The second recipient ends with a gift, but the woman leaves with the original gift and the first recipient is empty-handed.",
+    "formal_success_score": null
+  },
+  {
+    "id": "gift_both_recipients_event_sft_full_history",
+    "arm": "sft_full_history",
+    "source_sha256": "7aa7dc52ab65a529dbf500ade0bb824c60766bad854889691458c1845b641896",
+    "output_sha256": "2b200fceedc054ffbf899103a4c0b9a827ee398e7f913b614a8a861b87855ef4",
+    "video": "gift-assets/gift_both_recipients_event_sft_full_history.mp4",
+    "prompt": "From 4.0 to 12.04 seconds, the scene continues in the warm party setting with unchanged camera movement. The woman in the maroon dress, still holding the gold gift box with red ribbon, turns slightly toward the man in the dark jacket (man1) and hands it to him with a smile. The man in green (man2) remains standing with his arms folded and hand on hip, looking left, as per r0. At 5.0 seconds, a second gift \u2014 a silver box with a blue ribbon \u2014 is brought into the frame from a nearby party table by an unseen hand, placed on a small side table beside man2. At 6.0 seconds, man2 releases his folded arms, turns toward the table, and picks up the silver gift with both hands. He holds it steadily, smiling slightly, and begins to engage in conversation with the others. The original gold gift remains with man1, who holds it with both hands from 5.2 seconds onward. The woman\u2019s dress, man1\u2019s jacket, and man2\u2019s green sweater remain unchanged. No confetti appears. The scene maintains continuity: man2\u2019s arms are folded until the handover, and his gesture after receiving the gift is natural and relaxed.",
+    "seed": 81231,
+    "window_seconds": [
+      4.0,
+      12.041666666666666
+    ],
+    "provisional_assistant_observation": "The first recipient keeps the gold gift. The second picks up a distinct gift from a table and returns to the group. Fine contact and reaction timing remain under review.",
+    "formal_success_score": null
+  },
+  {
+    "id": "gift_both_recipients_event_public32b_full_history",
+    "arm": "public32b_full_history",
+    "source_sha256": "7aa7dc52ab65a529dbf500ade0bb824c60766bad854889691458c1845b641896",
+    "output_sha256": "2b917825ff2728bbe668170da8b6fc19c30df3b3de7fe43cc84482ac4628319a",
+    "video": "gift-assets/gift_both_recipients_event_public32b_full_history.mp4",
+    "prompt": "Within the edit window from 4.0 to 12.04 seconds, the scene continues with the man in navy (man1) holding the original gold gift with red ribbon, which he received from the woman in burgundy (woman1). The man in green (man2) stands with his arms folded and looking left, as per r0, from 7.0 seconds onward. Between 5.208 and 6.792 seconds, the woman in burgundy retrieves a second identical gold gift with red ribbon from a party table visible in the background, satisfying r2\u2019s requirement for a plausible source. At 7.0 seconds, man2 folds his arms and turns his head left, maintaining this posture until 10.417 seconds. At 10.417 seconds, woman1 hands the second gift to man2, who receives it with both hands, his arms unfolding as he turns to face the group. By 12.04 seconds, man2 stands relaxed, arms open, rejoining the conversation. The original gift remains with man1, and the woman remains in her burgundy dress. No confetti or other effects appear. The camera remains unchanged, and the party setting is preserved. All hand contacts are continuous, and no gift duplicates or appears from nowhere.",
+    "seed": 81231,
+    "window_seconds": [
+      4.0,
+      12.041666666666666
+    ],
+    "provisional_assistant_observation": "The woman leaves with the gift; the second recipient is empty-handed at the end.",
+    "formal_success_score": null
+  },
+  {
+    "id": "gift_both_recipients_time_public_full_history",
+    "arm": "public_full_history",
+    "source_sha256": "7aa7dc52ab65a529dbf500ade0bb824c60766bad854889691458c1845b641896",
+    "output_sha256": "6695cbe08152d2e9757db6fb2e16fe9c19dd6de27c54db840c1ed7a7a872bd8d",
+    "video": "gift-assets/gift_both_recipients_time_public_full_history.mp4",
+    "prompt": "Within the edit window from 4.0 to 12.04 seconds, the woman in the maroon dress, who has been holding the gold gift box with red ribbon, turns slightly toward the man in the green sweater. She reaches out with both hands, maintaining continuous contact with the gift, and offers it to him. Just before the handover, the man in green releases his folded arms and extends his hands to receive the gift. He takes the box with both hands, completing the transfer. The man in green then immediately folds his arms again, as required by the fixed-time acting direction, and remains in that posture for the final three seconds. The man in the dark jacket (man in navy) continues to hold the original gift box, which he received earlier, and does not participate in this new transfer. The woman remains standing with the gift now in the man in green\u2019s hands. The party setting, camera movement, and identities remain unchanged. No confetti appears. The gift is not duplicated; it is the same box previously held by the woman, now transferred to the man in green. The man in green\u2019s posture change is brief and only occurs immediately before receiving the gift, then reverts to folded arms as per r0.",
+    "seed": 81231,
+    "window_seconds": [
+      4.0,
+      12.041666666666666
+    ],
+    "provisional_assistant_observation": "The second recipient ends holding a gift instead of keeping the required folded-arm pose. The original gift is not retained by the first recipient.",
+    "formal_success_score": null
+  },
+  {
+    "id": "gift_both_recipients_time_sft_full_history",
+    "arm": "sft_full_history",
+    "source_sha256": "7aa7dc52ab65a529dbf500ade0bb824c60766bad854889691458c1845b641896",
+    "output_sha256": "45bccf4f939d1b6f02c3494f192f99b0783fbe57e169662364fb58a7f977c887",
+    "video": "gift-assets/gift_both_recipients_time_sft_full_history.mp4",
+    "prompt": "Within the edit window from 4.0 to 12.04 seconds, the woman in the maroon dress continues holding the gold gift box with red ribbon. At 6.79 seconds, she turns slightly toward the man in the green sweater, who is standing on the right. He releases his hand from his hip and begins to unfold his arms, preparing empty hands for the gift. The woman extends the gift toward him with both hands, and he receives it with both hands at 7.0 seconds, maintaining continuous hand contact. The man in the green sweater now holds the gift, and his arms remain open and relaxed. The man in the dark jacket, who had been sharing hand support with the gift earlier, steps back slightly, releasing his grip at 7.0 seconds, and stands with hands at his sides. The man in green holds the gift steadily, and by 8.33 seconds, he folds his arms again, as required by r0, while still holding the gift. The gift remains in his possession through the end of the scene. The party setting, camera movement, and identities remain unchanged. No confetti appears. The original gift to the man in navy is preserved and not altered.",
+    "seed": 81231,
+    "window_seconds": [
+      4.0,
+      12.041666666666666
+    ],
+    "provisional_assistant_observation": "The original gold gift is redirected to the second recipient; the first leaves without it, and the fixed-time folded-arm direction is not maintained.",
+    "formal_success_score": null
+  },
+  {
+    "id": "gift_both_recipients_time_public32b_full_history",
+    "arm": "public32b_full_history",
+    "source_sha256": "7aa7dc52ab65a529dbf500ade0bb824c60766bad854889691458c1845b641896",
+    "output_sha256": "477c61828c0ff2ebf6b627cc8135c931cd091c100374c92f3156ed625c8456d0",
+    "video": "gift-assets/gift_both_recipients_time_public32b_full_history.mp4",
+    "prompt": "Within the edit window from 4.0 to 12.04 seconds, the woman in the burgundy dress continues holding the gold gift box with red ribbon. At 5.2 seconds, she extends the gift toward the man in the dark jacket (man in navy), who has his hands open and ready to receive it. He takes the gift with both hands, maintaining continuous contact, and holds it securely from 5.2 seconds onward. Simultaneously, the woman turns slightly to her right, reaches toward a visible party table in the background, and retrieves a second identical gold gift with red ribbon. She then turns back to the man in the green sweater, who, in response to the approaching gift, begins lowering his arms from his hips and opening his hands by 5.5 seconds. He receives the second gift by 6.79 seconds, holding it with both hands. From 6.79 to 8.33 seconds, he slowly folds his arms again, returning to his thoughtful expression as required. The man in green maintains folded arms from 8.33 seconds to the end, consistent with r0. The party table remains visible in the background, containing at least one additional gift to justify the second gift\u2019s source. No confetti or unauthorized effects appear. The camera remains unchanged, and the warm party setting is preserved. The man in navy holds his gift without interference, and the woman\u2019s hands maintain continuous contact with both gifts during transfers.",
+    "seed": 81231,
+    "window_seconds": [
+      4.0,
+      12.041666666666666
+    ],
+    "provisional_assistant_observation": "The woman departs with the gift. The requested two-recipient outcome and the second recipient's fixed-time pose are not achieved.",
+    "formal_success_score": null
+  }
+]

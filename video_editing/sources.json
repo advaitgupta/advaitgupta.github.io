@@ -2006,5 +2006,2019 @@
       "peak_gpu_allocated_bytes": 75411587072,
       "generation_manifest_sha256": "6ae0182b3a56d5f665968793b42011c537c8004d067eae3507a6ea7ac38f08ee"
     }
+  },
+  {
+    "id": "ltx23_gift_exchange_s81236",
+    "title": "A guest arrives with a gift and both men reach toward it",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "6b4fe52aed0617683d9c02b4bd3514c05f1dcbb18c036680be6cb7a1f2789bc2",
+    "preview_sha256": "b3bd819396f39279f661df592a0c2acf9dbae1dcfde8affe5f12fb161b664e3f",
+    "preview": "assets/ltx23_gift_exchange_s81236.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_gift_exchange_s81236",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "6b4fe52aed0617683d9c02b4bd3514c05f1dcbb18c036680be6cb7a1f2789bc2",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "d95e8d486115f4413df69b81843c1f709a5039485ff493638c299449ba11542b",
+        "73d3a5c6ce678a7ecd2ca1223f77d96c6cba75049db9f9eb29909e3600d22b1c",
+        "4a7cac6862097436b926cc724bace261b19ec53a02eaf7c3bb3d2b2fbefabb42",
+        "47c056741de925e4323809dfa727e77785024beb109ebc3b66953d17d6f23ac0",
+        "4171107ccdd185f352bad9f766f166743264588ac0786c2bdd37e5c97975b880",
+        "1edd91b4e36ede82b5efdc4da1cf0e0b5d91235b446a7a17906dfb74611bda14",
+        "a666d0907c2950681b7be3ea9e9b6fe83496ab36a9ae8afc734a3241395fef1a",
+        "f91fa1067beb1b269a3fdb9e91c817bd6b1ae0648f02ab600964a49e4ec625d1",
+        "dcdd2f3eef1e80b0a3d323e59ff2d439bef0e503048d1cdef5dd8ff7f6e834ce",
+        "edf0192dff6caad379b661b1254824e30515549237b1593297214c99201b9cbf",
+        "fc196dfa6be0ec214b270943ed55fc35dd5b04d779aca18574d8fff21eb1e54c",
+        "1efd49516f7d9dc321970c63f192bd4a9d95b0fb56e7ba85d9ad3f0924beaa36",
+        "f94e71f9c1828e3311427f23775aa417c9e2499a8e795a58dc11eaa61140baac",
+        "43406554485a0a24e8a91d97a05376f0135ce8da0525f428764c58c2e1e1308a",
+        "be042847887060481b24ddabdde954eb1e5c64e0adfea52d44e99ff4153c51e1",
+        "0be18177997ec5873a893aaa01de54ae73244a4668c7a0fcb58ca9f93d617d5b",
+        "64eae037fb20a520f16bd1bd336f6fbac912f4342a74683b855a0440e2850ee3",
+        "a89fea6797ef0fdc3646ba5cac0d18e8a138047e6b6d4289e8041dd99add73d2",
+        "8764446f8971eda25e074ad52bf95e53f76f6ff1e46ef9c4f537111a34cf1e7a",
+        "dd2e086e6f189c4fda248c8ec3c2664c6970d346fef23af96c6c356e330e856b",
+        "22a251cf67568f686683d7aad5aecea716310e21366beea5aec8bb12eaee3d71",
+        "4a437cb66d01e36f1424d47014d15863b0afe604396354d6aaa6bf8ac9909856",
+        "844b43c1346c6c28a86c6f54ed1a5aa98e24a1d5bbd4dbdb1fe0ed64ce2bb8e6",
+        "7d16ffc62ddac11c5383ba54bb0d5770967b07f77f789bdccf8bcad1e1c48644"
+      ],
+      "contact_sheet_sha256": "0250175abe500158de68acb0b84da6063cb552711c7178dba29c517295e60cdb",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from actual sampled frames; exact contacts require denser checking.",
+      "approved": true,
+      "title": "A guest arrives with a gift and both men reach toward it",
+      "tracked_entities": [
+        "woman in burgundy",
+        "man in navy",
+        "man in green",
+        "gold gift with red ribbon"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            2.79
+          ],
+          "observed": "The woman walks toward two men carrying the gold gift."
+        },
+        {
+          "seconds": [
+            2.79,
+            7.67
+          ],
+          "observed": "Both men reach and briefly share hand support on the same gift; the woman continues holding it."
+        },
+        {
+          "seconds": [
+            7.67,
+            16
+          ],
+          "observed": "The men release their hands; the woman retains the gift, while the man in green folds his arms near the end."
+        }
+      ],
+      "notes": "Polished moving party scene. No sole transfer to the man in navy is certified; the woman retains the box. The proposed gift ownership in the generation prompt is not a factual annotation.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "A polished live-action film scene unfolds in one continuous medium-wide shot at an elegant evening gathering, with warm amber lamps, natural skin tones and a softly moving party in the background. A woman with shoulder-length dark hair in a burgundy dress approaches two friends, a man in a navy jacket on the left and a man in a forest-green sweater on the right, carrying one gold gift box with a red ribbon in both hands. She stops between them and extends the box toward the man in navy, who reaches forward, receives it with both hands and smiles at her. The woman releases the box and lowers her now-empty hands while the man in navy holds the same box steadily in front of him. The man in green looks from the gift to the woman, his smile fades and he folds his empty arms against his chest as the other two continue their conversation. The camera makes a gentle lateral dolly while keeping all three faces, hands and the gift visible, with natural real-time movement, soft party chatter and the quiet rustle of wrapping paper.",
+      "seed": 81236,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 102.37786790000973,
+      "peak_gpu_allocated_bytes": 75397576704,
+      "generation_manifest_sha256": "dc2b69f1543cec9a7f1cae4177fe2f9f20d99c3be86117dc5941258f52db3903"
+    }
+  },
+  {
+    "id": "ltx23_restaurant_service_s81236",
+    "title": "Waiter serves two diners in sequence",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "34fca02e0dea998fcca78680d7161e9bae686d8c37dd5dd53f2bb8d5bbeef1df",
+    "preview_sha256": "f1a464a7ac15ae11fb3e8e7b765d81bc84cc57114fd05b06904103a6297575d2",
+    "preview": "assets/ltx23_restaurant_service_s81236.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_restaurant_service_s81236",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "34fca02e0dea998fcca78680d7161e9bae686d8c37dd5dd53f2bb8d5bbeef1df",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "25d685bc87eb29b0f038b9569408d81747d1b0f4bd7da91e25e198d47af90b42",
+        "17369f9f2c6f002773ea1b6d4a115ded6607e09c4fa0dcc62ddb503ee5898c6c",
+        "e75ae9ebda920cd5e6753861a2a947075e888d3e21b4cc22d0a167968e19acdd",
+        "63eb9bc53e08424f5c15adb502d61a0e139d4a6eaeca305e83bec7213a02a961",
+        "f213c6d817633733269cfd6fceae952f2d854b0e5253dcb9900d80c148bb12ee",
+        "a68bec72c536ebc96f3ddd44f635fa4674ecdf7c180db90d28c6563f336b9178",
+        "010dfdc61eef4e46f4dbddc686a71f52090550c664c2629017ec91c31e6379d3",
+        "980cb2e5ac0cdf2679359ed1802a5981fb8685d159968317f4abc6461b7deeba",
+        "6b875183195b803a55bc502550ea1b5d8421b3dedee4e27dc4070f89a11c4bf9",
+        "c4fccd4bbda116d4c027bf383b35935914f386a7bffb9e4fcb1f1b3a69f60210",
+        "31df01ec97e319b73346d7946bd8ff95678c865924b5d42d1b595645b4e8425c",
+        "61b20c94ca0c26e4ea11ef7a163a72746fde67878649d0d754cd4c0bb452e0f4",
+        "69b7bc162aa887b66413af97a77c6e14e39508d7a1a31db9b082adbb2bf37091",
+        "eb924aeba90071ca97368ad419a06a120901cbc795360f93c71fc0c613176bbf",
+        "8bb510fea10afc7287259b05df846d4b0b97c6e8da03e80eec7412abb103700f",
+        "5e7fd56001db9f7e4baa3632a99394b740d9ca9614c96c36ef8162ac2cb03df4",
+        "0450cd48b95d9fa497d9faefbcba9943a09c3ca9138cbcbe6ee178faefa8c164",
+        "c527f673ce835ba8fe52d9082f3ca3168ed8920f51f2937fc5bafbf9eb21bc98",
+        "3bb19f57d3aa562de4fa4bac237d81f609cfb724504752b9078304edd7ea4731",
+        "cafd55db7dcb421e65c65f10031a534f63cd461ee90f18bcd99567053576d157",
+        "a8bfc886901194da3fa828cdaebf3b2390fa8188dd1a07423301339ab33cb3a6",
+        "d6c5dcfc0e146dd7adc6165b9b918ca8a6d8140f2a3b2c2065c7540d0abb6bba",
+        "cbc06661d25c1b6eda18b27e05af3142beda9223a61163fc6e9f75e19a9276e8",
+        "3ad5de7a03bcee1e232fb7e5c8df0b32558de087aa70c24d901c01e9bb453887"
+      ],
+      "contact_sheet_sha256": "f89a08b2bb9eea5336189c327415866e95108706bd0e90819063e976e57fbdfa",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from actual sampled frames; exact contacts require denser checking.",
+      "approved": true,
+      "title": "Waiter serves two diners in sequence",
+      "tracked_entities": [
+        "waiter in white shirt",
+        "woman in rust-colored top",
+        "man in pale-blue shirt",
+        "food plates"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            4.17
+          ],
+          "observed": "The waiter approaches and lowers a plate near the woman."
+        },
+        {
+          "seconds": [
+            4.17,
+            11.12
+          ],
+          "observed": "He moves to the man and places another plate in front of him."
+        },
+        {
+          "seconds": [
+            11.12,
+            16
+          ],
+          "observed": "The waiter leaves while the diners begin using their utensils and the woman reaches across the table."
+        }
+      ],
+      "notes": "Polished connected service sequence. Small utensils and precise food contents are not certified from sampled frames.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "A polished live-action restaurant scene in a continuous medium-wide cinematic shot shows a warmly lit garden terrace with white table linen, green plants and soft late-afternoon sunlight. A waiter in a white shirt and dark apron approaches a table where a woman in a rust-colored blouse and a man in a pale-blue shirt sit facing each other, carrying a tray with two white plates of food. The woman moves her water glass aside as the waiter stops beside her and carefully places the first plate in front of her. The waiter then transfers the second plate from the same tray onto the table in front of the man, who draws his chair slightly closer and picks up his fork. With both plates on the table, the waiter lifts the empty tray and steps back while the woman passes a small bread basket across the table to her companion. The camera glides gently sideways, keeping the handovers and all three people clearly visible, with natural real-time motion, quiet conversation, birds and soft clinks of cutlery.",
+      "seed": 81236,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 97.3773374860175,
+      "peak_gpu_allocated_bytes": 75410538496,
+      "generation_manifest_sha256": "dc2b69f1543cec9a7f1cae4177fe2f9f20d99c3be86117dc5941258f52db3903"
+    }
+  },
+  {
+    "id": "ltx23_birthday_sharing_s81236",
+    "title": "Birthday cake, candles and serving preparations",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "b5ca5a6d9228a4a9711d39cc742915917245f9f116821561eebf2f3ca79a1e44",
+    "preview_sha256": "76539391a2ddda6ab02d8d85fd97692ddc709c3a9e7c147923c7dc8ea53f3ea0",
+    "preview": "assets/ltx23_birthday_sharing_s81236.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_birthday_sharing_s81236",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "b5ca5a6d9228a4a9711d39cc742915917245f9f116821561eebf2f3ca79a1e44",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "32f196bca0222603713163857bd5deb8f7daa705f5c663cec11a05e6f87c6025",
+        "8d6bd9fdea087234093618fb044f9599f7ad4ac9b26a0910dc2b75848c130996",
+        "d4947086bd4e794f5d5c018ddd3cf0e5e2217a5fb24617af4e23e01c65023bed",
+        "bfc28d9921aeec635934290d99c365bca4bb7823bcab5c44a9240404d2cb81ff",
+        "bef6a15c5ac287df1a13ef04d85457b2b17b5885af9bf44918421ee727ef27fd",
+        "c1cebdec85f8692b46a740169dd98007f842cec489103124e56407157b564ba9",
+        "be89e825c2f990373bcc145caae91261dc39d8f55a60c55fe5045e85d50ceea0",
+        "2dc03ead59d5b4b6a8fff13f75e58e92daed121e8ddfe3dfcedd34d1ad2970b3",
+        "b6266584c87c255b3a64bac86c01979da099cfcf43e44555fbfdad8ba0450278",
+        "d63519ac0c1ba18ee45e0e227b178ace7b5c29eded50d98e6d8d5c0bf99c3742",
+        "65635dea23cd23e3d5809df5468eee4cbc0e5ed1abee9f1a754747256823d184",
+        "da47028f1b44f453172ee395de1ec7794450f20b447d8008b6ea1d5a7f241c2f",
+        "b1e6adaeba50e48d02f44054d21f6de18314d5f1a34d5e08a3c7554fc2269c8e",
+        "32c130b409522ae633d093b645a364742fd2b7dc096b059e7fbf79da7fda5368",
+        "c28ff888735862288fd11334983ffb8f50f04ea4ed20d7476eb5e76db2855fa2",
+        "d500eb4f8f95be06dfc862cdf865cafe3e298bd2317c3bebbfa8284b6c13092c",
+        "0f13e2b9794ddb2de6cc6f33434d47321b45453810901e64d91b66ba6460cd2e",
+        "09241ce63eb097a23fc114cd40dbc1219dced04be2b855ab5b19fcaec7844107",
+        "5835f1ceed38de7be19d81eb30f7c8fda486e4ff5ad06ffe943e54c37b38a89d",
+        "83a4ff6a46ce5685d2162ff9a70800862e6ff11d71ba504b106862a52235d837",
+        "95f7780d8cd04f2c8caf1b94ab162b61c568d32aebae135d1347afe437b7231e",
+        "40e2fbbdd40b7f5f050f3145f9a696077cdeb5c07f78fb4bc222bdaddf0f4c81",
+        "cd5633ffaae2a8b4cceb571ced48c456bd95391bffebdd02c6e889574ad4bfcf",
+        "f88d993cfcbc21631449e358b17c97696423c13d55f43c734e2ff2fdca81d2e8"
+      ],
+      "contact_sheet_sha256": "6fd067aab25c5d5e07066eb55a5af55a9b3de10259bcb690da4248988ea2c5af",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from actual sampled frames; exact contacts require denser checking.",
+      "approved": true,
+      "title": "Birthday cake, candles and serving preparations",
+      "tracked_entities": [
+        "woman in burgundy",
+        "seated man in gray",
+        "standing man in blue",
+        "cake and plates"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            4.88
+          ],
+          "observed": "The woman handles a plate and reaches toward the cake while the seated man leans toward the candles."
+        },
+        {
+          "seconds": [
+            4.88,
+            11.83
+          ],
+          "observed": "The woman makes serving motions over the cake while the standing man holds plates."
+        },
+        {
+          "seconds": [
+            11.83,
+            16
+          ],
+          "observed": "The seated man reaches toward the cake and the woman lifts a cake-bearing plate as the standing man reaches to help."
+        }
+      ],
+      "notes": "Polished garden scene with connected interactions. Exact candle extinction and successful slice cutting are unresolved; do not label the intended slice distribution as observed.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. At an elegant garden birthday table, a woman in a burgundy blouse places a small cake with lit candles in front of a man wearing a light-gray sweater. A friend in a blue shirt stands beside him holding two empty plates. The seated man leans forward and blows out the candles; thin smoke rises. The woman cuts one slice and transfers it to the first plate held by the friend. The friend sets that plate before the seated man, then offers the empty second plate to the woman. Keep the three faces, cake, hands and plates in a stable medium-wide composition, with warm sunset light and the soft movement of garden leaves.",
+      "seed": 81236,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 98.38086461799685,
+      "peak_gpu_allocated_bytes": 75411587072,
+      "generation_manifest_sha256": "dc2b69f1543cec9a7f1cae4177fe2f9f20d99c3be86117dc5941258f52db3903"
+    }
+  },
+  {
+    "id": "ltx23_door_umbrella_s81236",
+    "title": "Two people leave a doorway and share an umbrella",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "3edbf22cac376ad1885d768748467fac248305b7b98af5d1433e089dbb21efbb",
+    "preview_sha256": "1aa17ebe359869832dac75b4cdf8cef866265a24c89e1be219a26beb655756b1",
+    "preview": "assets/ltx23_door_umbrella_s81236.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_door_umbrella_s81236",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "3edbf22cac376ad1885d768748467fac248305b7b98af5d1433e089dbb21efbb",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "ebfa2a5cd11624fe303038cc4f798f8cd383a920d2a0b7054607f965fa289c38",
+        "0a6a4b61a05492240092fd4b11342fd0bb962a14778db687859eafec7bf14dbb",
+        "920fcf3b7e685557a6e19d566a27ee8e0cd8318c6c11a194e72c14682671bba6",
+        "8fa8a38e4322a5ab8dc490eef79f85fcac7d8cd4e5f87edd0d43e67e96a44889",
+        "c9d371c40e431784d4d1e0d24a312cf43fd426c3ef6ff51892bbb53dfc87cf2a",
+        "e5fa3b7a81c205122a04b68ac9ea0c7b5dc9a72a9d106da8095b23fac5315eac",
+        "de7403aeb1f4b1793bbec226b31db39cdfe098f5fd107cf857f842532fcdddc8",
+        "cf409757c0c080fbc57df408580dfed080001ecb65df755831f4e72443292bea",
+        "5f0f8bdcf943390ee5b25e667e2443e747fd148ceaceaf12349a6cfc9df5ea9a",
+        "1affb0d9c793e777b8fc6541cd1b57c79e7fec0eefce6939eae9428bfb0aa163",
+        "08655dd68509e22c89d6178ee4bf39478d94aa474b93cb90909c776b225fac82",
+        "17a133dcd859593103a48923bab16166c13b82df7fa9696f42c77513b2888746",
+        "0b426621d882bb837ffdc8604b98b949fe9d09dc9d7ac8bb40c9e27ca383e106",
+        "c81b842e1db161da6f2c94383f3783bce40b418994d3a38f4f01153ae6b9df57",
+        "ae4bd1c0f1a5a7b3352bc0f45d63ba5892942c81f6ec3c707287a54785356933",
+        "b8714a2cfecce83d31a2039c95289e42568531c4b8d7109643ea4dd1062bdf95",
+        "bf5a087211f7d26b945bd0d9deea881c9186d8fb42e199c6b2cf8372bc659689",
+        "26310f480060457d6969cb14cdd22a80165b213d78c0769e75b1667d37e8ca0e",
+        "f2539c097e5c2f0d99eb849ddc6af653b562253a92ddbb50254257f97c2d91fc",
+        "b8638f6a331914a0d500f4e13738a89258cf6732e82bde2bc70deb315780cd61",
+        "ae7bc8842aa709206f22b0112df183853dbf540768a8a94f54b745af2480c636",
+        "2df3143616904ddbd9e02d54f13181a707415536ae65baf81ee3006883bace11",
+        "c6b1a0865b7582ac946c54d0ed6ab6439c32948cdb87d95476ebe6f950bf9a8f",
+        "4f7185bd60550c29717f685a12447849eeff4418b1fbb4509acfdc090e77c076"
+      ],
+      "contact_sheet_sha256": "793b194ef799b972fd63e281fba009e071b7ef96fa024442f65d3d16dad16407",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from actual sampled frames; exact contacts require denser checking.",
+      "approved": true,
+      "title": "Two people leave a doorway and share an umbrella",
+      "tracked_entities": [
+        "woman in red coat",
+        "man in dark coat",
+        "open umbrella",
+        "shopping bag",
+        "paper parcel"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            3.46
+          ],
+          "observed": "The woman steps outside carrying a shopping bag; the man follows with an open umbrella and small paper parcel."
+        },
+        {
+          "seconds": [
+            3.46,
+            6.25
+          ],
+          "observed": "They draw alongside each other under the umbrella."
+        },
+        {
+          "seconds": [
+            6.25,
+            16
+          ],
+          "observed": "They walk together down the path; the man continues holding the umbrella and the woman keeps her bag."
+        }
+      ],
+      "notes": "Clear polished connected exit and shared-cover sequence. The umbrella is already open when the man appears; no opening action or bag handover is annotated.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. Outside a stylish apartment entrance during steady rain, a woman in a red coat stands on the doorstep carrying a closed dark umbrella and a paper shopping bag. A man in a navy coat walks up beside her holding a small parcel. The woman sets the shopping bag just inside the doorway, opens the umbrella above both of them and steps toward the pavement. The man joins her beneath the umbrella while keeping the parcel close to his chest. They walk together away from the entrance, sharing the umbrella as rain falls visibly around its edges. The camera glides backward from the doorway and keeps both people and the umbrella fully in view, with wet street reflections and natural rain sound.",
+      "seed": 81236,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 97.73809066397371,
+      "peak_gpu_allocated_bytes": 75410014208,
+      "generation_manifest_sha256": "dc2b69f1543cec9a7f1cae4177fe2f9f20d99c3be86117dc5941258f52db3903"
+    }
+  },
+  {
+    "id": "ltx23_warehouse_scan_s81236",
+    "title": "Worker presents a carton to a scanner and moves boxes",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "d14f48f9dd3b2a7b829cd3c12246b6559cc3f4964c834faa602d4c8d0ddcfae6",
+    "preview_sha256": "9dca2cd4e5cc68912bdb78fd3031c4f6eff9f67e8eb1fd01511629fce9e3da63",
+    "preview": "assets/ltx23_warehouse_scan_s81236.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_warehouse_scan_s81236",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "d14f48f9dd3b2a7b829cd3c12246b6559cc3f4964c834faa602d4c8d0ddcfae6",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "54cb8178e4c98d3560a6c11e3dcf760cbfd3ebb07d6c2c2ad8c2e60cf6198080",
+        "bb5b5c9c4e13a95353c6560d749cd1e9d3729967e328c950bcadd4dfb4deb81e",
+        "ef86de02980d2450e1e94eec7be2295d6bc1fbfc97d2f03743095032856fdfd2",
+        "8f1b434f2d35b5307e7d27ab57ee14218911c5507d32563efd2e0fc0b43977cf",
+        "255e0b446ad1616bf94a7e5183d81375658d9a3569277753817622f560d7aa67",
+        "1ce94ef6e3d200b1fedfbb064d9f53ee95b9276b710a4f7c9e19c17155bc0964",
+        "c3acfdd845b72e2564a2716281787a5d9469eb8c7aa017e6b55df908f073f865",
+        "6e4aa9b9e096e2b2218a170d92e4b9b29fc47dc5d2640b6f97c048d49fb2efdf",
+        "0a065368a7704d38b53934be303c6e9253f01149853de33bfec86144126de7e2",
+        "bfb536b16178c8d82537c69679f5f3570c907f781469c36d7f1971389b7a0701",
+        "44a9db905e9f60c157cd179955c44177d96e401bcb78cecc76854efe3d6e5475",
+        "83fa9aa55b59cb16a9a22cfc63ef61dd64ba1267596263e7680aae228478e7bc",
+        "3591e9d9d136ba401e7f537bfb9a088e47859b0444715e5f624ba71f5b217063",
+        "70c68c6db89afe0ac442a959d294d4163fc77273dabdd7e08459590e9778179b",
+        "3fec031a10829ed0b79000c58ebe0a52631acbbeef8713884fcb2af300144bc8",
+        "c5fb371578fd27a1edb51163c1ffac5f589d96a3679b4e53bd059363dd781fe5",
+        "9ffc95341688d35bd8e2bba76f8b281b5cab6834f44d89212c62b467f2f9ba66",
+        "c23525826d60656ee1b8bc196dd9a9be897d56758c76a5c4adc19146657d31d3",
+        "e97471a92e899a0fb1a80fc214d2bd0f34ebef500a872d78cda140ceb0537f8b",
+        "d731eac1ee1e2ede8607bddece641049e96621ad99dfedc17e808267e539bd35",
+        "88ad9e4f7781a58177e15e68bc7191e8e71da08672e609c584fa3e3babc5b0d7",
+        "91332c0e7bbb88de77005babc4afe2a501b788748b484e3ad8d190331897eddb",
+        "c8e3c944b3aca5164fdf3f9088108edfc749ff96f7b5fb4ed32cebe709aaa8c6",
+        "75f57723a1ad3dde6cef41990e5c6405b0a60cda7cdfc51d2d9d6fcb6605e3ac"
+      ],
+      "contact_sheet_sha256": "5546c2f49193660d2903b2a59e76cff781c32930659043e575e8371fd3d07746",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from actual sampled frames; exact contacts require denser checking.",
+      "approved": true,
+      "title": "Worker presents a carton to a scanner and moves boxes",
+      "tracked_entities": [
+        "worker in red",
+        "worker in blue vest",
+        "cartons on trolley",
+        "handheld scanning device",
+        "shelves"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            5.58
+          ],
+          "observed": "The camera approaches two workers beside a loaded trolley as the red-shirted worker raises a carton."
+        },
+        {
+          "seconds": [
+            5.58,
+            10.42
+          ],
+          "observed": "The blue-vested worker points a handheld device toward the raised carton; the carton is lowered onto the trolley."
+        },
+        {
+          "seconds": [
+            10.42,
+            16
+          ],
+          "observed": "The red-shirted worker lifts another carton and turns it toward the shelf while his colleague continues holding the device."
+        }
+      ],
+      "notes": "Attractive warehouse scene with visible box handling. A successful barcode read or final completed shelf placement is not proven.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. In a clean modern distribution center, a worker in a red work shirt pushes a trolley with two taped cardboard cartons toward a colleague in a blue vest holding a handheld scanner. The worker stops the trolley, lifts the smaller carton and turns its barcode toward the colleague. The colleague scans the label, lowers the scanner and points toward an empty position on a waist-high shelf. The worker places the carton on that shelf, then reaches back toward the second carton still on the trolley. Keep the trolley, cartons, scanner, shelf and both workers visible in a slow lateral tracking shot with bright even light.",
+      "seed": 81236,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 97.7110234979773,
+      "peak_gpu_allocated_bytes": 75411587072,
+      "generation_manifest_sha256": "dc2b69f1543cec9a7f1cae4177fe2f9f20d99c3be86117dc5941258f52db3903"
+    }
+  },
+  {
+    "id": "ltx23_gift_exchange_s81237",
+    "title": "One gift passes through shared support to the man in navy",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "cc0844d5a5991c37329eeba532c4f3e66237317812deed08fe7abe09d7c799fe",
+    "preview_sha256": "42f54e0e8fefecb63d8152a2b2e606780c7ce07ce731ba734603698ec1bc658f",
+    "preview": "assets/ltx23_gift_exchange_s81237.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_gift_exchange_s81237",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "cc0844d5a5991c37329eeba532c4f3e66237317812deed08fe7abe09d7c799fe",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "11a9bb0e489ca5d9d09a380f322596e9d7d29eba9fa2010ccf03986bfe490547",
+        "1bdd400330834762dcd7a119eb159c3285ba51574ea8d748d7e4f8b821a7c5c6",
+        "f95702b123101a542ccbbdf30cff07db9d39fa4eab67816179163f39c03fd708",
+        "0c209b9d5903b2d3a799b376222b994a44d39bd10fa0604811d9918dbb4bae89",
+        "119bc502cfb893c9015c3cc75a50fee197eebf737db57d7dbee942374505da21",
+        "8b1eb9340a94159cc73fa31b4d20df68b8f2b6c6df8b6681d1029f5e3d3522d0",
+        "dc5521da37c96de156faf972d10eb7e50013d9802391ffcf4c26331bcae80faf",
+        "0ff88ffebf0d64ec2f20b6f80ae2fcd6c4690c3743eb22e0eede5776b713e8f3",
+        "02314cacdf45edbfadfecc4cd4e12d4a1ac303d44c9d83bac74dcbdda39c06d7",
+        "855c3b4b2b985bbb0844a7cf45a61ba3946666df80efdf4386a06caaa2209c1b",
+        "0d61f25be95c93030f5231d72db0d812391842a05d8979e412b79b637dfb0d43",
+        "4a0f37ecb4ce9f922c2ea698ab2e9569042b54c2e157d153611e64d519583e4a",
+        "5c2540e83d6d7ae68c4f477954a4591b709343d69c1662f5353206d3d3a3ee5f",
+        "0a6440bf44558465b620650179d5e70eeb5d12c1109fbda6eadf2ba85e9295ef",
+        "98496e4842f81be4a17cd867f8023b5f5807a172c054db1e4b7a0feea7664574",
+        "c8b9bb69562cffbf952a8eb04aca0bf4e8b56d9ad3368f81e0de817b0f2333c6",
+        "12c93afc9f1b52dc1bb6551075ca49e9f43174de42fa0d33bd111ddb893f8194",
+        "c7d4bc709ca62e7d4e1f0cdc715e8c14fd9b224299175c9162f1f9e0b18cd140",
+        "10ddd191238e377d22546d6d22d40743a6abcdae9d07489b9014d09e2dce6efc",
+        "469744928a178322fa77ecce2aa2d42ac4ac41aaaa96ae6bec4612164f837ce0",
+        "0a584e2e507cc6a126607e85297878d6819530c2828b27b000c8ce2d97ad04a8",
+        "ebbdd0453c4c697f984b34fa03a68616f2136189aa21fcaef5b27c21c66bc264",
+        "6f9423b85e33d475572b6a47c3ae925bb130dbc3dc5dcb22160c8d94e2a88d8d",
+        "526979f9f292d99a79a58cbcc15f45a32c8cc6a33092ec22e4e2a6415be8a6eb"
+      ],
+      "contact_sheet_sha256": "13f6e82998338a92033595fdddacece5726b57a4453d77e56c9dfd58d49c5727",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from actual sampled frames; exact contacts require denser checking.",
+      "approved": true,
+      "title": "One gift passes through shared support to the man in navy",
+      "tracked_entities": [
+        "woman in burgundy",
+        "man in navy",
+        "man in green",
+        "gold gift with red ribbon"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            4.88
+          ],
+          "observed": "The woman holds the gold gift between the two men while the man in green reaches toward it."
+        },
+        {
+          "seconds": [
+            4.88,
+            11.83
+          ],
+          "observed": "The men share support on the gift; the man in green gradually releases it and the man in navy retains it."
+        },
+        {
+          "seconds": [
+            11.83,
+            16
+          ],
+          "observed": "The man in navy holds the gift while the man in green folds his arms and looks down; the woman turns toward the background."
+        }
+      ],
+      "notes": "Polished source with a clearer final recipient than the previous seed. Earlier contact is shared, not two separate gifts. Disappointment is a plausible authored intention, not a verified internal emotion.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "A polished live-action film scene unfolds in one continuous medium-wide shot at an elegant evening gathering, with warm amber lamps, natural skin tones and a softly moving party in the background. A woman with shoulder-length dark hair in a burgundy dress approaches two friends, a man in a navy jacket on the left and a man in a forest-green sweater on the right, carrying one gold gift box with a red ribbon in both hands. She stops between them and extends the box toward the man in navy, who reaches forward, receives it with both hands and smiles at her. The woman releases the box and lowers her now-empty hands while the man in navy holds the same box steadily in front of him. The man in green looks from the gift to the woman, his smile fades and he folds his empty arms against his chest as the other two continue their conversation. The camera makes a gentle lateral dolly while keeping all three faces, hands and the gift visible, with natural real-time movement, soft party chatter and the quiet rustle of wrapping paper.",
+      "seed": 81237,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 97.64245255303103,
+      "peak_gpu_allocated_bytes": 75410636800,
+      "generation_manifest_sha256": "dc2b69f1543cec9a7f1cae4177fe2f9f20d99c3be86117dc5941258f52db3903"
+    }
+  },
+  {
+    "id": "ltx23_restaurant_service_s81237",
+    "title": "Waiter serves diners and the woman leaves with a plate",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "377967ab896001501a4f17dec479dd3429cacccc55d2a6708c7df6f98b2de9d0",
+    "preview_sha256": "188d1e6f47a495f7479a706d9cb7cbf1e3d721a0e306b5bfb58566f03bc99ede",
+    "preview": "assets/ltx23_restaurant_service_s81237.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_restaurant_service_s81237",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "377967ab896001501a4f17dec479dd3429cacccc55d2a6708c7df6f98b2de9d0",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "f7c4d2aef1728bcf958d7d84233cae5485dac44a232396b361a3a6b277cfadc3",
+        "df61bdce15d33567410b208d57b431dff4c634bd4ebd6e52d73a1b8b50c0a710",
+        "399ef0feb7042545d182ee2ef1273102247269058dd2a7ec59dd9671cdff5839",
+        "6357ea075772bb4cce069b02c58b5a7ea11c30a0a1cd39fefedc99d0c060a782",
+        "cfe095defa4251e8e55db7a6081952b2746898efee5331d8f9e45416b29bde53",
+        "c7bc4da29ba9d4588668d8d7ffc7ed93f0791a9c8728c0965100860a9a9ef68a",
+        "138557fadad000174fc3585013d6f3c5c1d81f731a2bb3d110f20a962a781075",
+        "a292fea47c0c7f12866dfeb20959e2eb7c7883bd127d9e5ab89221472fbda10a",
+        "11a00f418c5883a83782bd0b9d7c5620c31c8d360eb4e97893d8a7a6308e3edf",
+        "7af1b74b696084322c81b6498b4e15c8859e766e04885f4d2db77aae14abe7b7",
+        "40a0ac06a8dc1c68448ac6e857aa683cf48c4782003d44e7324963f6e2cb4173",
+        "76a9772bb75f2dd56797512af3da3304df8504c311794bd086f24ea7a79e57e9",
+        "fbc1aec0d238da3dc7e6662e19263b5f6f2e7f89dd57f82e6c23e996ce0015d2",
+        "69b03d31342dcbbee5971db7705b3818ab0a9b46ef442902bf4afeeab171437d",
+        "a4adbf30f30ceb85f3835d2486f00889302ace87f89d25b8b65374689641f416",
+        "f0cc5df4f783397e45526a0e5191a9f6188e2f1e43c0ae94495f7e1b24f129d7",
+        "f19748e8b74e0739a07fe88c62a709a067461ad031e4e24e8f54393b4275d665",
+        "dc71ad66a617fcb153fb7d25c2738b4c5c0f161c51c77977ac1450d7b2f917c5",
+        "45d17e125f4934b21becd2621d2df050c690f10fa5ddcc98b2062dabb303b90d",
+        "3e9a0ccf512da5d438614527d3c2cb7e6af276808c226eb74dcdd66941bcd542",
+        "c014a29500c89078ff8a96bd605eacb53dfa8d6d69bec6df8977494061c21406",
+        "15d14c3efa435a64daca52e2f2ce2a68ecb5d4d3439ea37ff451ab969447460f",
+        "b07b65c1d07ab2f70bcb586dee51949a49013ad637c5c870970dd219ed771ac6",
+        "8b6a03287588bd9be3b1c306aaf56598c3549f3982e5ecb33891d63f9b7961cb"
+      ],
+      "contact_sheet_sha256": "8986714dc850bb2726329fe53cc7dd1f04ccea6d6147c765905d81f3689bc2c9",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from actual sampled frames; exact contacts require denser checking.",
+      "approved": true,
+      "title": "Waiter serves diners and the woman leaves with a plate",
+      "tracked_entities": [
+        "waiter in white",
+        "woman in rust dress",
+        "man in pale blue",
+        "plates and table"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            5.58
+          ],
+          "observed": "The waiter walks around the table and lowers a plate near the woman."
+        },
+        {
+          "seconds": [
+            5.58,
+            11.12
+          ],
+          "observed": "He reaches across the table toward the male diner with another plate."
+        },
+        {
+          "seconds": [
+            11.12,
+            16
+          ],
+          "observed": "The woman stands and walks away carrying a plate, alongside the departing waiter, while the man remains seated."
+        }
+      ],
+      "notes": "Polished connected restaurant sequence. The woman unexpectedly departs; do not label both diners eating together through the end from the generation prompt.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "A polished live-action restaurant scene in a continuous medium-wide cinematic shot shows a warmly lit garden terrace with white table linen, green plants and soft late-afternoon sunlight. A waiter in a white shirt and dark apron approaches a table where a woman in a rust-colored blouse and a man in a pale-blue shirt sit facing each other, carrying a tray with two white plates of food. The woman moves her water glass aside as the waiter stops beside her and carefully places the first plate in front of her. The waiter then transfers the second plate from the same tray onto the table in front of the man, who draws his chair slightly closer and picks up his fork. With both plates on the table, the waiter lifts the empty tray and steps back while the woman passes a small bread basket across the table to her companion. The camera glides gently sideways, keeping the handovers and all three people clearly visible, with natural real-time motion, quiet conversation, birds and soft clinks of cutlery.",
+      "seed": 81237,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 97.41464342997642,
+      "peak_gpu_allocated_bytes": 75411587072,
+      "generation_manifest_sha256": "dc2b69f1543cec9a7f1cae4177fe2f9f20d99c3be86117dc5941258f52db3903"
+    }
+  },
+  {
+    "id": "ltx23_kitchen_handoff_s81237",
+    "title": "Family adds ingredients and carries dishes toward the dining area",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "291103039d60d91ee41afec5d9b1cc01fa2a765e0fd0538ce8d9ea81bf299c44",
+    "preview_sha256": "619eaf3b32d6f394f87537551e54c595592f925fee5ee7372816482c4d84f322",
+    "preview": "assets/ltx23_kitchen_handoff_s81237.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_kitchen_handoff_s81237",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "291103039d60d91ee41afec5d9b1cc01fa2a765e0fd0538ce8d9ea81bf299c44",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "dc9d439ad5f004ba6f4fcc2686d60ccd299847f36138d6bdd49b06827e917d51",
+        "22056e24303afeb8b67c119e0cd14b580e408af71495b023afceb36c19362b4d",
+        "90242e2c4d3fc9d97d61d3b86668d5f3c7124ef89885264382626f36832dd087",
+        "77300eddbb73f2f3907d4e5446ff5ee4cc2548e87701786890cce817d169659d",
+        "124db7acdf3e63e976997d179f49c38ebcb591ca65ed97d1b7245f53b3889bbd",
+        "f2d9782bcd4fab2e6146b9e6acfd20f653d7ed635658b5fc34abed130ca8a4e8",
+        "c0a78845176edaca5d9ff54cf70e95832c262fd45d1d0b87a2cdaf7a0d7222e6",
+        "998bae8357c055315211b8d8483daa4630e19d23a1445e158744fbb8e2bceb72",
+        "a2fb794afdf6b1cf27fbdeedc2c554db7d96f89c2645008e93d7e7b5de86c5f7",
+        "32c75a91e4d7913016adc285d110f8910b4f01c14400375a27efab507a9aa71a",
+        "f0b0f7495935f65ff1d05fcd8e298dd6d292067615993b5e7d8ea620ffaefd0c",
+        "5462c2f215c90185b1416bbdbe40319219d81b9dc9a4b7bb69a6eb4e8232562d",
+        "083288a30afb1d385c8beab5e831a08d8b243d9620120dcb7d851747eb5a6be1",
+        "4ea703dff9d2593e08f5bfa8872747ea38f38ce82fd92d0483efd2dc6c3dfcc6",
+        "7c5fb45925719a27e1495eb1be69d86cbac04fb79bf3c53bc015875e31aecf99",
+        "27751ecd998946a03c7d04b1bba52470c0804ee1b62fe49851ffd6c40104bce5",
+        "ffef62df0e720f75fc47443b8ec8a8fa065029c6f3548805f5a82c4ac313d9cc",
+        "69c74cbb1338b36299423b9e6774a80a68482b2033f9e919d3635419aebc9a62",
+        "940f074d70c0db5fe58f279293342e9bd6cb0ebe2a274d6542b24ba108683511",
+        "f0723594c36011f5e1e48c2c34d866f6631326fd203e9c5c60f86fe5620ff056",
+        "8eec0e0c15f9a924c0d3dd4f3ba4a8de86dd632551cb752e41132b841deda58b",
+        "96e70f442bab993ef04e7368b229779693b2effe6958c944ce848b472a96bae4",
+        "b287d6910aec459c033b8c45128a12fac9295a2fba90173affe432fb2c0454f7",
+        "9df3c236546ae22922e51f2512c3721baaf3c7d4511d7fb960ce8b5ed6afd693"
+      ],
+      "contact_sheet_sha256": "0367017ef79e55b0c5804e603ae2370b82d5908cf83b889da0338177090e0708",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from actual sampled frames; exact contacts require denser checking.",
+      "approved": true,
+      "title": "Family adds ingredients and carries dishes toward the dining area",
+      "tracked_entities": [
+        "woman in teal",
+        "man in gray apron",
+        "girl in yellow",
+        "tomatoes",
+        "pan",
+        "bowls"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            4.17
+          ],
+          "observed": "The woman prepares tomatoes, the man stirs a pan and the girl arranges white bowls."
+        },
+        {
+          "seconds": [
+            4.17,
+            10.42
+          ],
+          "observed": "The woman moves tomatoes toward the pan while the man continues stirring and the girl holds a bowl."
+        },
+        {
+          "seconds": [
+            10.42,
+            16
+          ],
+          "observed": "The girl picks up a bowl and turns toward the dining area; the man turns after her while the woman continues food preparation."
+        }
+      ],
+      "notes": "Polished moving kitchen scene with three stable foreground people. Exact quantities and full cooking completion are not certified.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. In a beautiful bright home kitchen, a woman in a teal shirt chops tomatoes on a wooden board while a man in a gray apron stirs a pan on the stove beside her. A girl in a yellow cardigan places three empty bowls along the counter. The woman finishes chopping, lifts the board and tips the tomatoes into the pan while the man pauses his stirring to make space. The man resumes stirring and then uses a ladle to fill the first bowl. The girl carefully picks up the filled bowl and carries it toward the dining table in the background. Keep the work surface, stove and table visible in a gently moving wide shot, with clear transfer of ingredients and food.",
+      "seed": 81237,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 97.08593692799332,
+      "peak_gpu_allocated_bytes": 75410014208,
+      "generation_manifest_sha256": "dc2b69f1543cec9a7f1cae4177fe2f9f20d99c3be86117dc5941258f52db3903"
+    }
+  },
+  {
+    "id": "ltx23_birthday_sharing_s81237",
+    "title": "Cake presentation followed by passing serving plates",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "e30bd10a1849297785d36ff74348e44b0b2f803025c6150a0a0d2c701f178aa7",
+    "preview_sha256": "e1da51a16f090efabda7ea34229e46dd81c2c81ed9fce713996fe88acb781af3",
+    "preview": "assets/ltx23_birthday_sharing_s81237.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_birthday_sharing_s81237",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "e30bd10a1849297785d36ff74348e44b0b2f803025c6150a0a0d2c701f178aa7",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "38d6e6d823fd3338c184b352a01c6eef8e176295683a71f454346a384d37597b",
+        "c14a348f2c9810639a3231f92d1e9aac5934bb9c57dbf5fe31b6a7973c0c103e",
+        "2118cf9e899fc1521a5144df1747395e8435cfb6bf932e10e58f4ef71ffd958e",
+        "46e968550fe9346c488484318cbd0b23a9260de06088a850d1363d2ef7edd067",
+        "4b2004fa484945f2e7c8babfb9f5d3be2723135eaa4500cb021700cdbc4682c1",
+        "a81ba47e0bfc50992801c985e3127bc730d2fa4ff2a666bf4727edeaf1bf172d",
+        "5418f702cb9ef26c62d3cc2ec974c442448a2ad678d44ea072aaf89fea5bb1b2",
+        "fbdbfcf4e0ee3a8f367fd7a41bb52b9bb6b15ce7f8953383b4845aadcd55d29b",
+        "03ce464ea392d0adaedbed6da82566542f47c70eb5e75cb4cdf82bc2fee27429",
+        "eb082944cadd67abbac3efd3b289eb09a4dee2ddcf55f0a31cd0886022b8a270",
+        "d4caac64977a601c07abaa50c0ba1faf4674df9d238866f699e3b68842193b4f",
+        "f53d74a7f6fdfb30c0fd5934c3ee1be26103d3ed008715891cb47b1fa08a218e",
+        "29f5354400c0fa7fb75536e7acc9f4cafb8bd847dcc3035578ce2b331d0ebd3b",
+        "14b3093e6f05c7a186de4568b5edb4e410b895c98bc9870c46ee9aa8e7e91117",
+        "76f7d38f410e2c3826755daeaace6f1349337c705c3b20ccd97de3a4399f82e6",
+        "43f17234067d9de00c738fcab7d63e7f5c1db949dbf6c684a259b39b683e8655",
+        "37a725289f3a9f760e5888f74292e64709ac772b5b065a8f17d933e648a097e1",
+        "150c1bc329ec6d0b1af8720fa2d0b01f106b6edf12e1d7fec8d7cf40b4dbc405",
+        "07ef4205b72711001ceaadd58725ad4526f3acd2f30ed8d91739b1c1c1d6f40b",
+        "86039f9707b7655242b4a477a012dbd86250ff8a3e2d3b18fa7afd65e1746e35",
+        "f3ee69ded49f3b5386b8d51d46378204f5021eb9a6023552069e94ffeb033ebf",
+        "ad45926f5ff240adee1f01302bdd2d229e0fc75c934875599c5879b4b650bda4",
+        "8a365e474dad7dfc0120840c4a3fdc38c3805f7b0ec76e415609f23c2628938d",
+        "076d11d9c2c5514d7f41fa09ac9fbce0bf931bda8926d06f388c69e22e7466d1"
+      ],
+      "contact_sheet_sha256": "603c4efee3aab946c30683a206d395fffb5f6b5aae6ab48af0a8cd798265b105",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from actual sampled frames; exact contacts require denser checking.",
+      "approved": true,
+      "title": "Cake presentation followed by passing serving plates",
+      "tracked_entities": [
+        "woman in burgundy",
+        "seated man in gray",
+        "standing man in blue",
+        "cake with candles",
+        "white plates"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            3.46
+          ],
+          "observed": "The woman places the cake before the seated man while the standing man holds plates."
+        },
+        {
+          "seconds": [
+            3.46,
+            6.25
+          ],
+          "observed": "The seated man leans toward the candles, with a visible smoke plume appearing afterward."
+        },
+        {
+          "seconds": [
+            6.25,
+            16
+          ],
+          "observed": "The woman and standing man exchange or share support on plates and arrange them around the cake."
+        }
+      ],
+      "notes": "Attractive garden sequence. No cake cutting or specific slice distribution is confirmed. The cake remains on the table while plates are handled.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. At an elegant garden birthday table, a woman in a burgundy blouse places a small cake with lit candles in front of a man wearing a light-gray sweater. A friend in a blue shirt stands beside him holding two empty plates. The seated man leans forward and blows out the candles; thin smoke rises. The woman cuts one slice and transfers it to the first plate held by the friend. The friend sets that plate before the seated man, then offers the empty second plate to the woman. Keep the three faces, cake, hands and plates in a stable medium-wide composition, with warm sunset light and the soft movement of garden leaves.",
+      "seed": 81237,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 97.3450521279592,
+      "peak_gpu_allocated_bytes": 75411587072,
+      "generation_manifest_sha256": "dc2b69f1543cec9a7f1cae4177fe2f9f20d99c3be86117dc5941258f52db3903"
+    }
+  },
+  {
+    "id": "ltx23_door_umbrella_s81237",
+    "title": "Woman opens an umbrella before the pair walks outside",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "870c91453d3e05730aa1b81099a55dc9edb103e668bd2b7ee747531f78e6e705",
+    "preview_sha256": "8401b852cced900b76e7d29ea089e7acab64f69bb6f1eec43ecbcbea5684ed11",
+    "preview": "assets/ltx23_door_umbrella_s81237.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_door_umbrella_s81237",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "870c91453d3e05730aa1b81099a55dc9edb103e668bd2b7ee747531f78e6e705",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "d09d7959c15d704f42bc8aec031f087144284b5e196efb08d3aadc2ba50071c7",
+        "29504ef6a4869438f0bf7efbf12b0eb642861348f5557f6897f76047f3447c8a",
+        "57686dc0eeac9c6509316149c88bfebacf7b98d72b27536a200558da96ef9302",
+        "3789799ea7fbcc4a609f5f9192120f4c2c44ec5aa89da301627c31a7554315fb",
+        "465ded366c630f303883348459d6ae13eee7a9abf64b6d7d235d5f94139439a2",
+        "11455f950252e21253f9514e2a2e254b41a8234a4206896bc6b6b00acd3ba84f",
+        "8f08a1bd21038acba0691cc0ff1969b286b758a8c840d7d1dd775a06070b38ed",
+        "c7657084a599e71025a20f385e0a21b0303975b364ba54aecb145c3d17e375fe",
+        "f80f1d65b7fbb5e2ba52867b0d5e108d3ac32dad663f8db4fa787b3fb5537382",
+        "617b54b3caa90d4c6a688d7ddb3d3f2829ab5e6a73450a77cd2413d58fd29e01",
+        "a2495a4d6a65d3c4364caaaf8afd370f6cff3749d8bc6725af4b9abadcf0687b",
+        "fb022416b07edd3dd3c33e22a6e6b625197704cebd0f003e0cdc32932c74ceb0",
+        "25bfb3648acdb787dac2dc2ed752fc9de4b51071eaad058ececf0af3fd28c6ce",
+        "6378229c42619f0e4bdde644af07930952cac1a1ef2c23b531449641b1d3a927",
+        "accbadf8a448fefdfcf6c2631645233c14b4b0f55011d886c2441d019811bd58",
+        "f99169e85ccc58d39dba66d72486af4d5797625cf472021ccbe881f1704101b6",
+        "9a7682ac218f38532e86964db18a005d71eb1d8416a4a0cec488f4e6312f2a20",
+        "1716753cbb600be814fcf880148e89ec9e5f7c97640ee77745e6e1f223784b1b",
+        "2057e3434da98644f0c3a5ff5fe032cfd663285b532c3bbd739f2bb59d934ac5",
+        "d6c58049c64966d383ae8e82c592c37c83b9f87ef638b4f8caa38c98fdd36f44",
+        "0e2666e00f539a6b58df4c68368d5b458560b3cf99e511907d9328146204e281",
+        "b78ba506cbc1c0d3f43e7e0e2ed538d4ad1ceb1931908cffe5a25c3724ea2207",
+        "2c5b28738288c3a1316dae8578c07132cafad8016038751af49833fed23353f7",
+        "8a150d2d3b7e36ac59eeb7682c1cb8ec5646fe2bee9875a5c8bb409c920f281e"
+      ],
+      "contact_sheet_sha256": "c249b134e64d46253f482915a416ba74850e3781278169c7f5bd38c8017b0c12",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from actual sampled frames; exact contacts require denser checking.",
+      "approved": true,
+      "title": "Woman opens an umbrella before the pair walks outside",
+      "tracked_entities": [
+        "woman in red coat",
+        "man in navy coat",
+        "black umbrella",
+        "shopping bag",
+        "cardboard parcel"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            4.17
+          ],
+          "observed": "The pair stands in a doorway; the woman bends toward a bag while the man holds a parcel."
+        },
+        {
+          "seconds": [
+            4.17,
+            7.67
+          ],
+          "observed": "The umbrella is raised and opened, and the pair steps outside together."
+        },
+        {
+          "seconds": [
+            7.67,
+            16
+          ],
+          "observed": "The woman carries the open umbrella over both people as they walk along the wet path; the man keeps the parcel."
+        }
+      ],
+      "notes": "Polished connected opening and departure. The shopping bag becomes partly occluded and its later location is not certified; no bag transfer is asserted.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. Outside a stylish apartment entrance during steady rain, a woman in a red coat stands on the doorstep carrying a closed dark umbrella and a paper shopping bag. A man in a navy coat walks up beside her holding a small parcel. The woman sets the shopping bag just inside the doorway, opens the umbrella above both of them and steps toward the pavement. The man joins her beneath the umbrella while keeping the parcel close to his chest. They walk together away from the entrance, sharing the umbrella as rain falls visibly around its edges. The camera glides backward from the doorway and keeps both people and the umbrella fully in view, with wet street reflections and natural rain sound.",
+      "seed": 81237,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 96.84629913297249,
+      "peak_gpu_allocated_bytes": 75410636800,
+      "generation_manifest_sha256": "dc2b69f1543cec9a7f1cae4177fe2f9f20d99c3be86117dc5941258f52db3903"
+    }
+  },
+  {
+    "id": "ltx23_warehouse_scan_s81237",
+    "title": "Two workers approach shelves with a parcel trolley",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "9e7d4b28a8ded5c5641bba6786161509a3c3816ecccc3232fafab9faf810a23b",
+    "preview_sha256": "9f5f9dbaebdfbeb88952611b1f9e07199d5c665a923b135f9e08fd9305bf5409",
+    "preview": "assets/ltx23_warehouse_scan_s81237.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_warehouse_scan_s81237",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "9e7d4b28a8ded5c5641bba6786161509a3c3816ecccc3232fafab9faf810a23b",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "6e51a3dc1aaaf1785f733efb865a5673b08c45b060e0a3028b2d980f5434c8be",
+        "5b0ff65eeb1011dd25d183ec5183db934a3bd269267ae702aa75d26bf5dc41f5",
+        "49b35985d9802dd51bd501b61554c0d2fc98673671e7cab0fbe0ada22bff0b6b",
+        "bc389d2e8515b3dc7eb1a0c75f99c6c19246c886fdfd52b569c9b33fa61bdffc",
+        "da0070910389eba159095aa3f36311aef63db71a5998f6466e24b4c57aaae52d",
+        "b622924ab4da498d0d90bc73be2d67e5a0162e6c83117607e3ac9129425a8b3c",
+        "bb7399c2adc9a262426165a191c58a7a0ba0bf8b067c8cd89f38a0c15837a6ca",
+        "25887a26680ce2227d6a149bf47d6311a2400b7a7683f2df5e741a96e7cf30e0",
+        "4553c0023a75cb4f04c88f12c1e663f043bde619b051a221f4c4b600b400f172",
+        "77afab46e8ee646bad8f27a32025581457547863ea2283738a4436992786168e",
+        "5200c853cc74c968725bbfcc329ba3ec0b3cdc624096ee6576b9790e35085958",
+        "176c3ae43f6b2365332ee3e139119a69ec8b99d8916946275b7dd36c847cf8b3",
+        "bcaa1394e014b0095c12d653a7df9c8d78115633bc54492b045f7468de6ac557",
+        "39cddd668d316a029649d02dcba0ac930769c52194f07cf21164a9e875565f9f",
+        "19c2a2758491335fd64b3e13d8fafea5880e7a7761d5b40688e5002831207338",
+        "9e5689d907706a4547b515aba830627493653ef6f4e296ca55fc0f2cac8191e3",
+        "d95e0c719b190c8e2ca397f2c91f79f2d5faee0ea12b85651e456c4ef5cd9300",
+        "9bd45ffc855a74bbbea3b98a791b94218c63d0a5a67f07d6dc05c2609f506497",
+        "e0df5c0fa0026f17372995bcbe7f957899d8cffd5197a27cea2417196f8bdf49",
+        "d36082b534bd8a400eba1111fa6b0e879de32fadc65e73a9fbd27c8b52d4882d",
+        "f7386f0f45c37abd84d907675323ec99a6056a545cdb34ccd30c4f5c28b66741",
+        "9348d8201a26fe73ab890603d33047fbe42602eccef129d58e666c372da9eb0f",
+        "b0da205209027929798f937b414098c6bcf9f4abecd017350c003ddb406fab5c",
+        "df3f9f9ad84c451e9f16ae873293cc3d66cfb4b18a4dee52898dc5d37c53fc89"
+      ],
+      "contact_sheet_sha256": "c460ddcd909894a45d8fcf1a4d117bbd25ec6a71bd560c59a0a5229e9f5ec0a9",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from actual sampled frames; exact contacts require denser checking.",
+      "approved": true,
+      "title": "Two workers approach shelves with a parcel trolley",
+      "tracked_entities": [
+        "worker in red",
+        "worker in blue vest",
+        "trolley with cartons",
+        "handheld device",
+        "storage shelves"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            6.25
+          ],
+          "observed": "The red-shirted worker pushes the loaded trolley while the colleague walks beside him looking at a handheld device."
+        },
+        {
+          "seconds": [
+            6.25,
+            13.21
+          ],
+          "observed": "They approach and stop near the shelving; the colleague lowers the device and looks toward the boxes."
+        },
+        {
+          "seconds": [
+            13.21,
+            16
+          ],
+          "observed": "The red-shirted worker raises a smaller carton and extends it toward a shelf."
+        }
+      ],
+      "notes": "Polished moving warehouse sequence. A successful scan, source of the small carton during occlusion and completed final placement are not certified.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. In a clean modern distribution center, a worker in a red work shirt pushes a trolley with two taped cardboard cartons toward a colleague in a blue vest holding a handheld scanner. The worker stops the trolley, lifts the smaller carton and turns its barcode toward the colleague. The colleague scans the label, lowers the scanner and points toward an empty position on a waist-high shelf. The worker places the carton on that shelf, then reaches back toward the second carton still on the trolley. Keep the trolley, cartons, scanner, shelf and both workers visible in a slow lateral tracking shot with bright even light.",
+      "seed": 81237,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 97.28525414998876,
+      "peak_gpu_allocated_bytes": 75411587072,
+      "generation_manifest_sha256": "dc2b69f1543cec9a7f1cae4177fe2f9f20d99c3be86117dc5941258f52db3903"
+    }
+  },
+  {
+    "id": "ltx23_crosswalk_yield_s81236",
+    "title": "Car yields while a woman and child cross",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "33b2375874fc7d378d547c1222c9d9fa0b2225d60980a7470a07be000ccb166d",
+    "preview_sha256": "b4fa9c01d8a0268f4d3fddd79856cb327d02903d7b6c86d85053a7e7cf650af8",
+    "preview": "assets/ltx23_crosswalk_yield_s81236.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_crosswalk_yield_s81236",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "33b2375874fc7d378d547c1222c9d9fa0b2225d60980a7470a07be000ccb166d",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "9c962b28f57a6ab9672e6421761411f963e7bb1b5ca1db13de0a28517e8e0d68",
+        "d5be953571ad320dfb85e8a5e1981fea85233e3e74f6ffaf1e0d1efe3a20fb9f",
+        "bb7b9a0911427a52816a9dd1ebcdde5070b046463fc3f44bca7d2f0ba30d2e7c",
+        "5362f136d6a4569d5883145e9767d169e8cd2fe574f0829fa68e27a0db7026fc",
+        "61e01888e75e0237def2f824c7b22861fa59e9e7f378025b2064d2e517fabaa3",
+        "5763f67e04dbfe7838169502a1fef1997e48698c51018195c1014c2547b8b6e3",
+        "627e0eff89813b2a3f9c919e84d45ecd0555b363f85026524023e4b560305f96",
+        "d1bf5e81614eaea6bc4a22d501c14e45549d018d9de0319e59bcbf4fdeb2bed1",
+        "6657ef37603251e50c0cad5f2714fdda58412894fa86864dcfe6140b741b6e1d",
+        "cddf7ec5f88588fbaac4a127c50fd628088e27b63275f922a46a80c6ba1fc1b9",
+        "68cfdaadd375778d5f35858b5a2a8f3b6d417c2012a15f9e7c9877c4d98d25a7",
+        "2c51b339152d5a770656efe3fe9f05276b6aa5dedd032af4055b5d97f7f5ee1d",
+        "7506512f538c4cfdd577b511b113a976621b936e78bcdb89b411444ae4de5234",
+        "5fe16aae74a827c2e51023f5fabc43e3bc012c4ca7f18c7032af76b973d0d797",
+        "c9e2fe209111dddbff438c7de132105bf669811d8fec7878f9e0ab9a7c78c3cd",
+        "3ae1725754f15fa55c693d055c8e869309f05d3affc9606141939c4a72a3062d",
+        "a9d86af3377ba5f58697d3eb46d5d651f93bd3f14c3649ee3b8d3328c6903704",
+        "905e369a3b4a6c161af9ed4de0476dc50ddc921c81ac1c105b20359a64c800b0",
+        "bac70b211c7b2a20ae342cdaaa6aba7101af2593c132b57b85659469f0d44b82",
+        "972c3237d8bfabc09b6af4fe5141c9625a24a713e36f8cf5d525fb9a111e90b8",
+        "94476de1d5011073da7265fd7f1c72463bfbc2e930887ec365f52937701f9022",
+        "cf116a1d2d137d47fe20a2a75dd08bd287399f5d16a41bfe0057ad667b83687d",
+        "ebf12ef82a34b85767b7bef83ba7b52d9c98fe35d862ebbc4b73665f43e6c702",
+        "b24887e6fc65914d02181c5e52f0cf362d48b93d8e3fc3309123bbeebdcf478d"
+      ],
+      "contact_sheet_sha256": "4e43664e25b6a843d5deccf79edaba8cad8f268074f7799d3cbb04d788db3d65",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from actual sampled frames; exact contacts require denser checking.",
+      "approved": true,
+      "title": "Car yields while a woman and child cross",
+      "tracked_entities": [
+        "red hatchback",
+        "woman with blue bag",
+        "child in yellow",
+        "marked crosswalk"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            6.25
+          ],
+          "observed": "A red car approaches and stops across the near edge of a marked crossing while the woman and child wait."
+        },
+        {
+          "seconds": [
+            6.25,
+            13.21
+          ],
+          "observed": "The woman and child walk in front of the stationary car to the opposite side."
+        },
+        {
+          "seconds": [
+            13.21,
+            16
+          ],
+          "observed": "The pedestrians reach the far side and the car drives to the right."
+        }
+      ],
+      "notes": "Polished readable moving traffic scene. The car stops partly on the crossing, rather than behind a certified stop line. Generated example, not a verified safe driving trajectory.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. A red compact car moves slowly along a quiet leafy neighborhood street toward a marked pedestrian crossing. A woman in a beige coat carrying a blue shopping bag waits on the near curb with a child in a yellow jacket. The driver sees them and smoothly stops the car before the crossing. The woman takes the child by the hand, both walk across in front of the stationary car, and they step onto the opposite sidewalk. Only after both are clear, the car rolls forward through the crossing. The camera tracks from the side at street level, keeping the car, the crossing and both pedestrians visible. Afternoon sunlight, moving tree shadows and ordinary street ambience.",
+      "seed": 81236,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 102.87666586600244,
+      "peak_gpu_allocated_bytes": 75397576704,
+      "generation_manifest_sha256": "f8e044a1e88d407cb1ec2f5bb76e96c12add33d7b555ff21fab7d7d05ef92f19"
+    }
+  },
+  {
+    "id": "ltx23_airport_baggage_s81236",
+    "title": "Family collects a red suitcase and leaves",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "2832ae9de1768f39b2337be9dcc8735afa62630ae64c7ec5381e663ca23a32c1",
+    "preview_sha256": "e52069be09cd079e9f980929de6a11e0c3be8e9bef749f399e178fb9ec51be66",
+    "preview": "assets/ltx23_airport_baggage_s81236.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_airport_baggage_s81236",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "2832ae9de1768f39b2337be9dcc8735afa62630ae64c7ec5381e663ca23a32c1",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "419357c2c0ea7046e6d3dcd7b3fdd8e3e4f34602eab04f68a299b55bd838b0e8",
+        "bcd383ddb01cf96c567f7422d6b3d2e0d1704289783754775d4e5c86822d42fe",
+        "215868c7a0e5b13e0eb5c760c41ecc5e2c0969b1a69e208bab3c2ae0b162779c",
+        "dd7f646557d78592a7c49edeff19ae6a07887037c5290087dbe1b8a3294ae5f0",
+        "ca09d7c54d1405f4f930045e371af2541a6b23f97ee6fc25fa6c920b47b8a161",
+        "bd8b90efd898b945c49c38cdbfabc3fd980f92c8e5bd40f8320fb47da4b8ff60",
+        "2ce9db4882831a5eeef151f68602578b0082ead8e1fa3bfbb6d54d02eef13510",
+        "e9e21cbe3f5adc2e61dfb5339550f6a07ea857919f57808b7dfe4fc580d6d7cc",
+        "789ae36273dc3c0c8bf857c6c7f2e0757b8ad8f5c1a7cf621c905038a2a241a4",
+        "83f9909addaca1a6da1ecc1aa197d8eaaa397847ce6b49851ee297dab36189fb",
+        "bf48ee47270023c40d6f3c8d8181fd6ff898c0aa26d17ff053f20a8889b598c9",
+        "86010847cb6066b089d2af7c63ec66c9e6c1d0ee6486db57404f3db5f4f1a044",
+        "e02268ae84608bf2e6eefdc7cbd386e5a90bcddd154aff83d8601e8e0c2415fa",
+        "24e331349c4c3023fa17c175ac86366f3ec7eb1f1cddf2a971cbb285f2b9f278",
+        "b55a613696829d65a7058d771aeec7467c861e51520d3aba5ddcaf7ca972dcb8",
+        "8233969610ca8d7d6aa4194e82b4de44ebec961c18210bcce1d3b6f4b5170abe",
+        "8a0da6a81ea3aafb088e702cdaa0882569279428fe697d4bf5cd7b3eb7f4111f",
+        "5c1182f00010f27af6f4251ea86fa3b837899e75e9c00ecc7f8f07eb2693cd55",
+        "6784466647a22994391101c6828e0e9480baced7133dc992390858ea2a5eb496",
+        "3df3107ffb4b835d3d2e0bbb0c8295e71c74448a262be18f1ab07cbbf5e61067",
+        "11e715750736765717b21b8c434744cd50d8b4267a534c71a0de392d5e8fbcbd",
+        "a1c3f58816e2db69f74b81a751b1e72d6b82a805f11c3058eb76ecc060daad52",
+        "82a8c27b2b7b3c2d259ecaae0b67ab667ef90cffc9e061e6dcf79e28c285e4dd",
+        "c1e8b7370557e8f23d9405af1dcd82e3cc173740b533064f7454bad9df5f21c1"
+      ],
+      "contact_sheet_sha256": "76439ad67a9fa8aba621c4fb322559ccdc67af1bd5e2d1d5722120857ac2de9e",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from actual sampled frames; exact contacts require denser checking.",
+      "approved": true,
+      "title": "Family collects a red suitcase and leaves",
+      "tracked_entities": [
+        "woman in beige jacket",
+        "man in navy",
+        "child with yellow backpack",
+        "red suitcase",
+        "black hand luggage",
+        "carousel"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            4.88
+          ],
+          "observed": "A red suitcase approaches on the carousel; the adults reach and lift it together."
+        },
+        {
+          "seconds": [
+            4.88,
+            10.42
+          ],
+          "observed": "The suitcase is lowered to the floor and its handle is adjusted; the child comes into clearer view beside the woman."
+        },
+        {
+          "seconds": [
+            10.42,
+            16
+          ],
+          "observed": "The man lifts black hand luggage and the family walks away, with the woman pulling the red suitcase."
+        }
+      ],
+      "notes": "Cinematic clear luggage collection with stable main identities. Exact hand contact and contents are not certified.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. At a clean airport baggage carousel, a woman in a tan jacket stands beside a man in a navy shirt and a child with a yellow backpack. A distinctive red suitcase approaches on the moving carousel. The woman points toward it, the man reaches for its handle and lifts the suitcase onto the floor. He extends its telescoping handle and passes the handle to the woman. The child steps beside her while the man picks up a small black shoulder bag from the floor. All three start walking away together, the woman pulling the same red suitcase. Bright terminal windows, other travelers moving softly in the background, a steady wide tracking shot and quiet luggage-wheel sounds.",
+      "seed": 81236,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 97.93906935700215,
+      "peak_gpu_allocated_bytes": 75410538496,
+      "generation_manifest_sha256": "f8e044a1e88d407cb1ec2f5bb76e96c12add33d7b555ff21fab7d7d05ef92f19"
+    }
+  },
+  {
+    "id": "ltx23_clinic_handoff_s81236",
+    "title": "Therapist guides ball contact then presents a foam roller",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "c245bfc814298093d5ced10333a46607f27a62fa4380c03c5893e57c9011660a",
+    "preview_sha256": "e76567ff260a41f8c0933f9ac11f44f14f38a37828cd66c58c7e7990c33f87d2",
+    "preview": "assets/ltx23_clinic_handoff_s81236.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_clinic_handoff_s81236",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "c245bfc814298093d5ced10333a46607f27a62fa4380c03c5893e57c9011660a",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "adac0a3424668bc802ee7d528db8ae37c52ceedb7475d611605aa11e0e14e31c",
+        "5341c0f158c3adf3cf395782435f2faa3235f8d78cb0f25e3a258940bd50d565",
+        "7361aa1b6abe81a706b0e2e5b4beb1b77a071a069e1c102cb9cfe1c46be4f972",
+        "e2f0fd1781ff209696f36c185a842fbb41f52e8d9e86b499c77b629ddde15504",
+        "df408fecef28b080045d343813b64ff4f2f7e32120fea5b533d460622bcf0e2d",
+        "ac3c29e1322e46f75d74c4702f2e6cdb7c51cca06f4924096531153282d72cc6",
+        "7c4fe71cd8277ff27830b60ff81b8dd8affc5db360afe6cc3ffbe34588a4cc08",
+        "2438f23c188607faa630b3e0d0a12a9829a24235058c7d18e49a40526399ff0b",
+        "217d79757b10f256feb2092cc48a70c95685f7f4453db1884ed1e17b33f43b5d",
+        "806c58a9f6f09a6ab3b4027c8610e325468b810dbb296c326713add938ebd10c",
+        "e520ce9a077d91bfe54d7280822c685cca30c1580ba02d39a59c38c3ac2ee42a",
+        "edd334efa8e4654768a5299f8a13321bfd24a829dcaa8055916f552d67e534b7",
+        "5445d52ba30c3d989ceac714eb5a4bb1976dc6485ca176997534272daa0cbbf6",
+        "dcab76271a7524b4c00940ab75c4cb4aa1c95a0bedc820c6916ecf18ee2ff652",
+        "53afc62c687fbb295fe13bc02ca2fbcb09dfca1091f6321159535cd085607c15",
+        "cd42a3d9b663361a35ef4c257205a1827b0304a6776121482b67a48e3c08f387",
+        "399832f1ab9f02dda1a7e4a0a719792b2cef44372123f1bd8179ecd4dbca34c5",
+        "ef8f13f679d0deece2d8135ee3d60d0048116690f94772383a76a010912af42d",
+        "a17866ba922f1877f6df6b1f214e70bd9a9465f6db33aa832ec0ee3cfd77251c",
+        "2b276b33377f29f321a6af5605df0c576f837be76b0e1f345022622eca06300c",
+        "6a62523c52fd854f6c5f9e0c2006d1327b510aa745d085425f12f9148f4e0a34",
+        "a3445d428f36df6baeb65ffa42f5ee63752177bbef6787d4cdf7886cce182020",
+        "79ccb1ffb0822830fb8ab07fcd970ccfeb02e98c078ce002055ece57190fe71d",
+        "55d03bc09547a3a60da548138cee858a44c0d51ff3df8992dcfe4aab2ecaf8d6"
+      ],
+      "contact_sheet_sha256": "221686cc58831ac8bd054c092f2d8f221af12793a50d31caca58a31a711cf1e4",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from actual sampled frames; exact contacts require denser checking.",
+      "approved": true,
+      "title": "Therapist guides ball contact then presents a foam roller",
+      "tracked_entities": [
+        "therapist in green",
+        "seated man in blue-gray",
+        "red therapy balls",
+        "basket",
+        "blue foam roller"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            4.88
+          ],
+          "observed": "The therapist sits facing the man and presents a red ball for hand contact; another ball is visible in the basket."
+        },
+        {
+          "seconds": [
+            4.88,
+            11.83
+          ],
+          "observed": "She lowers and raises a ball through a second contact sequence, then returns her hand toward the basket."
+        },
+        {
+          "seconds": [
+            11.83,
+            16
+          ],
+          "observed": "She raises a long blue foam roller and the man reaches to grasp it with her."
+        }
+      ],
+      "notes": "Polished moving rehabilitation illustration. Several red balls are present; identity of an individual ball and sole ownership are unresolved. Not a medically validated exercise demonstration.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "A polished photorealistic live-action scene in one continuous sixteen-second cinematic medium-wide shot. Natural real-time movement, consistent faces and objects, realistic hand contact, soft film lighting and clear spatial layout. In a bright welcoming rehabilitation room, an adult patient in a pale-blue shirt sits beside a low exercise table. A therapist in a green polo shirt brings a small red therapy ball, places it in the patient's open hands and sits opposite. The patient slowly squeezes the ball, then extends both hands forward to return it. The therapist receives the same ball and places it in a basket on the table, then helps the patient reach for a taller blue foam cylinder. Keep both people's faces, hands, the ball, basket and cylinder visible, with gentle daylight, natural body movement and a quiet clinical atmosphere.",
+      "seed": 81236,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 97.86608790699393,
+      "peak_gpu_allocated_bytes": 75410636800,
+      "generation_manifest_sha256": "f8e044a1e88d407cb1ec2f5bb76e96c12add33d7b555ff21fab7d7d05ef92f19"
+    }
+  },
+  {
+    "id": "ltx23_bridge_drive_s81236",
+    "title": "Red sedan emerges from a shaded bridge into sunlight",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "a6993b9b7a3a0d9a9e819d2c9044f746f6e3fc903198ac4e7577e2cb7c535334",
+    "preview_sha256": "4da6a47b3b75baf6c0d3af5eb555d733c9ae58f132c7eecbc3842b5961bc6584",
+    "preview": "assets/ltx23_bridge_drive_s81236.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_bridge_drive_s81236",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "a6993b9b7a3a0d9a9e819d2c9044f746f6e3fc903198ac4e7577e2cb7c535334",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "11656531be0456139b5ee6c419baf6b83301ba6549287a35ae3b6293ba7155af",
+        "92e1b84700d7eaaafc3af0793d612560163142ce414e72cf22ed322987661b0e",
+        "647e43372d66667280ee36e25b7924fc8fd7646e75f0f7ed3482eb1208735b5b",
+        "20b921f13066de71a7a79fa158525b36884a3c838080138a5f3a65ab6089ac83",
+        "24a7e0296bd80a84d073d3851cb4ac6b064e979d39f41874a357735c25f7bfce",
+        "5da3ae7f8bd132f116344b5ca7427bf1931801ea40e0df48f5eddc4e7ab208b2",
+        "590a857c9392b835e14ad01d030761c7f67f098f126f62eb0efc01a9d8364bbc",
+        "f297efe367044c39b4679f53008d4334c353dab7dac09ae413676d539074591a",
+        "41711227c71c29de76fa7514d4d4674fe60970f3441d993dfbef000ac1b1aab0",
+        "afb1c3233285d72aa0a144a1b6649c7e0c3c6f32b2e67f05588ea8c9ba7c2049",
+        "62bc718b70fbe0872aef6478985986fd036441a1fb3753c5f34424c18dc062c2",
+        "95840f232095fdaf4ef73d64363b44125d8b4357f79943df115bc86773556ed0",
+        "46acc76b8f5f468c7ce92172b58b916a55fd1d2d2bef47587c6793d751f876fe",
+        "84b038a3245c5707795f3ea14dad3b5c77679ab058b9dfcb29afaa26f9e49644",
+        "921d5d90cb0ccd594c66e0c11ca01478450ddd44fabdf1662015ce92cea9deb6",
+        "f8b6693cfbc3b1c6712432d0cb1bf3fea233ca518cb0c5872d1d73ff87b9bf84",
+        "cd0e5b0f31e68abd4ddf8ebb94bab3cfee757bc8aab3045ff048a9e0fc95557d",
+        "801dcbdaded926ceba1b4ea47b966f7b4179e763d9a1da9f2b77fdf618649e36",
+        "34bf775dd4bdb22e89f1b7ceef6e1be01ce7e81f4a3fd088bd76f3b1018256b5",
+        "e0699fb8bddedc6e4f055cf00a91748a43000e1a158a4e053e5962cb139ae850",
+        "af0f4b15dbfa763d4e85f37409fdf5696d7c9bb38ba1554663a30d18b2ce6860",
+        "bfa6a189489a470bd2aaa31f8af38a4611d449a4cb155725dec3303ef5e5f334",
+        "143d18ad3416bac2b540739365e04cda2f7ae52987f950f7fd19a419d54d209d",
+        "31cb6139c69fae29714b7ebe00c9e6173d98248a6a74295427a46ba2316a29d7"
+      ],
+      "contact_sheet_sha256": "94d7f1d0d0b2ce8dc3fc901e6bce2f65948b22b10a0410d13d6f8f66d809d937",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from actual sampled frames; exact contacts require denser checking.",
+      "approved": true,
+      "title": "Red sedan emerges from a shaded bridge into sunlight",
+      "tracked_entities": [
+        "red sedan",
+        "stone bridge",
+        "road and tree shadows",
+        "cyclists in distance"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            4.88
+          ],
+          "observed": "The red car approaches through the open bridge arch into deep shade."
+        },
+        {
+          "seconds": [
+            4.88,
+            9.75
+          ],
+          "observed": "It emerges into sunlight while the camera follows alongside."
+        },
+        {
+          "seconds": [
+            9.75,
+            16
+          ],
+          "observed": "The car continues along the sunlit road, with dappled tree shadows moving across its body."
+        }
+      ],
+      "notes": "Polished readable bridge and illumination sequence. The camera pans. No added silver stripe or intended cyclist yielding is certified.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "One continuous sixteen-second polished live-action film shot with natural real-time motion, stable identities and coherent object contact. A real red compact sedan with a narrow silver stripe drives along a quiet tree-lined road toward a broad stone railway bridge. A stationary wide side-view camera sees the approach, the shaded underpass and the sunlit exit in the same frame. The sedan approaches slowly from the left in sunshine, passes completely through the dark shade beneath the bridge, and emerges into warm sunlight on the right. A blue cyclist on a separate path pauses beside the bridge and resumes riding after the sedan has passed. Keep the car visible under the bridge through its open arch; show the changing illumination on its red paint without changing its identity. Film-quality golden-hour light, realistic foliage movement and wheel rotation.",
+      "seed": 81236,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 98.99812861799728,
+      "peak_gpu_allocated_bytes": 75411587072,
+      "generation_manifest_sha256": "f8e044a1e88d407cb1ec2f5bb76e96c12add33d7b555ff21fab7d7d05ef92f19"
+    }
+  },
+  {
+    "id": "ltx23_robot_box_inspection_s81236",
+    "title": "Robot places a box and responds to a nearby worker",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "89c1dbf47cd287ee44b7aba5d926c82ea05ae7b585ddbd08a4b2c5f835a7e7d4",
+    "preview_sha256": "1b34ee482ac5746bcd92fb39793414d67f47cfe7accbfd47d28341b5b624657c",
+    "preview": "assets/ltx23_robot_box_inspection_s81236.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_robot_box_inspection_s81236",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "89c1dbf47cd287ee44b7aba5d926c82ea05ae7b585ddbd08a4b2c5f835a7e7d4",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "3c890caca6e1492d1c04aeb829465bb4b93122c4f5d5cb7a3da3c63bea02cf1f",
+        "d023e63dacd5735097c98db1e008ab00bd39926d5c757228db3a574a2fd4cff4",
+        "677c1586a588a04ae8663b3a3c43eb787a131ee35f797fe63e44318287cc231f",
+        "b137e8cd38ebd3b97703f6095325b386a28e1ddd0f7380dffe157ac94349e6c6",
+        "07a8d598303f3793d55679d273297865ea3e75c127b7ee6a7476973fffae97f3",
+        "d6f1f08771dbfc923d276eb70d0d7156118508c1602f6ba625a1fc41ae3dde41",
+        "36b36966f8d057a265200cba5e04cb6b3c31fc651c81c8b15acae8372a2ce1e0",
+        "a9c8a4f5a8c8be675e0bb38a55301f46fc67bb3ba59c3afacb6b752baa5086fd",
+        "d5aa953bbf13be89a0bbae9573b17991653a3c902690cd6101a25984b7582e07",
+        "d92b70f5d41ed64615a3b4201c474f7ce9b5399396c7e1cffbb049d5c61825c7",
+        "42a95857310e0f846252428503004d86e221bbc0e1d6bbf69e3fbc1efb346dee",
+        "cbfff95346a73aeebe163f5cc6dc35ca03a813f50e47f4e4be149dbf5f37b9e5",
+        "5cf5054e8d735f8f68d8def90b72f27d6fe67b9b0fe55e4859ef96dd47bb6a79",
+        "8a6b0aa845dc95fbe0f712016570ff4dd4db7d2fded369e784a7a9bd1b3e32e8",
+        "e31f9decfbc60fc23ccb9f07795e0ad881c48e7be4cff93debfb829acebecbb6",
+        "6b1052cb9fd4286a07ad5f8c1f1189c6980afbb5ba3956eee3333d40c6f5b693",
+        "68b83494f8d5af7d1f2b19ab416b653265a089745976f97a564f7eb00ad9189a",
+        "a9868c1806e16ac9888979e6d804488e3611dc1df212b4d8b2fd972126afa79d",
+        "270d850b747acf51b1244146fe566fb1ad6dffad4c7a82573959584377c692d1",
+        "6c5bc61039591be076700dd04d39c1404a69ebfa7be98c0cf1f1d5bdc8c78cb4",
+        "454957e356ac5c62cee0ae165b87fa79b40b9e24981ae943675f8aecb6786852",
+        "3e6272d238b0064278ec6675bf5a5d8d794b6806cd00c72f7cda5d26159854b0",
+        "44cef74d942b77124b1c59b7778b4ee2db4300a0dc4eb2abc404e73e5717b9f0",
+        "e5f40b645beba16d3b064761322d9582fa63c3860b6879026d842873dadb6471"
+      ],
+      "contact_sheet_sha256": "5dae0e63e1d9fd5fb49961e372af63304195c8798ce6e7b69edb2d50e36d8bbd",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from actual sampled frames; exact contacts require denser checking.",
+      "approved": true,
+      "title": "Robot places a box and responds to a nearby worker",
+      "tracked_entities": [
+        "orange robot",
+        "white box",
+        "worker in red",
+        "central table",
+        "shelf"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            5.58
+          ],
+          "observed": "The robot lowers a white box onto the central table and raises its gripper."
+        },
+        {
+          "seconds": [
+            5.58,
+            9.04
+          ],
+          "observed": "The worker steps closer and gestures with a raised hand while the robot waits then lowers again."
+        },
+        {
+          "seconds": [
+            9.04,
+            16
+          ],
+          "observed": "The worker reaches near the box and the robot lifts and moves the box while he turns toward the shelf."
+        }
+      ],
+      "notes": "Polished generated factory sequence. Exact gripper contacts, safety and a successful shelf placement are not certified; this is visual source footage, not an executable robot trajectory.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "One continuous sixteen-second polished live-action film shot with natural real-time motion, stable identities and coherent object contact. In a spotless modern factory inspection cell, a large orange industrial robot arm with a broad two-finger gripper holds a single shoebox-sized white carton above a waist-high metal table. A technician in a red work shirt stands on the opposite side, with an empty shelf to his right. The robot lowers the carton onto the table and opens its gripper after the carton is supported. The technician turns the carton a quarter turn, examines its visible side, and gives a clear thumbs-up. The robot closes its gripper around the same carton, lifts it from the table and pivots toward the adjacent shelf. A stable wide composition keeps the robot base, gripper, technician, carton and shelf visible. Soft commercial industrial lighting, realistic rigid machinery and deliberate slow physical motions.",
+      "seed": 81236,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 97.99793923203833,
+      "peak_gpu_allocated_bytes": 75410014208,
+      "generation_manifest_sha256": "f8e044a1e88d407cb1ec2f5bb76e96c12add33d7b555ff21fab7d7d05ef92f19"
+    }
+  },
+  {
+    "id": "ltx23_lab_sample_case_s81236",
+    "title": "Scientists inspect a case before carrying it away",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "cddff199b3b9fbddbfa1a991290aa308c0b4bbf0d28e417e5319c5f402de7c8f",
+    "preview_sha256": "e64dac92caf7b60466e842c9e515b0784702fb623cdec9d6e2abf8014c180786",
+    "preview": "assets/ltx23_lab_sample_case_s81236.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_lab_sample_case_s81236",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "cddff199b3b9fbddbfa1a991290aa308c0b4bbf0d28e417e5319c5f402de7c8f",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "a02d94ad02c49b6dc7ecf8f15edd3f08bc123b249e170afd458ec62f6d0e842a",
+        "283ad9513ad1382a0fd9d987c9ed6094d103dca9f49a8ab56d4b19f590e402e0",
+        "2331c02c9924f92af594c7c6c2892efaa9c3b65475c342f479f995a0be24a69f",
+        "5a1204e2f0ec91c5dd75719d8a38849945d07b62ef505deaf5e077cc033b5466",
+        "7e25c00c087ee0df239c77ee3f981dceb61c889cc8ad6b12431360337fb9c4f4",
+        "841bc40fee8f5df7ec706a3f8ff01626a98669183629c733ad4c5a286f257bb3",
+        "dc3e28e788c981add2b23dde67cee49735f2becc35b04476f479205185102eee",
+        "83038f11d5c6c495e1a1852298f6e00c88bfc885fda1de9c7149ab512485c9f4",
+        "f0223e8589118c8d1b61c7e104b6154505ccbf61a28ab03cef61860a060792a9",
+        "57fae31f27e3947f75b20756dd1edf162950dcdff23607d94c01275e0bfc64a7",
+        "8216054ae8041871494aaba6f357362f2a7e24d5064225c3a6fe916688825f58",
+        "d794876f3aed714b676f6ded74b677dca40e0a0da17aa36abbf09b57a0b4c09a",
+        "46032cf709ee8729b1b76f8e35204d3712b54c86679a2abe1a64dfe619f5541b",
+        "ef82482156138a5df4e0c69edcc1161dd7dbde53ca9a678d2c5e44a1c209d825",
+        "51adbe590a4744cad869c4bb763f05217a4a86a8febaeed6e949bbd4a8a6be90",
+        "3183717219c08e07f3a842af4317d9087eaaa0e3e278f04692bf220377ae91b3",
+        "cdf6463ba433535a79dfc356571ded9e9aa567a7f190888fe6a9ebbb4aae7f14",
+        "70f8ac12f9cbd45ee796b9bdfba23760c42ba2b8e5052663f4b715c18e540604",
+        "bef979285699e39a3084c2aabe3fbb4039aa5f5bae85ac506a97210fe08cd169",
+        "81968d4a0287841ae3a403d553ba47a9183e07cd908a5d5c900c011774fd3734",
+        "73da20f0c706add36caf1ddbf787413e90912e981514c3e11beee49f915ab95b",
+        "a6fd67861e5d47b137fdecfd96f349d7328431f54369d43e0dd6d6d71c1f6b8d",
+        "06676527885fb288d9ce4076db327c9419dc13af7ac1e822198f718bd3e35cb9",
+        "c7d88a7b28aefa0456667a7061659cdeb8989d403f0d5656141823bd75dc9e0f"
+      ],
+      "contact_sheet_sha256": "f75a8e0a76499a65ec67d04b33bd69a7de95b0d1e222fe1e4b285fd802a00c47",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from actual sampled frames; exact contacts require denser checking.",
+      "approved": true,
+      "title": "Scientists inspect a case before carrying it away",
+      "tracked_entities": [
+        "scientist in white",
+        "scientist in navy",
+        "metal case with blue handle",
+        "notebook",
+        "laboratory table"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            4.88
+          ],
+          "observed": "The scientists share support on a metal case and lower it onto the table beside a notebook."
+        },
+        {
+          "seconds": [
+            4.88,
+            11.12
+          ],
+          "observed": "The navy-coated scientist works at the lid, raises it and closes it again."
+        },
+        {
+          "seconds": [
+            11.12,
+            16
+          ],
+          "observed": "He lifts the closed case and turns away while his colleague gestures toward the room."
+        }
+      ],
+      "notes": "Polished connected case-handling sequence with closer camera views. The internal sample identity and exact latch engagement are unknown.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "One continuous sixteen-second polished live-action film shot with natural real-time motion, stable identities and coherent object contact. In a bright modern materials-testing laboratory, a scientist in a white coat brings a closed transparent rectangular sample case with a blue handle to a colleague in a dark-blue lab coat. The colleague clears an empty space on a stainless table by sliding a notebook aside. The scientist sets the case on that clear space, releases the handle and opens its hinged lid. The colleague leans closer to inspect the large metal sample inside, then closes the lid and takes the case by its blue handle. The first scientist points toward a nearby testing cabinet as the colleague turns toward it. Film-quality clean lighting, a gentle camera dolly and clearly visible hands, case and notebook.",
+      "seed": 81236,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 99.04931055800989,
+      "peak_gpu_allocated_bytes": 75411587072,
+      "generation_manifest_sha256": "f8e044a1e88d407cb1ec2f5bb76e96c12add33d7b555ff21fab7d7d05ef92f19"
+    }
+  },
+  {
+    "id": "ltx23_bridge_drive_s81237",
+    "title": "Sedan exits bridge shade and continues along the road",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "e38562615bd0c111831e4bb9b142fadd83bf49466b4a98ecf91d816c4437be9f",
+    "preview_sha256": "ef6833e13bfc4fe69bf5daba79bf0105c61b1d7db1c4937a39bc23a6ce475d18",
+    "preview": "assets/ltx23_bridge_drive_s81237.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_bridge_drive_s81237",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "e38562615bd0c111831e4bb9b142fadd83bf49466b4a98ecf91d816c4437be9f",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "f646cc39811cb15e16e0674ac972709ee5cdec3a55e750304967a586ed9d0cba",
+        "816f5c01238fb9156a3d1b166c01fc4d9c06761715e0229d33981c3b00cb699a",
+        "4180a345aa16f782b34bb4c4d7b06ad79ad884d18ede3ca05766f496bd1bd9e3",
+        "18679b60f87a39e747b56974b22a65bfa716b5c77482b12f1835742341f8fa2f",
+        "05705a1a2d0fef161b2c9f9ac0a275c48c68728cd8f8401aa9a126409c49dd3c",
+        "a52188a6427ddd947f50c8d95a44b37a8d2321f68e8960345822685673b61895",
+        "e5000e7c47c9d4f26811adc921e2e0a4e3cb36813b1be5ce61b701e6f11d5166",
+        "8542070e415760e98a555b61ddde8eec4befe9805fea7155e2c2c754cf3e82a1",
+        "715d2a0fa493d9f0b7084fa3b39751d9d5eb66b86e93e359f6c00368678f9124",
+        "1f4fbc2190f43c861ed83ecae1b6766c944e5caa05ee5200342b10f8f629acef",
+        "ed12b17a1913011a5dac3a6b504c8b233319f0696d218759828dc9d09d1d4235",
+        "3b7c02ad1a1a2d339e03a1d229110b95ade0831a0fbb51d6fc32eebe07a033ca",
+        "d006e83dbed866fc15be31d0ee0138753a37ba7684efe71b651ccf74d7ae1b46",
+        "be390e3a1d29ca3616b01c97339d4c86cf996a75e65c1b8dd57e51040163d41e",
+        "069e701508fde3b492c1f3948024bace450180828b4db75fa4c223e1c30d3c27",
+        "37880319b29d55297924e03a19ca28d88abca0b1a8f23adbe8d580a359a6aa4b",
+        "308ddcb39b8ce0c70e5e5de009d4ede2dd18439735ca9901b8a74928c6873847",
+        "45acfef698f72f4c5ea33dbf2db9f88bb254d705ef843b02e3cc3faf98efa7ec",
+        "fad9d6b28d6b2ced03aea2e47141f1c64d32f5f6988ad5f3869fee35e4d34b11",
+        "23d27eaccf53e4dd63f5ba35f8251a9b54475ca8a4233691ad87abdd966e477e",
+        "59ce730cd153e6b44b7b5e233f45c773f43ac553c7fdd15bc2aed108bdb1681b",
+        "7505dd7c0274a34df6b3b72d822c9492d92413838fd590d4c1f1ab59e09a60f7",
+        "d8f21038125837fbbb08803b46d41bb6b50ab9894b3026f8212c9f74f5f37ea2",
+        "e5443f54a919e24697497b15e04b33aabbc0e172b724d20d34f869806c89d2b8"
+      ],
+      "contact_sheet_sha256": "a8774263eeade8574343562c08f3c58636deaf3af182d129b9b3f77b1766f34d",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from actual sampled frames; exact contacts require denser checking.",
+      "approved": true,
+      "title": "Sedan exits bridge shade and continues along the road",
+      "tracked_entities": [
+        "red sedan",
+        "stone bridge",
+        "cyclist",
+        "road"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            4.88
+          ],
+          "observed": "The car moves through the bridge arch in deep shade."
+        },
+        {
+          "seconds": [
+            4.88,
+            9.75
+          ],
+          "observed": "It emerges into sunlight while a cyclist remains visible on the adjacent path."
+        },
+        {
+          "seconds": [
+            9.75,
+            16
+          ],
+          "observed": "The camera pans with the red car as it continues away from the bridge."
+        }
+      ],
+      "notes": "Polished continuous driving sequence. The cyclist is not annotated as yielding and no added silver stripe is certified. Changing illumination is observed without assigning a paint-material change.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "One continuous sixteen-second polished live-action film shot with natural real-time motion, stable identities and coherent object contact. A real red compact sedan with a narrow silver stripe drives along a quiet tree-lined road toward a broad stone railway bridge. A stationary wide side-view camera sees the approach, the shaded underpass and the sunlit exit in the same frame. The sedan approaches slowly from the left in sunshine, passes completely through the dark shade beneath the bridge, and emerges into warm sunlight on the right. A blue cyclist on a separate path pauses beside the bridge and resumes riding after the sedan has passed. Keep the car visible under the bridge through its open arch; show the changing illumination on its red paint without changing its identity. Film-quality golden-hour light, realistic foliage movement and wheel rotation.",
+      "seed": 81237,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 98.29986098397058,
+      "peak_gpu_allocated_bytes": 75411587072,
+      "generation_manifest_sha256": "f8e044a1e88d407cb1ec2f5bb76e96c12add33d7b555ff21fab7d7d05ef92f19"
+    }
+  },
+  {
+    "id": "ltx23_robot_box_inspection_s81237",
+    "title": "Robot places a box, pauses, then lifts it after a worker gesture",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "1504a827dc51581c3700a3b30a3fe85150e764516cc736bfb53abfbdc3b81e39",
+    "preview_sha256": "9e28356c0387f7111ee0c09b1d4563d2ef7aeb4fb5773dcaa60d671ba0b33ef5",
+    "preview": "assets/ltx23_robot_box_inspection_s81237.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_robot_box_inspection_s81237",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "1504a827dc51581c3700a3b30a3fe85150e764516cc736bfb53abfbdc3b81e39",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "150b389f7deea32d0f8c1087ff12a1cdc47b6b75226d56760001a88733ce817f",
+        "15f1b1dd3639d08ab39fc28f436db5d4165251ecc1cc246e771f55a494a4dfc4",
+        "f4fd4b66ce2b1d343561b141ef1b0f57acb6e995def223fc87636ed7601eb21c",
+        "b5b27a663ada4cab81ff86be003a94a17fad510a649eb89ab77f5e859df3b5b9",
+        "b5f25b685f55a19a20906c511e3f4b8986d1609cb1c7c1f53c155127325920d5",
+        "86719734796552d7c570f60ceea5affb724573938fe2c2d5dc016504778374d4",
+        "7a5c9cd433d91cb642891e76f6ad4e6011c5786cf67c3a2cacf300bacf290965",
+        "41f1673fac74af9872f0dbb595df8248ec8e298959b7b793b9de7ff8a401817a",
+        "e6ea840fe3e90b601e26e1dac8d2752493199dcf3fa3f52aeb7cca57cecc8b0b",
+        "64758fd4d85e96e25f0972b21bc53218e022f03227c74d2a2e31543467faca7c",
+        "288798fc04313716f2d1a7efd61d9869937136d031e15b49aca9b71be3954114",
+        "7c53723858d5aa45aba66c041a933543c9b382f7aefa4c8aaf1ace5b75279607",
+        "7fe477467e6187059c373e796b192657e621da31c42095ac3145b414364dad07",
+        "9d46d8cba8848cef7efd3562cccc8ae2991748b3712ffd2ca8646d17ec1538f1",
+        "cc16ebab9f9b0b1870d51a7e2820d0cce9b79e458742c1629139726c15603e9f",
+        "794417bb1f468ef7afa4f8fa09795a356dd29f035fb4628aa01a8b867a63d8f8",
+        "386de347dfca7d786da5e1b800dfe8d80edc09a7f93401fb34b5562a679f195a",
+        "c2b20438027928746979ffd029a0ec452fcbaa69a3655dad244efad50407fc44",
+        "3a7b9c4f765402a830887aedf8c40cd2e4e8c8da7a31d96be859571ce7c9cbe8",
+        "cb372155050b68f83320c07b0ab23fdd570c6188b73f303af9a407c6c273d6be",
+        "7b878c3d1529a5f42d255a74118672464a94f9ef019c14e149b9077c1bb559bb",
+        "4f65dcf84d273e8dad7331e2ace2c0cffaf5c1fa07d243e3f66c01f473d6bc88",
+        "722e2d04f95f9698315db4c9f8f2b113a74d0e88242ebe4c73506bbdecef37a8",
+        "c86b0e54054b9d52d911258338a5c73ae6f918c5471dbfcc178048cd1eda86f5"
+      ],
+      "contact_sheet_sha256": "e35e2906c96370ff581b20b333e3e538d7f3e4c4ec289fa2e62d833125368a7f",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from actual sampled frames; exact contacts require denser checking.",
+      "approved": true,
+      "title": "Robot places a box, pauses, then lifts it after a worker gesture",
+      "tracked_entities": [
+        "orange robot",
+        "worker in red",
+        "white box",
+        "metal table",
+        "shelf"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            5.58
+          ],
+          "observed": "The robot lowers the white box onto the table, opens the gripper and lifts clear."
+        },
+        {
+          "seconds": [
+            5.58,
+            8.33
+          ],
+          "observed": "The worker raises a hand in a thumbs-up-like gesture as the robot pauses above the box."
+        },
+        {
+          "seconds": [
+            8.33,
+            16
+          ],
+          "observed": "The robot descends, grips and lifts the box, then moves it toward the shelving while the worker moves alongside."
+        }
+      ],
+      "notes": "Polished generated robot interaction. A safe robot path, stable detailed gripper mechanics and completed shelf contact are not verified; visual illustration only.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "One continuous sixteen-second polished live-action film shot with natural real-time motion, stable identities and coherent object contact. In a spotless modern factory inspection cell, a large orange industrial robot arm with a broad two-finger gripper holds a single shoebox-sized white carton above a waist-high metal table. A technician in a red work shirt stands on the opposite side, with an empty shelf to his right. The robot lowers the carton onto the table and opens its gripper after the carton is supported. The technician turns the carton a quarter turn, examines its visible side, and gives a clear thumbs-up. The robot closes its gripper around the same carton, lifts it from the table and pivots toward the adjacent shelf. A stable wide composition keeps the robot base, gripper, technician, carton and shelf visible. Soft commercial industrial lighting, realistic rigid machinery and deliberate slow physical motions.",
+      "seed": 81237,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 96.70707002200652,
+      "peak_gpu_allocated_bytes": 75410636800,
+      "generation_manifest_sha256": "f8e044a1e88d407cb1ec2f5bb76e96c12add33d7b555ff21fab7d7d05ef92f19"
+    }
+  },
+  {
+    "id": "ltx23_lab_sample_case_s81237",
+    "title": "Transparent blue-trimmed case is passed, opened and carried away",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "8adf3e1094782e6c8a2703dca85ebb90e12226ad0b18ab223aa94ee298cc8e10",
+    "preview_sha256": "2422b0f06aac2a864734d6723c406493fb8e073c77e1fd9522d192af05ea6b3e",
+    "preview": "assets/ltx23_lab_sample_case_s81237.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_lab_sample_case_s81237",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "8adf3e1094782e6c8a2703dca85ebb90e12226ad0b18ab223aa94ee298cc8e10",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "64d2a8919639347d0838282cdfd24e11513fe6450dcdd8dea9a35bc4dfed0ccf",
+        "ea3759d844c643140a6abaa07ffa1ffe40ab20bfea04dcbebd0563c3c2d14e4e",
+        "e11cbc0545fd4c619572e74628d80b089ea69f54c525fa832bf814b185f4dcc7",
+        "aa371b22e12fbdf4e31e6ae20e927309507e51e9fbf5554b5f83e779aaddef6f",
+        "0cafabcd8ffdd619aaa6117e9b040dcaeafcc4f85b82eb17f607717f6db1ffe2",
+        "c8c2534c4969eca1e107344e9e2e647b1eda0ca9eea03b6be8495e533fc32228",
+        "656569348ab979b923348a4d5f592071a3b6c8d941d7fd518e1971116aefe1ba",
+        "d81e645174908619b5d8ac3d4ac5a4042c49095600238f2c4bc98325b3847954",
+        "792fc82fc5b327df42647b06d2f71f35a6e8ec7bad5dbcb3d5feb56f7cf7e914",
+        "d6f6d98905d96aa1075adaf6fbe632ed9c0da145effec1ab5195e75527474d55",
+        "9607f643fbc7110d416369c1f764bb92c777f943f2d8c8b262ff130aff2877a8",
+        "2cd1a8e0544d3be77f790f7cede31786c9f682d73112ac6060a85ea757742cca",
+        "4c01b51f1c6b281d1e6fa2a28c6f226414ab24ebf07c7bd7afc0c4dd081ce9c2",
+        "97eb760fc38a1bf1ca371bbb50f89ea3eb942d13d5d301c3a5863f3627568b80",
+        "0868620ea4cb21e99c720bad3aa72811f69ab0057b6ce23fa7520680f105855d",
+        "cc1f0329ce01eedd32833a2e3573f5659f7ec6f07a47c9b51a1047e9a55eb9de",
+        "41d6a706dbe3c9edf0f4d342953f5df77aad63c4855b143986cb7c4f4d7939e1",
+        "ab3f946141acd87c9fe9027b8fe5ffab5c63eaad274c926a9c3bb60f2125608f",
+        "844b452ab92a510ee20e35dfa5263dc91de4e5b08cb442d0ac49796833bf48dc",
+        "8ed072f248bcc56e708161bd995808b51ead498a2fead750ed4397e8d66e3d8e",
+        "67360de5f6b25b61721b60c0fa31e58e1f3edd175187cc8a85abcacd20500733",
+        "974f0ac24375fa9dc40e6ae49f7e800bb96e1201407176133862f48342603b8d",
+        "6094daeb86a90d9cad6d1abb9e635a17d1eb6625584e6f95ca3d017d1e38dbda",
+        "cadb5863698813df2c89c1cee496d856f4b2b30ad85e8ae2d1310a54c9a8372b"
+      ],
+      "contact_sheet_sha256": "356c49473af42f264b205f131bca5f159608242f0d05e8afa729dd879a9390a3",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from actual sampled frames; exact contacts require denser checking.",
+      "approved": true,
+      "title": "Transparent blue-trimmed case is passed, opened and carried away",
+      "tracked_entities": [
+        "woman in white lab coat",
+        "colleague in blue coat",
+        "transparent case with blue trim",
+        "notebook",
+        "table"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            3.46
+          ],
+          "observed": "The woman hands the case to the colleague, who lowers it onto the table."
+        },
+        {
+          "seconds": [
+            3.46,
+            10.42
+          ],
+          "observed": "The colleague opens the lid, revealing a dark internal object, then closes it."
+        },
+        {
+          "seconds": [
+            10.42,
+            16
+          ],
+          "observed": "He lifts the closed case and walks away while the woman gestures beside him."
+        }
+      ],
+      "notes": "Polished connected handover and inspection sequence with close-up camera movement. Contents are unidentified; no biomedical sample identity is inferred.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "One continuous sixteen-second polished live-action film shot with natural real-time motion, stable identities and coherent object contact. In a bright modern materials-testing laboratory, a scientist in a white coat brings a closed transparent rectangular sample case with a blue handle to a colleague in a dark-blue lab coat. The colleague clears an empty space on a stainless table by sliding a notebook aside. The scientist sets the case on that clear space, releases the handle and opens its hinged lid. The colleague leans closer to inspect the large metal sample inside, then closes the lid and takes the case by its blue handle. The first scientist points toward a nearby testing cabinet as the colleague turns toward it. Film-quality clean lighting, a gentle camera dolly and clearly visible hands, case and notebook.",
+      "seed": 81237,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 97.58919472096022,
+      "peak_gpu_allocated_bytes": 75411587072,
+      "generation_manifest_sha256": "f8e044a1e88d407cb1ec2f5bb76e96c12add33d7b555ff21fab7d7d05ef92f19"
+    }
   }
 ]
