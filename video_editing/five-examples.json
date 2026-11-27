@@ -1,0 +1,144 @@
+[
+  {
+    "id": "gifts",
+    "title": "Two gifts at a party",
+    "source_id": "ltx23_gift_exchange_s81231",
+    "source_sha256": "7aa7dc52ab65a529dbf500ade0bb824c60766bad854889691458c1845b641896",
+    "before": "assets/ltx23_gift_exchange_s81231.mp4",
+    "history": [
+      {
+        "turn": 1,
+        "instruction": "r0: The man in green should look left out with folded arms only while he has no gift of his own. Once he receives his own gift, let him relax his arms and rejoin the conversation. Keep this condition as a standing instruction across later revisions."
+      },
+      {
+        "turn": 2,
+        "instruction": "r1: Preserve the gold gift with the red ribbon, and keep its original intended recipient, the man in navy. Do not change their clothes or the woman's burgundy dress."
+      },
+      {
+        "turn": 3,
+        "instruction": "r2: Any gift transfer must have a plausible source, continuous hand contact and a coherent owner afterwards. A newly needed gift may be brought from a nearby party table, but no gift should duplicate or appear from nowhere."
+      },
+      {
+        "turn": 4,
+        "instruction": "r3: Preserve all three identities, the warm party setting and the camera movement. Keep the start of the scene unchanged."
+      },
+      {
+        "turn": 5,
+        "instruction": "r4: I previously considered confetti when gifts are given, but I cancelled that idea. Do not bring confetti back for later gift exchanges."
+      },
+      {
+        "turn": 6,
+        "instruction": "r5: A person receiving a gift should release folded arms and prepare empty hands just before the handover. That preparation follows an actual handover and must not remain if the handover is removed."
+      }
+    ],
+    "request": "Give the man in green a gift too.",
+    "duration_seconds": 12.041666666666666,
+    "source_observations": "Three guests gather around a gold present with a red ribbon. The man in green ends the original shot with his arms folded.",
+    "model": "Qwen3-VL-8B with the revision LoRA, public Qwen3-VL-32B compiler, LTX-2.3 Retake",
+    "after": "example-assets/gifts-after.mp4",
+    "comparison": "example-assets/gifts-before-after.mp4",
+    "after_sha256": "2b200fceedc054ffbf899103a4c0b9a827ee398e7f913b614a8a861b87855ef4",
+    "instruction_to_editor": "From 4.0 to 12.04 seconds, the scene continues in the warm party setting with unchanged camera movement. The woman in the maroon dress, still holding the gold gift box with red ribbon, turns slightly toward the man in the dark jacket (man1) and hands it to him with a smile. The man in green (man2) remains standing with his arms folded and hand on hip, looking left, as per r0. At 5.0 seconds, a second gift \u2014 a silver box with a blue ribbon \u2014 is brought into the frame from a nearby party table by an unseen hand, placed on a small side table beside man2. At 6.0 seconds, man2 releases his folded arms, turns toward the table, and picks up the silver gift with both hands. He holds it steadily, smiling slightly, and begins to engage in conversation with the others. The original gold gift remains with man1, who holds it with both hands from 5.2 seconds onward. The woman\u2019s dress, man1\u2019s jacket, and man2\u2019s green sweater remain unchanged. No confetti appears. The scene maintains continuity: man2\u2019s arms are folded until the handover, and his gesture after receiving the gift is natural and relaxed.",
+    "verified_playback": {
+      "frames": 289,
+      "fps": 24.0,
+      "duration_seconds": 12.041666666666666,
+      "comparison_sha256": "4eaec27ad593a809ad8bd87de53e22b62c4a5e31141f02437a11d0f5a606cbfb",
+      "independent_alignment_mean_pixel_errors": [
+        2.089948892593384,
+        1.9233767986297607,
+        2.2746834754943848,
+        2.108494520187378,
+        2.3229048252105713,
+        2.0436315536499023,
+        2.349806070327759,
+        2.294978141784668
+      ]
+    },
+    "observed_result": "Watch the side table around 7\u20139 seconds. The man in green picks up a separate pale present with a blue bow and comes back. At the end he holds it while the man in navy holds the original gold present. The fine details of hand contact are difficult to judge."
+  },
+  {
+    "id": "robot",
+    "title": "Stopping a robot inspection",
+    "source_id": "ltx23_robot_box_inspection_s81237",
+    "source_sha256": "1504a827dc51581c3700a3b30a3fe85150e764516cc736bfb53abfbdc3b81e39",
+    "before": "assets/ltx23_robot_box_inspection_s81237.mp4",
+    "history": [
+      {
+        "turn": 1,
+        "instruction": "r0: After setting the white box on the inspection table, the robot waits for the worker to approve it before lifting it again."
+      },
+      {
+        "turn": 2,
+        "instruction": "r1: Keep the worker outside the arm\u2019s path and keep the white box, the workbench and the shelving in view."
+      }
+    ],
+    "request": "This time the worker gives a clear palm-out stop signal instead of approving the box.",
+    "duration_seconds": 16.041666666666668,
+    "source_observations": "The robot sets a white box on a table. A worker gestures, and the robot picks the box up again and carries it toward the shelving.",
+    "model": "Qwen3-VL-8B with the revision LoRA, public Qwen3-VL-32B compiler, LTX-2.3 Retake"
+  },
+  {
+    "id": "railway",
+    "title": "Waiting for the next train",
+    "source_id": "ltx23_platform_assistance_s81238",
+    "source_sha256": "ed1b182d014e177b064fa5a0fdb28a1c79789661be959043e5687f9d701437fb",
+    "before": "assets/ltx23_platform_assistance_s81238.mp4",
+    "history": [
+      {
+        "turn": 1,
+        "instruction": "r0: Keep the two brown suitcases separate. The older traveler carries her own case and boards using the rail."
+      },
+      {
+        "turn": 2,
+        "instruction": "r1: Keep the attendant by the train door and the younger traveler wearing the red backpack."
+      }
+    ],
+    "request": "Have the traveler with the red backpack decide to wait for the next train. Let the older woman board as before.",
+    "duration_seconds": 16.041666666666668,
+    "source_observations": "An older woman boards first. A traveler wearing a red backpack follows her through the same doorway.",
+    "model": "Qwen3-VL-8B with the revision LoRA, public Qwen3-VL-32B compiler, LTX-2.3 Retake"
+  },
+  {
+    "id": "studio",
+    "title": "Changing the portrait lighting",
+    "source_id": "ltx23_photo_studio_s81238",
+    "source_sha256": "e3c33604b24cb551cef31b1df756aaa412a5d9402de6d55df619fdcefafb80e6",
+    "before": "assets/ltx23_photo_studio_s81238.mp4",
+    "history": [
+      {
+        "turn": 1,
+        "instruction": "r0: Keep the model seated for the portrait. Show the effect of the assistant moving the light panel on her face."
+      },
+      {
+        "turn": 2,
+        "instruction": "r1: The photographer waits for the assistant to settle the panel before taking the next portrait. Keep the same people, camera and warm studio."
+      }
+    ],
+    "request": "For the next portrait, have the assistant hold the panel in front of the window instead of parking it against the wall.",
+    "duration_seconds": 16.041666666666668,
+    "source_observations": "An assistant moves a large light panel to the wall. The light across the seated model changes, and the photographer raises his camera again.",
+    "model": "Qwen3-VL-8B with the revision LoRA, public Qwen3-VL-32B compiler, LTX-2.3 Retake"
+  },
+  {
+    "id": "workshop",
+    "title": "A closed tool case",
+    "source_id": "ltx23_workshop_tool_s81238",
+    "source_sha256": "7ed2072bde8e16cc4cf8d0b5dcbc8df8f9649ba9541c1bdfd0c40462557f088c",
+    "before": "assets/ltx23_workshop_tool_s81238.mp4",
+    "history": [
+      {
+        "turn": 1,
+        "instruction": "r0: Keep the bicycle on its stand. The red-shirt mechanic only uses a tool after a colleague presents the open case."
+      },
+      {
+        "turn": 2,
+        "instruction": "r1: Keep the colleague in the blue apron watching from behind the bicycle."
+      }
+    ],
+    "request": "Have the arriving colleague bring a closed case and pass it straight to the mechanic. Leave it closed for the rest of the shot.",
+    "duration_seconds": 16.041666666666668,
+    "source_observations": "A colleague brings an open case to the mechanic, who takes a tool and reaches toward the bicycle.",
+    "model": "Qwen3-VL-8B with the revision LoRA, public Qwen3-VL-32B compiler, LTX-2.3 Retake"
+  }
+]

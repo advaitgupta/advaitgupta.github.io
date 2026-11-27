@@ -4020,5 +4020,415 @@
       "peak_gpu_allocated_bytes": 75411587072,
       "generation_manifest_sha256": "f8e044a1e88d407cb1ec2f5bb76e96c12add33d7b555ff21fab7d7d05ef92f19"
     }
+  },
+  {
+    "id": "ltx23_photo_studio_s81238",
+    "title": "A studio assistant moves a light panel before the next portrait",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "e3c33604b24cb551cef31b1df756aaa412a5d9402de6d55df619fdcefafb80e6",
+    "preview_sha256": "4f738a2aa11d662337948fb965577d99199174dae092c29fb35a67bc85e3709f",
+    "preview": "assets/ltx23_photo_studio_s81238.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_photo_studio_s81238",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "e3c33604b24cb551cef31b1df756aaa412a5d9402de6d55df619fdcefafb80e6",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "f218b736a7e8c0aa00466025da8b2011dbff9a44c9c97cb22e3d1a816425feac",
+        "d3a5976b70f1c970e8556e516a9d554f622d4d0a37aaf9f3e195932ad6b6d731",
+        "39b8ca7c484e67e3ee19bcf2ce4c52c740de4bd25f096d70df79aec24fc6e4e7",
+        "8ad78f25b236bbf466ac158cd98ef9f8c14918f56433f9e23c24b473cc8cdfa1",
+        "e27ca19fcd7ab8ff0a3315d2e4da94b0b724fddb4667a13f3bd947334f2ae027",
+        "98bd96ba6ad00f8f47d6dfb624128038ac73c5f60daf4eeb9443b324628bf275",
+        "885378940874159b53115bd904151033bd2bbe73d697f0599c8e16daf3c45573",
+        "2b972577fad6f8e50c8c69ebc96eb698a6e905b1418ad0428f5dcbf8f8ac156f",
+        "10bba7e2b1840456c277bc81cc92d4fed82a5bc0e89492b2765e8d3ae7497ba7",
+        "39537445f612f3a5effa3afbfad716934d71adf109668b08390150855eba1778",
+        "9483129a3cbeaadc2e6f1210dd3906733c771870e0ec2b39021ee95c5e46e819",
+        "f44cb4d290ab412bdb0a7d580099f8e5eb3ec4616476d70aecc41e37893e1cd5",
+        "b90b2f869e3c28263e60b6062a9b4bccf05a65baf5c54386446fb21619f9bb5b",
+        "35970de34fa5160539308cdf4ebbb0dea2b2c8385ee2a902cf72f95debf2d3ba",
+        "d09fb985d0a990ed3b7f322b9c015b86410f0cf9a365b33a2a9e3a5e9d54ccae",
+        "28dd2ce2495f750941e22f2a2e67e704e8e6f4f8fe5f77cd39a8e73b5ed17f1a",
+        "b2ff8605ac96463d7298adb74090cb84e5bf541a79ead0c80cccdf51e0fc0b9d",
+        "7e5c24c199e314fe74b32338077fd574bffea71ad0673c9ff5cdcb772ffcbf06",
+        "cf0a6fb4da0a2a2308f116520efd70bbca44d42e41047822dfcbc0c276dfbc8d",
+        "4ff67361ab2ede3afb0aaedade6c8fe77273ccce3c32e388767a5bdac1b4e7d4",
+        "a5e2f61095ee4ed521106574379f4c984bf847ca61c09a7595805b086e223c14",
+        "7913d84e02a9c62c58ef977c9d95d179ad4aef826d8ae3a5df1e84d3bc87dae2",
+        "c5e7070c140f95bf1737f9b925dced8c7e06aa77304e14b433a9512e4dfe759b",
+        "280d5c095537f0d587db8e8278cb941e49c37e5eb68ad1169ca76358b08e2e2f"
+      ],
+      "contact_sheet_sha256": "980935c46c1b1f7c94f12af050228fdd0e9ec4664d6250fe261289826c3996ce",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from actual sampled frames; exact contacts require denser checking.",
+      "approved": true,
+      "title": "A studio assistant moves a light panel before the next portrait",
+      "tracked_entities": [
+        "seated woman in burgundy",
+        "photographer in black",
+        "assistant in blue",
+        "large pale diffusion panel",
+        "camera",
+        "window",
+        "backdrop"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            2.79
+          ],
+          "observed": "The photographer holds a camera near his face while the assistant holds the large panel beside the seated model."
+        },
+        {
+          "seconds": [
+            2.79,
+            9.04
+          ],
+          "observed": "The assistant lifts and rotates the panel, moves it toward the back wall and rests it there; the pattern of light on the seated model changes during the movement."
+        },
+        {
+          "seconds": [
+            9.04,
+            16
+          ],
+          "observed": "The photographer raises the camera again, lowers it and walks toward the seated model while the assistant stays near the panel."
+        }
+      ],
+      "notes": "Polished coherent studio sequence with three stable people, moving equipment and visible lighting changes. The physical correctness of the illumination and the precise image shown on the camera screen are not certified.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "Photorealistic moving footage, natural real-time pace, exactly sixteen seconds with several connected actions and stable people and objects. One cinematic continuous medium-wide shot inside a beautifully lit professional portrait studio. A model in a burgundy dress sits beside a cream backdrop, a photographer in black holds a camera, and an assistant in a blue shirt holds a large white diffusion panel between a window and the model. The photographer lowers the camera and gestures toward the window. The assistant moves the panel away and leans it safely against the wall, revealing a warmer, harder patch of sunlight across the model. The model turns her face slightly into the light. The photographer lifts the camera, takes another portrait, then lowers it to show the screen to the model. Keep the three identities and panel position continuous. Realistic studio detail, attractive cinematic light and visible purposeful movements, no slideshow or montage.",
+      "seed": 81238,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 95.70428725902457,
+      "peak_gpu_allocated_bytes": 75410538496,
+      "generation_manifest_sha256": "fd6d80f57c692cabbd6f78c6e08bb456fd16d6bd770e345629f6ede6c8dd14f3"
+    }
+  },
+  {
+    "id": "ltx23_cafe_spill_s81238",
+    "title": "Diners move their menus while a waiter clears a wet table",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "dfd5438b5754e1b0974fa046b7e9b5e666c84aa99534b1628648f037d051ca97",
+    "preview_sha256": "e554fa91f5826372ff0644bcb75cd975866953f2df171b5849a2eee2206d3441",
+    "preview": "assets/ltx23_cafe_spill_s81238.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_cafe_spill_s81238",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "dfd5438b5754e1b0974fa046b7e9b5e666c84aa99534b1628648f037d051ca97",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "e95b262e80fb6e02112ea7263cc6000651f4ac5e2a618606dbebf5a4fc7c181e",
+        "a71f73570509974e0a68ea36f30918847f233e999475385fbefb08f9f78e9bbf",
+        "6bf1a6956e0917b422b4c76716a78be3859e6e226bbca5fd21af0024f3df507a",
+        "bffc5e2d4e3443900cce14f66d8a1d18230ef3665648105b203f005e6736cdb8",
+        "cb0616b7a3cdbc1df53f7abbb5303813fe95c359e5470d88526352670d28b3d9",
+        "4337748abd1306aa8d592c665122dba54f4485dbc923688a79b5a14a82579aeb",
+        "94baa1f6037891bfc06e377e2bc8e05f63c916a33ca778cee35a4c40f96d92d2",
+        "cd74bbe6705e1e75706dde844fc236e19adf151e256d1515d11f9dd749d0ce5e",
+        "2a766a8713921d97d42d465a3fc272cb06a833ed2680e332b31ad73e8fdbb548",
+        "b27a4a2648fc61c0ea39f07950211b7d0bdaf979ead3579440480b00eeed527e",
+        "6354609b0622c01fc8656f05b63d09943e18dcb010d2a19c8921fc67597f85d5",
+        "5aabe5083c64ade1b61b80733cc877ce5a829973d11b99affc7bd600c976dfcc",
+        "6071ce331f5d8b764ec2fca8e7b3073d587ef7539980d0f4f888496190ec70d3",
+        "4af59f1b00197ac0b6b0a16dfc5e7728665543b59e39f7730eaefb2c5a0982c3",
+        "52aba94afb0eca330b3f5511bfce8504f25dafccdcc7209f05b5b3105ad79cec",
+        "0b32d566831c11bf8ad3e2c0ed9fdfb8f1f914c3d7e5e9d09a30c1559d141081",
+        "1130df934a3e29380de31df21d388775da1a5a896e9fd4c1f71bc2699bdfdbe2",
+        "3d8e047c67a17f1ce8c15896ef54d243eb183f679dd21d7c03f8c08601e8d676",
+        "38831745cb3a0a28370998cad3d7df90cdaa39beba2f0fef9c200ee6d8c5b63b",
+        "0a8ebcfed880f79e931219fbf83b845e76f1d9bd568664b7c160edd50d854286",
+        "2f4686e65d52b6bd6426b84f4b850d0470c43b4aad27ab413b35721a7c6e2f3c",
+        "01a16dad8bef06cbfeb817a7bc2ac3041652d6147a923c2e04d5b96472da5e5b",
+        "eb558bda0e6628f0bbc954bbde530e6084d9c06c6a2ffad15c38532d0c428f03",
+        "e7f6ce02b9455fafd916facf5c7f3e2837f099d5b3f9d8304809800d48c27f18"
+      ],
+      "contact_sheet_sha256": "66b30a2ae19305e92f5281d78a803c0dd0c9c0deb3a0c9533f8fea56b3213730",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from actual sampled frames; exact contacts require denser checking.",
+      "approved": true,
+      "title": "Diners move their menus while a waiter clears a wet table",
+      "tracked_entities": [
+        "woman in ochre blouse",
+        "man in navy shirt",
+        "waiter in white shirt",
+        "menus or books",
+        "drinking glass",
+        "white cloth",
+        "wet table surface"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            4.88
+          ],
+          "observed": "The waiter reaches across the table and steps back; the woman lifts and opens a menu or book while the man remains seated with a glass nearby."
+        },
+        {
+          "seconds": [
+            4.88,
+            9.75
+          ],
+          "observed": "The woman and waiter reach toward the table, then the woman lifts the book again; a wet area is visible on the table as the camera moves closer."
+        },
+        {
+          "seconds": [
+            9.75,
+            16
+          ],
+          "observed": "The man moves his menu, and the waiter leans in with the white cloth to wipe the table before bending down and rising."
+        }
+      ],
+      "notes": "Polished moving three-person interaction. The sampled frames do not establish the initial tipping of the glass or the cause of the wet surface; do not label the requested spill event as observed. The distinction between book and menu and precise liquid quantity remain unresolved.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "Photorealistic moving footage, natural real-time pace, exactly sixteen seconds with several connected actions and stable people and objects. One continuous polished live-action film shot at a stylish outdoor cafe in warm afternoon light. A woman in an ochre blouse sits opposite a man in a navy shirt. A waiter in a white shirt stands nearby holding a folded white cloth. The man reaches for a menu and accidentally nudges his small glass of water, tipping it onto the table. The woman quickly lifts her book away from the spreading water. The waiter leans in, sets the glass upright and wipes the spill with the cloth. The man moves the menu to the dry side and the woman sets the book back on the dry table. Keep exactly these three main people and one tipped glass, show continuous hand contact and a visible wet area. The camera slowly tracks sideways, keeping the table and all participants visible.",
+      "seed": 81238,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 96.00107536197174,
+      "peak_gpu_allocated_bytes": 75410636800,
+      "generation_manifest_sha256": "fd6d80f57c692cabbd6f78c6e08bb456fd16d6bd770e345629f6ede6c8dd14f3"
+    }
+  },
+  {
+    "id": "ltx23_workshop_tool_s81238",
+    "title": "A mechanic takes a tool from a colleague before closing the case",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "7ed2072bde8e16cc4cf8d0b5dcbc8df8f9649ba9541c1bdfd0c40462557f088c",
+    "preview_sha256": "f3a309937d09776f4af72faf98bb6dda064f625be8b2e5cb992be09aa0b7d440",
+    "preview": "assets/ltx23_workshop_tool_s81238.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_workshop_tool_s81238",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "7ed2072bde8e16cc4cf8d0b5dcbc8df8f9649ba9541c1bdfd0c40462557f088c",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "dced012022b818d1cecd855e09e46a523ac815a8c0d50f7146966425dd9b3554",
+        "caf0dac44adc68ea33df54de8d66136d6443e9353a9191bbf871eae49b2ccb5d",
+        "30c72e54ff934b628b37eac87313d2c1f36a48b9c1c004ce70a8d2e954c0d2f3",
+        "d71bc1c1b9e33f8557de98ac0d74bfc0f033b384f356d82cf6b05892be77c522",
+        "33d2532a5b59b454180055551b341ee95746c8b98fd0d34e57a619d66606e018",
+        "3d33d7d67d480e02a5bf86bd1606d2903b46b9f93023ed5ffbc590102a57ba18",
+        "42b20e56ebe8d920649fbf6334de5dfb6440f68a12b9d006da03f44701b6cb3b",
+        "6041a0c3e342b802221978c7d21c447808e3baab465f3959a8b64cadd93cf278",
+        "4ad4e78676766d1607614cbfef66f40e1b7f53bcae9937f4b15f3d179548e572",
+        "744ff56bf9d52cd1ca309c033cbc5bdf767399fa76981abccc182d2aa400d85e",
+        "a2d808a9c7f5c78ebbce96652b22f46b20abf8cc14a93ccd4236e305b93ff56c",
+        "f2a629013fbe429e7db9b37d036aef8aa2384cffd46871fcf9742d900bb16e61",
+        "ab2cd4bd678241921a768c0429e4b9d2496b6629a8e78446846566e4cf009a73",
+        "fdfd85f10608c2f6b2a1bd7921f29ae347146a419d789c54a3c293cd3d3af7cb",
+        "528e66a6be518ec143cd53ca7873edf31a3e69fa82a108a14f84ec8072f6b300",
+        "be8fe9e27b7630eafe6c92eaec0be616593cc06f346160059db860015867ea89",
+        "f2c385bb84165f364012538bc78e1bf59cddb44d213061b0143294420beb9131",
+        "b268a0e88e16baf0a87bfc4463f4bb26f5d5230cbc122e51023a376a84f7b1f4",
+        "3e8989467d280bc4454fb2f9161e8654a7005eeff6593e94db170166942f6ac9",
+        "b88ebbcf33d10bc35fcd84fbb228a0af93107f1a38e8b383218016fdcaa5a95c",
+        "b461123b82b153baf08386f1cca6bcedf25c3cb4e3f6a1a609de6c7968d65859",
+        "244c8b522c51f4788ba9772bd279089f4e952fe4313a0d393a56e77b58a6fb26",
+        "0455dd1b7a3d5df858a5ccc87f6598ddfcfda881df556087d103441670039382",
+        "d0182afcade74a776c89ee9237412c8496d843ed91f0774ba044b56719ab42cb"
+      ],
+      "contact_sheet_sha256": "0b53104058febf8febc7677acbb6f41bdb6f2f9e2dba1bff6b11aa6d98df8726",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from actual sampled frames; exact contacts require denser checking.",
+      "approved": true,
+      "title": "A mechanic takes a tool from a colleague before closing the case",
+      "tracked_entities": [
+        "mechanic in red shirt",
+        "observer in blue apron",
+        "arriving colleague in navy",
+        "bicycle on repair stand",
+        "metal tool case",
+        "small silver hand tool"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            4.17
+          ],
+          "observed": "The red-shirt mechanic gestures beside the bicycle; a blue-apron colleague stands behind him."
+        },
+        {
+          "seconds": [
+            4.88,
+            10.42
+          ],
+          "observed": "A third colleague enters from the left carrying an open tool case. The mechanic reaches into it and lifts a small silver tool."
+        },
+        {
+          "seconds": [
+            10.42,
+            16
+          ],
+          "observed": "The mechanic brings the tool toward the handlebar area, then lowers his hand toward the case and closes its lid while another person supports it."
+        }
+      ],
+      "notes": "Polished moving workshop scene with three stable people, despite the prompt requesting two. The case arrives open and is held, rather than being set on a bench. Fine tool contact and exact return into a particular compartment remain unresolved from sampled frames; no mechanical repair success is asserted.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "Photorealistic moving footage, natural real-time pace, exactly sixteen seconds with several connected actions and stable people and objects. A sixteen-second cinematic live-action medium-wide shot in a clean, beautifully lit bicycle workshop. An experienced mechanic in a red work shirt stands beside a bicycle on a repair stand. An apprentice in a blue apron arrives holding a closed metal tool case with both hands. The apprentice sets the case on a nearby bench and opens it. The mechanic takes one silver wrench from the open case, uses it briefly at the bicycle handlebar, then hands the wrench back to the apprentice. The apprentice places the same wrench back in the case and closes the lid. Make each exchange and object support readable, with no additional duplicate wrench. The bicycle stays on the stand. Natural hand motion, warm side lighting, realistic faces and a gentle camera push toward the workbench.",
+      "seed": 81238,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 95.95355642103823,
+      "peak_gpu_allocated_bytes": 75411587072,
+      "generation_manifest_sha256": "fd6d80f57c692cabbd6f78c6e08bb456fd16d6bd770e345629f6ede6c8dd14f3"
+    }
+  },
+  {
+    "id": "ltx23_platform_assistance_s81238",
+    "title": "Travelers and an attendant board a train with separate suitcases",
+    "media_type": "photorealistic_generated",
+    "source": "https://huggingface.co/Lightricks/LTX-2.3",
+    "credit": "Generated locally with Lightricks LTX-2.3; prompt authored for this study",
+    "source_sha256": "ed1b182d014e177b064fa5a0fdb28a1c79789661be959043e5687f9d701437fb",
+    "preview_sha256": "b2ed6371316ba2dc88f4b8ae1ff787fbefbed2175104186f352a60f11aa1e6f5",
+    "preview": "assets/ltx23_platform_assistance_s81238.mp4",
+    "duration_seconds": 16.041666666666668,
+    "frames": 385,
+    "source_only": true,
+    "review": {
+      "id": "ltx23_platform_assistance_s81238",
+      "reviewer": "assistant_direct_visual_review",
+      "source_sha256": "ed1b182d014e177b064fa5a0fdb28a1c79789661be959043e5687f9d701437fb",
+      "reviewed_actual_frames": true,
+      "review_frame_sha256": [
+        "70a8632386ed1f5d3a3ba7d3a0785e16a3e29645b3b0bcb641538f029e537108",
+        "b836a6da6519b6a8af6efc6877e3b0a22f152690e5be58bb9d15705b2459c4a1",
+        "95e41067730ffdea913b7c412d1d5679a3f064c3825d075985678e79caf4f18a",
+        "41750f3f0c6aeedf7b9a512812dde5c3d869d4617871d3028248cf275086fd58",
+        "30421ec7bede78a8ed4080d77921932d2b113360d0314c701de968c399f15d72",
+        "e15e175e6d8f5b0f09fdf9f7ab23b109c656270600a0e51104f209413f7fca0c",
+        "fac383208c7af695f867879bf3a2c09cf3d1af8f333ea9774ef5ae0ba2aa757f",
+        "b53cb630470aeb89795f5aa54ccda6d2a55fba7e895514765e7c28a9beb3850d",
+        "08dba52dc32bd1177dcb6379d48d217d4c619c096211780deb093d5ebe4099d8",
+        "d5ef3cf771560c889aa9671d1497bf6036de9563fecdd07f7ca7012238419000",
+        "cdc34b7c4be38ee130b75e135b8174c5b62cd9429484451973abe9fed07b04fd",
+        "26d3cbc0b3b4f3999ec1d41082ad186207d88480624395f83bc16132b18238ff",
+        "2893c68513a7ce2f75e54d4f647cff223b0aa685bc3c7744a9432188b83ea475",
+        "d4c6f4597c07458974a8a35a7a4ee480d23e4cd717cb92ff873751cc65af1320",
+        "7d21ef4543e8a1cd1f3e87ca68d2dba001e5f5a86fd300dace0fb92065bbd69a",
+        "6605f7af02372ae18c8e2275991fd9c775cb25565e9fe66cca9633c0bff3c08f",
+        "37b8afad2a38664409b02ee6fa80e9b5237f6b4c887ed4db010bb683354dec8a",
+        "c6cb3cb4323d8940d74ffea3e26924ca9e23e00f4555e78078cef25ed0a35b0e",
+        "e22b325e0ec947e713b6c11fe3d0f8918bb4975f4309c661dc4b57b700deccab",
+        "fea8654fbfbf210b6f20871856c5822af9c9e9c3ed1383e5363a08616c849d6e",
+        "1f607a1350591afea91af0c24c0acd253cd1d727e46e387db864aa68ce807423",
+        "63532e1fcabe8a85e1638e3b9ca2cf4dab7287ecc90bc8499e046f17c35afb75",
+        "e7731c8fa6ad6648091753bd005e864857f94af780809d63862a4554c6df5c3e",
+        "2257fc350740233a2692644879f3bbab309ed7176ceffd0e205e4f1421f1b4d9"
+      ],
+      "contact_sheet_sha256": "91af6877304d514a172fbc1baecad1391553dce19f2f1497ea422937badc67d4",
+      "selection_uses_our_model_success": false,
+      "reviewed_model_edit_outputs": false,
+      "temporal_annotation_precision": "Coarse intervals from actual sampled frames; exact contacts require denser checking.",
+      "approved": true,
+      "title": "Travelers and an attendant board a train with separate suitcases",
+      "tracked_entities": [
+        "older woman in teal coat",
+        "traveler with red backpack",
+        "standing platform attendant",
+        "second attendant near train door",
+        "two brown suitcases",
+        "stationary train and handrail"
+      ],
+      "observed_action_stages": [
+        {
+          "seconds": [
+            0,
+            3.46
+          ],
+          "observed": "The woman and younger traveler approach the train; one attendant stands beside the door and another emerges carrying a separate suitcase."
+        },
+        {
+          "seconds": [
+            3.46,
+            8.33
+          ],
+          "observed": "The front attendant gestures or leans toward the travelers, then turns back toward the open train doorway with his suitcase. The woman still holds her own suitcase."
+        },
+        {
+          "seconds": [
+            8.33,
+            16
+          ],
+          "observed": "The attendant boards, followed by the woman using the doorway rail while lifting her own suitcase; the traveler with the red backpack follows."
+        }
+      ],
+      "notes": "Polished connected boarding sequence with four stable people and two suitcases. This is not a verified handover of the woman's suitcase: the attendant carries a separate case, and she retains hers. Do not use the generation prompt's requested baggage transfer as a label.",
+      "polished_appearance": true,
+      "visible_subject_motion": true,
+      "connected_interactions": true,
+      "identity_continuity": true,
+      "action_readability": true
+    },
+    "generation": {
+      "model": "Lightricks/LTX-2.3",
+      "variant": "22b-distilled-1.1",
+      "model_checkpoint_sha256": "b33b7fe4bbfe084f484be4aaf90b0f1d95dca20d403ac4c0e037eb8c4f0af7cc",
+      "code_commit": "9377758131b1ffde4b7f766804590a6617bf2ab9",
+      "prompt": "Photorealistic moving footage, natural real-time pace, exactly sixteen seconds with several connected actions and stable people and objects. A cinematic continuous side-tracking shot on a clean railway platform beside a stationary train with an open door. An older woman in a teal coat approaches carrying a brown suitcase. A railway attendant in a navy uniform stands at the door, and a younger traveler in a tan jacket waits behind her with a red backpack. The attendant steps down, takes the brown suitcase from the woman, and places it on the train floor just inside the open doorway. With her hands free, the older woman uses the handrail and steps into the train. The younger traveler waits until she is inside, then follows with the red backpack. Keep the suitcase visible and supported through the handover and placement, with stable identities and no duplicated travelers. Warm morning light and natural human movements, visually clear boarding sequence.",
+      "seed": 81238,
+      "prompt_is_ground_truth": false,
+      "native_generated_frames": 385,
+      "native_fps": 24,
+      "generation_seconds": 96.34130265499698,
+      "peak_gpu_allocated_bytes": 75410014208,
+      "generation_manifest_sha256": "fd6d80f57c692cabbd6f78c6e08bb456fd16d6bd770e345629f6ede6c8dd14f3"
+    }
   }
 ]
