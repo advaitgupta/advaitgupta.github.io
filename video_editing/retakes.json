@@ -88,5 +88,25 @@
     "status": "pending",
     "observation": "",
     "video": null
+  },
+  {
+    "id": "ltx23_robot_box_inspection_s91508",
+    "family": "robot_box_inspection",
+    "seed": 91508,
+    "generation_prompt": "One continuous sixteen-second polished live-action film shot with natural real-time motion, stable identities and coherent object contact. In a spotless modern factory inspection cell, a large orange industrial robot arm with a broad two-finger gripper holds a single shoebox-sized white carton above a waist-high metal table. A technician in a red work shirt stands on the opposite side, with an empty shelf to his right. The robot lowers the carton onto the table and opens its gripper after the carton is supported. The technician turns the carton a quarter turn, examines its visible side, and gives a clear thumbs-up. The robot closes its gripper around the same carton, lifts it from the table and pivots toward the adjacent shelf. A stable wide composition keeps the robot base, gripper, technician, carton and shelf visible. Soft commercial industrial lighting, realistic rigid machinery and deliberate slow physical motions. Let the camera see the technician\u2019s hand rotate the carton on the table. Hold a clearly readable thumbs-up, with the gripper separated from the supported carton, before the gripper comes back.",
+    "method": "Video generation guided by four frames of an earlier take and one new inspection image",
+    "status": "pending",
+    "observation": "",
+    "video": null
+  },
+  {
+    "id": "ltx23_gift_exchange_s91509",
+    "family": "gift_exchange",
+    "seed": 91509,
+    "generation_prompt": "A single medium-wide, eye-level, continuous 12-second live-action shot in an elegant party room. On the left a man in a navy-blue blazer is waiting with empty hands. A woman in a burgundy dress walks directly up to him, carrying a single gold present tied with a red ribbon. On the far right, a man in a forest-green sweater stands two full arm lengths away from them beside a window. He remains at the window the entire time and watches from that distance. The woman faces the navy blazer, extends the present directly into his two hands, opens her fingers, takes a full step back with both empty hands visible at her sides. The man in navy draws the box against his own chest and holds it there alone for the rest of the shot. The man in green watches from the window, looks down disappointed and folds his empty arms across his chest. All three remain visible, including all six hands. Stable camera, warm film lighting, natural body movement and soft party conversation.",
+    "method": "Video generation guided by three reference images",
+    "status": "pending",
+    "observation": "",
+    "video": null
   }
 ]
