@@ -336,5 +336,36 @@
       12
     ],
     "release_detail": "retake-videos/ltx23_gift_exchange_s91510-release.jpg"
+  },
+  {
+    "id": "ltx23_photo_studio_s91511",
+    "family": "photo_studio",
+    "seed": 91511,
+    "generation_prompt": "Photorealistic moving footage, natural real-time pace, exactly sixteen seconds with several connected actions and stable people and objects. One cinematic continuous medium-wide shot inside a beautifully lit professional portrait studio. A model in a burgundy dress sits beside a cream backdrop, a photographer in black holds a camera, and an assistant in a blue shirt holds a large white diffusion panel between a window and the model. The photographer lowers the camera and gestures toward the window. The assistant moves the panel away and leans it safely against the wall, revealing a warmer, harder patch of sunlight across the model. The model turns her face slightly into the light. The photographer lifts the camera, takes another portrait, then lowers it to show the screen to the model. Keep the three identities and panel position continuous. Realistic studio detail, attractive cinematic light and visible purposeful movements, no slideshow or montage. Keep the window, wall, model and photographer in the same composition. End with the photographer turning the rear of the lowered camera toward the seated model, who looks at its screen. After she turns into the stronger light and he takes the photograph, he walks to the seated model\u2019s side. They lean their heads toward the same small screen. He rotates the camera so the rear LCD faces her eyes at arm\u2019s length. She looks directly at it. End with both studying the photograph.",
+    "method": "LTX-2.3 with four source-generation guides",
+    "status": "mismatch",
+    "observation": "The photographer jumps between the window and his shooting position. The panel is already down before the cue, then reappears over the window. The assistant disappears in the final part of the shot.",
+    "video": "retake-videos/ltx23_photo_studio_s91511.mp4",
+    "expected_actions": {
+      "cast": "The seated burgundy-clad model, photographer and blue-shirted assistant remain distinct.",
+      "cue": "The photographer lowers the camera and gestures toward the window before the panel is put away.",
+      "panel": "The assistant moves the diffusion panel away and rests it against the wall.",
+      "lighting": "A brighter, harder patch reaches the seated model as she turns toward the changed light.",
+      "ending": "The photographer raises the camera for the next portrait, lowers it and visibly shows its screen to the model.",
+      "continuity": "The studio, people and panel position remain consistent throughout the continuous shot."
+    },
+    "source_sha256": "6ad331909b4b4a2d643948db8d048f2da76b8fd3b4cde267911bd2d38adaddae",
+    "fps": 24.0,
+    "duration_seconds": 16.041666666666668,
+    "evidence_seconds": [
+      0.75,
+      1.0,
+      1.25,
+      2.75,
+      9.5,
+      10.0,
+      10.25,
+      16.0
+    ]
   }
 ]
