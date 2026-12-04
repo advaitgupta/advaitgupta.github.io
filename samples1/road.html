@@ -1,15 +1,15 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Moving the puddle always moves the splash. Whether it moves the slowdown depends on the driver’s first instruction."><title>Puddle crossing · Video revision samples</title><link rel="stylesheet" href="style.css"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="The crew waits for a slow pass on a dry road. That shot makes sense for one driver’s instructions, even though the puddle is gone."><title>Puddle crossing · Video revision samples</title><link rel="stylesheet" href="style.css"></head>
 <body><a class="skip" href="#sample">Skip to sample</a>
 <header><div><h1>Video revision samples</h1><p>Five filmed scenes. For each one, read two possible first instructions and see how they change the answer to the same later request.</p></div></header>
 <nav aria-label="Choose a sample"><div><a class="sample-link" href="./"><img src="stills/gift.jpg" alt="" width="84" height="56"><span>Gift exchange</span></a><a class="sample-link" href="robot.html"><img src="stills/robot.jpg" alt="" width="84" height="56"><span>Pallet stack</span></a><a class="sample-link" href="road.html" aria-current="page"><img src="stills/road.jpg" alt="" width="84" height="56"><span>Puddle crossing</span></a><a class="sample-link" href="kitchen.html"><img src="stills/kitchen.jpg" alt="" width="84" height="56"><span>Rice service</span></a><a class="sample-link" href="volleyball.html"><img src="stills/volleyball.jpg" alt="" width="84" height="56"><span>Volleyball pass</span></a></div></nav><main id="sample">
-<div class="heading"><p class="meta">Driving &nbsp;·&nbsp; V11 &nbsp;·&nbsp; 12.0 seconds</p><h2>What makes the SUV slow down?</h2><p>Moving the puddle always moves the splash. Whether it moves the slowdown depends on the driver’s first instruction.</p></div>
+<div class="heading"><p class="meta">Driving &nbsp;·&nbsp; V11 &nbsp;·&nbsp; 12.0 seconds</p><h2>What makes the SUV slow down?</h2><p>The crew waits for a slow pass on a dry road. That shot makes sense for one driver’s instructions, even though the puddle is gone.</p></div>
 <div class="content"><div class="footage"><figure><div class="media-wrap"><video id="source" controls playsinline preload="metadata" poster="stills/road.jpg" aria-label="Puddle crossing, original footage"><source src="clips/road.webm" type="video/webm"><source src="clips/road.mp4" type="video/mp4"><a href="clips/road.mp4">Open the original MP4</a></video></div><figcaption class="caption"><strong>Original footage</strong><span><a href="clips/road.mp4" download>Download MP4</a> &nbsp;·&nbsp; <a href="https://www.pexels.com/video/1690137/">Pexels</a></span></figcaption></figure>
 <p class="scene">A white SUV drives through standing water on a dirt track. Muddy water rises beside its tires, and the ruts are still rippling after it passes the camera.</p><details class="timeline"><summary>Moments to watch</summary><ol><li><a href="clips/road.mp4#t=0" data-seek="0" aria-label="Play source from 0 seconds">0:00</a><span>White SUV enters the flooded part of a dirt track.</span></li><li><a href="clips/road.mp4#t=3" data-seek="3" aria-label="Play source from 3 seconds">0:03</a><span>The SUV drives toward camera and pushes muddy water aside.</span></li><li><a href="clips/road.mp4#t=8" data-seek="8" aria-label="Play source from 8 seconds">0:08</a><span>It exits close past the camera; rippled wet tire ruts remain.</span></li></ol></details></div>
-<div class="steps"><section class="turn"><h3>1. Give the first instruction</h3><p class="hint">A and B are two separate editing sessions. The user gives one of these instructions.</p><div class="pair"><div class="branch a"><h4>A · Slow for water</h4><blockquote>For the test, slow the SUV at the first patch of standing water and return to the approach speed after the rear tires clear it.</blockquote></div><div class="branch b"><h4>B · Slow on this stretch</h4><blockquote>For repeatability, slow the SUV over this fixed stretch of the track and return to the approach speed at its end.</blockquote></div></div></section>
-<section class="turn"><h3>2. Ask for the same change</h3><blockquote class="request">“Move the puddle closer to the camera and leave the original stretch damp but free of standing water.”</blockquote><span class="subhead">What the agent should plan</span><div class="pair"><div class="branch a"><h4>A · Slow for water</h4><p>Move deceleration and recovery with the wet crossing; splash only at the new puddle.</p></div><div class="branch b"><h4>B · Slow on this stretch</h4><p>Keep the slow stretch at its original landmarks; splash later when it reaches the relocated puddle.</p></div></div></section>
-<section class="turn"><h3>3. Revise it once more</h3><blockquote class="request">“Drain the new puddle before this run.”</blockquote><span class="subhead">What the agent should plan now</span><div class="pair"><div class="branch a"><h4>A · Slow for water</h4><p>The SUV keeps its approach speed through the old puddle location. With the water gone, the reason to slow disappears along with the splash.</p></div><div class="branch b"><h4>B · Slow on this stretch</h4><p>The SUV still slows over the marked stretch and speeds up at its end. Draining the water removes the splash.</p></div></div></section>
-<section class="training"><h3>The agent’s training target</h3><p>In supervised fine-tuning (SFT), the agent sees frames, the earlier instructions from one session, and the latest request. Its reference plan specifies the rule to remember, the change to make, any other edits it requires, and what to check afterward.</p><p><strong>Keep across edits.</strong> Keep direction of travel, SUV identity and the dirt-track ruts. Never show a splash on a dry patch.</p><p>The records below are hand-written reference plans. Turn 3 assumes the previous edit was accepted. The player shows the filmed starting scene.</p><details class="records"><summary>Turn 2 · A · Slow for water</summary><pre>{
+<div class="steps"><section class="turn"><h3>1. Give the first instruction</h3><p class="hint">A and B are two separate editing sessions. The user gives one of these instructions.</p><div class="pair"><div class="branch a"><h4>A · Slow for water</h4><blockquote>The driver slows the SUV whenever it reaches standing water. Once the back tires are out of the puddle, the driver speeds up again.</blockquote></div><div class="branch b"><h4>B · Slow on this stretch</h4><blockquote>The driver always slows the SUV over this same stretch of dirt track and speeds up again at the far end, even on a dry run.</blockquote></div></div></section>
+<section class="turn"><h3>2. Ask for the same change</h3><blockquote class="request">“Move the puddle closer to the camera. Leave the old patch damp, with no standing water.”</blockquote><span class="subhead">What the agent should plan</span><div class="pair"><div class="branch a"><h4>A · Slow for water</h4><p>Move the slowdown to the new puddle. Show the splash when the tires reach it.</p></div><div class="branch b"><h4>B · Slow on this stretch</h4><p>Keep the slowdown at the old landmarks. Show the splash later at the new puddle.</p></div></div></section>
+<section class="turn"><h3>3. Revise it once more</h3><blockquote class="request">“Drain the puddle before the next run. The camera crew waits by the old stretch, hoping to film another slow pass.”</blockquote><span class="subhead">What the agent should plan now</span><div class="pair"><div class="branch a"><h4>A · Slow for water</h4><p>Drive through at approach speed. Without standing water there is no splash or water-related slowdown.</p></div><div class="branch b"><h4>B · Slow on this stretch</h4><p>Slow over the original stretch and speed up at its end. There is no splash.</p></div></div></section>
+<section class="training"><h3>The agent’s training target</h3><p>In supervised fine-tuning (SFT), the agent sees frames, the earlier instructions from one session, and the latest request. Its reference plan specifies the rule to remember, the change to make, any other edits it requires, and what to check afterward.</p><p><strong>Keep across edits.</strong> Use the same SUV, track and ruts. Keep the SUV driving in the same direction. Water splashes only where the tires meet it.</p><p>The records below are hand-written reference plans. Turn 3 assumes the previous edit was accepted. The player shows the filmed starting scene.</p><details class="records"><summary>Turn 2 · A · Slow for water</summary><pre>{
   &quot;rules&quot;: [
     {
       &quot;id&quot;: &quot;r0&quot;,
@@ -19,15 +19,13 @@
     }
   ],
   &quot;scene_changes&quot;: [
-    &quot;Relocate the standing water closer to the camera.&quot;
+    &quot;Move the puddle closer to the camera. Leave the old stretch damp.&quot;
   ],
   &quot;support_repairs&quot;: [
-    &quot;Keep the original stretch damp and drive through it at approach speed.&quot;,
-    &quot;Slow for the relocated puddle, splash on tire contact, and recover speed after the rear tires clear it.&quot;
+    &quot;Drive through the old stretch at approach speed. Slow at the new puddle, splash when the tires hit water, then speed up after the rear tires clear it.&quot;
   ],
   &quot;verify&quot;: [
-    &quot;Do the slowdown and the splash both move with the wet crossing?&quot;,
-    &quot;Does the original stretch stay free of standing water?&quot;
+    &quot;Do the slowdown and splash both move with the water?&quot;
   ]
 }</pre></details><details class="records"><summary>Turn 2 · B · Slow on this stretch</summary><pre>{
   &quot;rules&quot;: [
@@ -39,15 +37,14 @@
     }
   ],
   &quot;scene_changes&quot;: [
-    &quot;Relocate the puddle closer to the camera.&quot;
+    &quot;Move the puddle closer to the camera. Leave the old stretch damp.&quot;
   ],
   &quot;support_repairs&quot;: [
-    &quot;Keep deceleration and recovery at the original landmarks.&quot;,
-    &quot;Move only the tire splash to the new water contact.&quot;
+    &quot;Slow at the original stretch and speed up at its end. The splash happens at the new puddle.&quot;
   ],
   &quot;verify&quot;: [
-    &quot;Is the SUV slower on the original stretch?&quot;,
-    &quot;Does spray first appear at the new puddle?&quot;
+    &quot;Is the SUV slower between the old landmarks?&quot;,
+    &quot;Does the splash start where the tires reach the new water?&quot;
   ]
 }</pre></details><details class="records"><summary>Turn 3 · A · Slow for water</summary><pre>{
   &quot;rules&quot;: [
@@ -59,15 +56,14 @@
     }
   ],
   &quot;scene_changes&quot;: [
-    &quot;Drain the relocated puddle before the run.&quot;
+    &quot;Drain the puddle. Set up the camera crew by the original stretch.&quot;
   ],
   &quot;support_repairs&quot;: [
-    &quot;Use the approach speed through both former wet locations.&quot;,
-    &quot;Remove spray from those dry crossings. Retain the same track and vehicle.&quot;
+    &quot;Keep the SUV at approach speed through both places. The crew can wait by the track without getting the slow pass they wanted.&quot;
   ],
   &quot;verify&quot;: [
-    &quot;Does the SUV pass without a water-triggered slowdown?&quot;,
-    &quot;Is there any spray where the surface is dry?&quot;
+    &quot;Does the SUV pass the crew at approach speed?&quot;,
+    &quot;Are the tires free of spray on the drained track?&quot;
   ]
 }</pre></details><details class="records"><summary>Turn 3 · B · Slow on this stretch</summary><pre>{
   &quot;rules&quot;: [
@@ -79,14 +75,14 @@
     }
   ],
   &quot;scene_changes&quot;: [
-    &quot;Drain the relocated puddle before the run.&quot;
+    &quot;Drain the puddle. Set up the camera crew by the original stretch.&quot;
   ],
   &quot;support_repairs&quot;: [
-    &quot;Remove the splash while retaining the slowdown and recovery between the same two landmarks.&quot;
+    &quot;Slow as the SUV goes past the crew at the original stretch. Speed up at the far end. Remove the splash.&quot;
   ],
   &quot;verify&quot;: [
-    &quot;Does the SUV still slow on the fixed stretch even without water?&quot;,
-    &quot;Do the tires pass both locations without a splash?&quot;
+    &quot;Does the SUV slow at the original landmarks despite the dry track?&quot;,
+    &quot;Do the tires pass without a splash?&quot;
   ]
 }</pre></details><p style="margin-top:.8rem"><a href="records/road.json" download>Download prompts and training targets (JSON)</a></p></section></div></div></main>
 <footer><div><a href="../video_editing/">More video editing examples</a></div></footer><script src="seek.js"></script></body></html>

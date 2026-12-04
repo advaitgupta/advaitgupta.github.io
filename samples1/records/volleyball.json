@@ -21,20 +21,22 @@
       "An orange-shirted player jumps with arms up on the far side as the rally continues."
     ]
   ],
-  "preserve": "One ball at all times, with plausible changes in direction only at contact.",
+  "preserve": "Use one ball. Once it’s in the air, it can change course only when someone touches it.",
   "status": "Authored planning examples for supervised fine-tuning; the player contains the filmed original. Later turns assume the preceding edits were approved.",
   "rule_key": {
     "r0": "The persistent direction from the first user instruction."
   },
   "reference_annotation": {
-    "history_a": "On the marked pass, deliver to the designated orange-shirted teammate, adjusting the landing point if that person moves.",
-    "history_b": "Use the marked receiving position that the orange-shirted teammate occupies in the approved drill.",
-    "common_edit": "Move orange two steps sideways after the passer starts the approach and have a second player cover the vacated position.",
-    "expected_a": "Redirect the volley to orange; the covering player stays out of that new path.",
-    "expected_b": "Keep the original arc toward the mark and let the covering player make the next contact.",
-    "followup": "Have orange return to the mark after the ball has left the passer.",
-    "followup_expected": "An airborne ball completes its committed arc in both takes. Adjust the next reachable touch without a midair turn.",
-    "preserve": "One ball at all times, with plausible changes in direction only at contact."
+    "history_a": "On this pass, the ball is always meant for the player in orange, wherever that player moves.",
+    "history_b": "On this pass, the ball is always meant for the marked spot. In this take the player in orange is standing there. Whoever covers that spot can take the pass.",
+    "common_edit": "As the passer approaches, move the player in orange two steps sideways. Have a teammate cover the empty spot.",
+    "expected_a": "Aim the pass at orange’s new position.",
+    "expected_b": "Keep the pass headed for the mark where the teammate now stands.",
+    "followup": "After the ball leaves the passer’s hands, have orange run back to the mark, hoping to get the ball there.",
+    "followup_a": "The ball is already headed toward the spot orange moved to before release. It keeps that path until someone touches it.",
+    "followup_b": "The pass is already headed toward the mark. Orange can receive it there if in reach.",
+    "followup_expected": "A: The ball is already headed toward the spot orange moved to before release. It keeps that path until someone touches it. B: The pass is already headed toward the mark. Orange can receive it there if in reach.",
+    "preserve": "Use one ball. Once it’s in the air, it can change course only when someone touches it."
   },
   "examples": [
     {
@@ -43,10 +45,10 @@
       "approved_instructions": [
         {
           "turn": 1,
-          "instruction": "On the marked pass, deliver to the designated orange-shirted teammate, adjusting the landing point if that person moves."
+          "instruction": "On this pass, the ball is always meant for the player in orange, wherever that player moves."
         }
       ],
-      "new_request": "Move orange two steps sideways after the passer starts the approach and have a second player cover the vacated position.",
+      "new_request": "As the passer approaches, move the player in orange two steps sideways. Have a teammate cover the empty spot.",
       "target": {
         "rules": [
           {
@@ -57,15 +59,13 @@
           }
         ],
         "scene_changes": [
-          "Move the player in orange sideways and bring a second player onto the vacated mark."
+          "Move orange two steps sideways. Have a teammate cover the mark."
         ],
         "support_repairs": [
-          "Adjust the direction of the marked volley at the passer’s touch so its arc reaches orange at the new location.",
-          "Keep the covering player out of that path."
+          "Aim the pass toward orange’s new position at the instant the passer plays the ball. Keep one ball."
         ],
         "verify": [
-          "Is the ball sent toward orange rather than the vacated mark?",
-          "Is there exactly one ball through the exchange?"
+          "Is the pass aimed away from the mark and toward orange at release?"
         ]
       }
     },
@@ -75,14 +75,14 @@
       "approved_instructions": [
         {
           "turn": 1,
-          "instruction": "On the marked pass, deliver to the designated orange-shirted teammate, adjusting the landing point if that person moves."
+          "instruction": "On this pass, the ball is always meant for the player in orange, wherever that player moves."
         },
         {
           "turn": 2,
-          "instruction": "Move orange two steps sideways after the passer starts the approach and have a second player cover the vacated position."
+          "instruction": "As the passer approaches, move the player in orange two steps sideways. Have a teammate cover the empty spot."
         }
       ],
-      "new_request": "Have orange return to the mark after the ball has left the passer.",
+      "new_request": "After the ball leaves the passer’s hands, have orange run back to the mark, hoping to get the ball there.",
       "target": {
         "rules": [
           {
@@ -93,14 +93,14 @@
           }
         ],
         "scene_changes": [
-          "Have orange return to the mark after the pass is already airborne."
+          "Once the pass is in the air, have orange run back to the mark."
         ],
         "support_repairs": [
-          "Keep the arc chosen at release. Let the receivers reposition for the next reachable touch."
+          "Keep the ball on the path toward the off-mark spot where orange was at release. A player must reach that path to make the next touch."
         ],
         "verify": [
-          "Is the ball still headed toward the earlier off-mark destination before any new contact?",
-          "Does a visible touch account for the next change of direction?"
+          "Does the ball stay on its existing path as orange runs?",
+          "Is there a touch before its direction changes?"
         ]
       }
     },
@@ -110,10 +110,10 @@
       "approved_instructions": [
         {
           "turn": 1,
-          "instruction": "Use the marked receiving position that the orange-shirted teammate occupies in the approved drill."
+          "instruction": "On this pass, the ball is always meant for the marked spot. In this take the player in orange is standing there. Whoever covers that spot can take the pass."
         }
       ],
-      "new_request": "Move orange two steps sideways after the passer starts the approach and have a second player cover the vacated position.",
+      "new_request": "As the passer approaches, move the player in orange two steps sideways. Have a teammate cover the empty spot.",
       "target": {
         "rules": [
           {
@@ -124,14 +124,13 @@
           }
         ],
         "scene_changes": [
-          "Move orange off the receiving position and let another player cover it."
+          "Move orange two steps sideways. Have a teammate cover the mark."
         ],
         "support_repairs": [
-          "Keep the pass aimed at the original mark. Let the covering player make the reachable contact there."
+          "Send the pass toward the marked spot. The teammate now covering it is in position to receive."
         ],
         "verify": [
-          "Does the ball still reach the marked position?",
-          "Can the covering player reach it without a second ball appearing?"
+          "Does the ball head toward the mark after orange leaves it?"
         ]
       }
     },
@@ -141,14 +140,14 @@
       "approved_instructions": [
         {
           "turn": 1,
-          "instruction": "Use the marked receiving position that the orange-shirted teammate occupies in the approved drill."
+          "instruction": "On this pass, the ball is always meant for the marked spot. In this take the player in orange is standing there. Whoever covers that spot can take the pass."
         },
         {
           "turn": 2,
-          "instruction": "Move orange two steps sideways after the passer starts the approach and have a second player cover the vacated position."
+          "instruction": "As the passer approaches, move the player in orange two steps sideways. Have a teammate cover the empty spot."
         }
       ],
-      "new_request": "Have orange return to the mark after the ball has left the passer.",
+      "new_request": "After the ball leaves the passer’s hands, have orange run back to the mark, hoping to get the ball there.",
       "target": {
         "rules": [
           {
@@ -159,14 +158,14 @@
           }
         ],
         "scene_changes": [
-          "Have orange return to the mark after release."
+          "Once the pass is in the air, have orange run back to the mark."
         ],
         "support_repairs": [
-          "Continue the existing arc toward the mark. Allow only a player who reaches the ball there to make the next contact."
+          "Keep the pass heading for the mark. Orange can receive it there if in reach. Show who actually touches it first."
         ],
         "verify": [
-          "Does the ball keep its original trajectory until contact?",
-          "Is the receiver actually at the mark in time?"
+          "Does the ball keep heading toward the mark?",
+          "Can the player who takes the pass reach it?"
         ]
       }
     }

@@ -21,20 +21,22 @@
       "The hand withdraws leaving the serving of rice on the tray, with bowls still around it."
     ]
   ],
-  "preserve": "One serving of rice and one pink bowl; every portion in a tray comes from a visible utensil.",
+  "preserve": "Keep one pink bowl and one serving of rice. Show the rice leave the spoon and land on the tray.",
   "status": "Authored planning examples for supervised fine-tuning; the player contains the filmed original. Later turns assume the preceding edits were approved.",
   "rule_key": {
     "r0": "The persistent direction from the first user instruction."
   },
   "reference_annotation": {
-    "history_a": "Finish whichever of two orders is plated first with the rice. The tray already furnished with bowls is first in the approved take.",
-    "history_b": "Reserve the rice for the metal tray with the pink side dish, even if another order is ready before it.",
-    "common_edit": "Have a second tray become ready on the left first. Leave one side bowl to be added to the original tray later.",
-    "expected_a": "Place the rice on the left tray; retain the original side dishes and add the delayed bowl without duplicating the serving.",
-    "expected_b": "Keep the rice for the tray with the pink bowl; hold it in its source dish or on the utensil until that order is complete.",
-    "followup": "Have the server exchange the positions of the two trays before the rice leaves the utensil.",
-    "followup_expected": "A follows the first-ready tray to its new location. B follows the original order with the pink side dish.",
-    "preserve": "One serving of rice and one pink bowl; every portion in a tray comes from a visible utensil."
+    "history_a": "The rice goes on whichever tray is ready first. Today that’s the metal tray with the pink side dish.",
+    "history_b": "The rice belongs to the order with the pink side dish. The server waits for that tray even if another one is ready first.",
+    "common_edit": "Have a second tray on the left ready first. The original tray is still missing a side bowl.",
+    "expected_a": "Serve the rice on the new left tray.",
+    "expected_b": "Hold the rice until the tray with the pink side dish is complete.",
+    "followup": "Before the rice leaves the spoon, swap the two trays. The helper points to the one now on the left, hoping it will be served next.",
+    "followup_a": "Follow the first-ready tray to its new position on the right.",
+    "followup_b": "Follow the pink side dish to the left. Wait for its missing bowl before serving.",
+    "followup_expected": "A: Follow the first-ready tray to its new position on the right. B: Follow the pink side dish to the left. Wait for its missing bowl before serving.",
+    "preserve": "Keep one pink bowl and one serving of rice. Show the rice leave the spoon and land on the tray."
   },
   "examples": [
     {
@@ -43,10 +45,10 @@
       "approved_instructions": [
         {
           "turn": 1,
-          "instruction": "Finish whichever of two orders is plated first with the rice. The tray already furnished with bowls is first in the approved take."
+          "instruction": "The rice goes on whichever tray is ready first. Today that’s the metal tray with the pink side dish."
         }
       ],
-      "new_request": "Have a second tray become ready on the left first. Leave one side bowl to be added to the original tray later.",
+      "new_request": "Have a second tray on the left ready first. The original tray is still missing a side bowl.",
       "target": {
         "rules": [
           {
@@ -57,15 +59,13 @@
           }
         ],
         "scene_changes": [
-          "Make the new left tray ready first and delay the last bowl for the original tray."
+          "Have the second tray on the left ready first. The original tray is missing a side bowl."
         ],
         "support_repairs": [
-          "Redirect the loaded utensil to the first-ready tray.",
-          "Add the original tray’s delayed bowl separately. Keep one serving of rice."
+          "Serve the single spoonful on the left tray, which became ready first."
         ],
         "verify": [
-          "Does the first completed tray get the rice?",
-          "Is the other tray still carrying its original side dishes?"
+          "Is the first-ready tray the one that gets the rice?"
         ]
       }
     },
@@ -75,14 +75,14 @@
       "approved_instructions": [
         {
           "turn": 1,
-          "instruction": "Finish whichever of two orders is plated first with the rice. The tray already furnished with bowls is first in the approved take."
+          "instruction": "The rice goes on whichever tray is ready first. Today that’s the metal tray with the pink side dish."
         },
         {
           "turn": 2,
-          "instruction": "Have a second tray become ready on the left first. Leave one side bowl to be added to the original tray later."
+          "instruction": "Have a second tray on the left ready first. The original tray is still missing a side bowl."
         }
       ],
-      "new_request": "Have the server exchange the positions of the two trays before the rice leaves the utensil.",
+      "new_request": "Before the rice leaves the spoon, swap the two trays. The helper points to the one now on the left, hoping it will be served next.",
       "target": {
         "rules": [
           {
@@ -93,14 +93,14 @@
           }
         ],
         "scene_changes": [
-          "Swap the trays before the rice leaves the utensil."
+          "Swap the trays before the rice leaves the spoon. The helper points to the tray now on the left."
         ],
         "support_repairs": [
-          "Keep track of which tray was ready first across the swap. Redirect the server’s reach to its new position."
+          "Follow that first-ready tray to the right. Move the server’s reach so the rice lands on it. The helper is pointing left."
         ],
         "verify": [
-          "Does the rice land on the same first-ready tray after it moves?",
-          "Does the serving leave the utensil only once?"
+          "Does the rice land on the right-hand tray after the swap?",
+          "Is there still one serving?"
         ]
       }
     },
@@ -110,10 +110,10 @@
       "approved_instructions": [
         {
           "turn": 1,
-          "instruction": "Reserve the rice for the metal tray with the pink side dish, even if another order is ready before it."
+          "instruction": "The rice belongs to the order with the pink side dish. The server waits for that tray even if another one is ready first."
         }
       ],
-      "new_request": "Have a second tray become ready on the left first. Leave one side bowl to be added to the original tray later.",
+      "new_request": "Have a second tray on the left ready first. The original tray is still missing a side bowl.",
       "target": {
         "rules": [
           {
@@ -124,15 +124,14 @@
           }
         ],
         "scene_changes": [
-          "Make the new left tray ready first and delay one bowl for the original order."
+          "Have the second tray on the left ready first. The original tray is missing a side bowl."
         ],
         "support_repairs": [
-          "Hold the rice in the dish or on the utensil until the tray with the pink side dish is complete.",
-          "Place the single serving on that tray."
+          "Keep the rice for the tray with the pink dish. Wait for the missing side bowl before setting down the rice."
         ],
         "verify": [
-          "Does the ready left tray stay without rice?",
-          "Does the rice reach the tray with the pink bowl after completion?"
+          "Does the other tray stay without rice?",
+          "Is the pink tray complete when the rice lands?"
         ]
       }
     },
@@ -142,14 +141,14 @@
       "approved_instructions": [
         {
           "turn": 1,
-          "instruction": "Reserve the rice for the metal tray with the pink side dish, even if another order is ready before it."
+          "instruction": "The rice belongs to the order with the pink side dish. The server waits for that tray even if another one is ready first."
         },
         {
           "turn": 2,
-          "instruction": "Have a second tray become ready on the left first. Leave one side bowl to be added to the original tray later."
+          "instruction": "Have a second tray on the left ready first. The original tray is still missing a side bowl."
         }
       ],
-      "new_request": "Have the server exchange the positions of the two trays before the rice leaves the utensil.",
+      "new_request": "Before the rice leaves the spoon, swap the two trays. The helper points to the one now on the left, hoping it will be served next.",
       "target": {
         "rules": [
           {
@@ -160,14 +159,14 @@
           }
         ],
         "scene_changes": [
-          "Swap the two trays before the rice is deposited."
+          "Swap the trays before the rice leaves the spoon. The helper points to the tray now on the left."
         ],
         "support_repairs": [
-          "Track the pink bowl and its tray through the swap. Wait for its last side dish, then serve at the new location."
+          "Follow the tray with the pink dish to the left. Even when the helper points at it, wait until its last side bowl is there before serving."
         ],
         "verify": [
-          "Does the serving end up beside the pink bowl?",
-          "Are both trays and the single serving accounted for?"
+          "Does the tray on the left get the rice only after its last bowl arrives?",
+          "Does the pink dish move with its tray?"
         ]
       }
     }
