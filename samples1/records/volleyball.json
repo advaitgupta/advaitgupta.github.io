@@ -1,0 +1,174 @@
+{
+  "sample": "P29",
+  "source_take": "P29",
+  "footage": "clips/volleyball.mp4",
+  "source_sha256": "3aca14ec14b5ecb48846f90cef414ab3abec8355c95b3c5044e4a948178832ef",
+  "source_credit": "https://www.pexels.com/video/6216952/",
+  "observed_timeline_seconds": [
+    [
+      0,
+      5,
+      "A gym volleyball rises above the near players. A player in black approaches and reaches up to hit it near the net."
+    ],
+    [
+      5,
+      10,
+      "Other players reposition to receive or redirect the ball."
+    ],
+    [
+      10,
+      14.7,
+      "An orange-shirted player jumps with arms up on the far side as the rally continues."
+    ]
+  ],
+  "preserve": "One ball at all times, with plausible changes in direction only at contact.",
+  "status": "Authored planning examples for supervised fine-tuning; the player contains the filmed original. Later turns assume the preceding edits were approved.",
+  "rule_key": {
+    "r0": "The persistent direction from the first user instruction."
+  },
+  "reference_annotation": {
+    "history_a": "On the marked pass, deliver to the designated orange-shirted teammate, adjusting the landing point if that person moves.",
+    "history_b": "Use the marked receiving position that the orange-shirted teammate occupies in the approved drill.",
+    "common_edit": "Move orange two steps sideways after the passer starts the approach and have a second player cover the vacated position.",
+    "expected_a": "Redirect the volley to orange; the covering player stays out of that new path.",
+    "expected_b": "Keep the original arc toward the mark and let the covering player make the next contact.",
+    "followup": "Have orange return to the mark after the ball has left the passer.",
+    "followup_expected": "An airborne ball completes its committed arc in both takes. Adjust the next reachable touch without a midair turn.",
+    "preserve": "One ball at all times, with plausible changes in direction only at contact."
+  },
+  "examples": [
+    {
+      "history_variant": "A",
+      "turn": 2,
+      "approved_instructions": [
+        {
+          "turn": 1,
+          "instruction": "On the marked pass, deliver to the designated orange-shirted teammate, adjusting the landing point if that person moves."
+        }
+      ],
+      "new_request": "Move orange two steps sideways after the passer starts the approach and have a second player cover the vacated position.",
+      "target": {
+        "rules": [
+          {
+            "id": "r0",
+            "binding": "invariant",
+            "state": "active",
+            "action": "recompute"
+          }
+        ],
+        "scene_changes": [
+          "Move the player in orange sideways and bring a second player onto the vacated mark."
+        ],
+        "support_repairs": [
+          "Adjust the direction of the marked volley at the passer’s touch so its arc reaches orange at the new location.",
+          "Keep the covering player out of that path."
+        ],
+        "verify": [
+          "Is the ball sent toward orange rather than the vacated mark?",
+          "Is there exactly one ball through the exchange?"
+        ]
+      }
+    },
+    {
+      "history_variant": "A",
+      "turn": 3,
+      "approved_instructions": [
+        {
+          "turn": 1,
+          "instruction": "On the marked pass, deliver to the designated orange-shirted teammate, adjusting the landing point if that person moves."
+        },
+        {
+          "turn": 2,
+          "instruction": "Move orange two steps sideways after the passer starts the approach and have a second player cover the vacated position."
+        }
+      ],
+      "new_request": "Have orange return to the mark after the ball has left the passer.",
+      "target": {
+        "rules": [
+          {
+            "id": "r0",
+            "binding": "invariant",
+            "state": "active",
+            "action": "preserve"
+          }
+        ],
+        "scene_changes": [
+          "Have orange return to the mark after the pass is already airborne."
+        ],
+        "support_repairs": [
+          "Keep the arc chosen at release. Let the receivers reposition for the next reachable touch."
+        ],
+        "verify": [
+          "Is the ball still headed toward the earlier off-mark destination before any new contact?",
+          "Does a visible touch account for the next change of direction?"
+        ]
+      }
+    },
+    {
+      "history_variant": "B",
+      "turn": 2,
+      "approved_instructions": [
+        {
+          "turn": 1,
+          "instruction": "Use the marked receiving position that the orange-shirted teammate occupies in the approved drill."
+        }
+      ],
+      "new_request": "Move orange two steps sideways after the passer starts the approach and have a second player cover the vacated position.",
+      "target": {
+        "rules": [
+          {
+            "id": "r0",
+            "binding": "invariant",
+            "state": "active",
+            "action": "preserve"
+          }
+        ],
+        "scene_changes": [
+          "Move orange off the receiving position and let another player cover it."
+        ],
+        "support_repairs": [
+          "Keep the pass aimed at the original mark. Let the covering player make the reachable contact there."
+        ],
+        "verify": [
+          "Does the ball still reach the marked position?",
+          "Can the covering player reach it without a second ball appearing?"
+        ]
+      }
+    },
+    {
+      "history_variant": "B",
+      "turn": 3,
+      "approved_instructions": [
+        {
+          "turn": 1,
+          "instruction": "Use the marked receiving position that the orange-shirted teammate occupies in the approved drill."
+        },
+        {
+          "turn": 2,
+          "instruction": "Move orange two steps sideways after the passer starts the approach and have a second player cover the vacated position."
+        }
+      ],
+      "new_request": "Have orange return to the mark after the ball has left the passer.",
+      "target": {
+        "rules": [
+          {
+            "id": "r0",
+            "binding": "invariant",
+            "state": "active",
+            "action": "preserve"
+          }
+        ],
+        "scene_changes": [
+          "Have orange return to the mark after release."
+        ],
+        "support_repairs": [
+          "Continue the existing arc toward the mark. Allow only a player who reaches the ball there to make the next contact."
+        ],
+        "verify": [
+          "Does the ball keep its original trajectory until contact?",
+          "Is the receiver actually at the mark in time?"
+        ]
+      }
+    }
+  ]
+}

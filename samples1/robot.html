@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="If the stack moves during the lift, “put it on this stack” and “put it in this bay” become two different jobs."><title>Pallet stack · Video revision samples</title><link rel="stylesheet" href="style.css"></head>
+<body><a class="skip" href="#sample">Skip to sample</a>
+<header><div><h1>Video revision samples</h1><p>Five filmed scenes. For each one, read two possible first instructions and see how they change the answer to the same later request.</p></div></header>
+<nav aria-label="Choose a sample"><div><a class="sample-link" href="./"><img src="stills/gift.jpg" alt="" width="84" height="56"><span>Gift exchange</span></a><a class="sample-link" href="robot.html" aria-current="page"><img src="stills/robot.jpg" alt="" width="84" height="56"><span>Pallet stack</span></a><a class="sample-link" href="road.html"><img src="stills/road.jpg" alt="" width="84" height="56"><span>Puddle crossing</span></a><a class="sample-link" href="kitchen.html"><img src="stills/kitchen.jpg" alt="" width="84" height="56"><span>Rice service</span></a><a class="sample-link" href="volleyball.html"><img src="stills/volleyball.jpg" alt="" width="84" height="56"><span>Volleyball pass</span></a></div></nav><main id="sample">
+<div class="heading"><p class="meta">Robotics &nbsp;·&nbsp; V06 &nbsp;·&nbsp; 16.2 seconds</p><h2>Where should the robot put its load?</h2><p>If the stack moves during the lift, “put it on this stack” and “put it in this bay” become two different jobs.</p></div>
+<div class="content"><div class="footage"><figure><div class="media-wrap"><video id="source" controls playsinline preload="metadata" poster="stills/robot.jpg" aria-label="Pallet stack, original footage"><source src="clips/robot.mp4" type="video/mp4"><a href="clips/robot.mp4">Open the original MP4</a></video></div><figcaption class="caption"><strong>Original footage</strong><a href="https://www.pexels.com/video/16938947/">Source on Pexels</a></figcaption></figure>
+<p class="scene">An orange robot lifts a wooden pallet, swings it over a stack, lowers it and pulls its gripper away. At first, the stack and the marked floor bay occupy the same spot.</p><details class="timeline"><summary>Moments to watch</summary><ol><li><a href="clips/robot.mp4#t=0" data-seek="0" aria-label="Play source from 0 seconds">0:00</a><span>Orange industrial arm grips a slatted pallet at a tilted feeder behind the stack.</span></li><li><a href="clips/robot.mp4#t=4" data-seek="4" aria-label="Play source from 4 seconds">0:04</a><span>It lifts one pallet, turns and levels it over the foreground stack.</span></li><li><a href="clips/robot.mp4#t=10.5" data-seek="10.5" aria-label="Play source from 10.5 seconds">0:10</a><span>It sets the pallet down, disengages and retreats empty.</span></li></ol></details></div>
+<div class="steps"><section class="turn"><h3>1. Give the first instruction</h3><p class="hint">A and B are two separate editing sessions. The user gives one of these instructions.</p><div class="pair"><div class="branch a"><h4>A · Follow the stack</h4><blockquote>Always stack the empty pallets on the same movable base pallet. Keep their slats aligned at release.</blockquote></div><div class="branch b"><h4>B · Use the floor bay</h4><blockquote>Use the marked stacking bay in front of the arm; that location stays fixed even if the pallet stack is moved.</blockquote></div></div></section>
+<section class="turn"><h3>2. Ask for the same change</h3><blockquote class="request">“Slide the existing stack to the left before the arm finishes lifting the next pallet. Leave the original bay clear.”</blockquote><span class="subhead">What the agent should plan</span><div class="pair"><div class="branch a"><h4>A · Follow the stack</h4><p>Move the descent target left; the incoming pallet settles on top of the moved stack.</p></div><div class="branch b"><h4>B · Use the floor bay</h4><p>Keep the original descent location and lower farther to start a new stack on the floor of the emptied bay.</p></div></div></section>
+<section class="turn"><h3>3. Revise it once more</h3><blockquote class="request">“Roll the original stack back only after the gripper has withdrawn. Stop short if the bay is occupied.”</blockquote><span class="subhead">What the agent should plan now</span><div class="pair"><div class="branch a"><h4>A · Follow the stack</h4><p>The new pallet is on the old stack. The whole stack can roll back into the empty bay once the gripper has withdrawn.</p></div><div class="branch b"><h4>B · Use the floor bay</h4><p>The new pallet sits in the original bay. The returning stack must stop short of it.</p></div></div></section>
+<section class="training"><h3>The agent’s training target</h3><p>In supervised fine-tuning (SFT), the agent sees frames, the earlier instructions from one session, and the latest request. Its reference plan specifies the rule to remember, the change to make, any other edits it requires, and what to check afterward.</p><p><strong>Keep across edits.</strong> Keep one incoming pallet, its original feeder, the safety barrier, and an empty gripper on retreat.</p><p>The records below are hand-written reference plans. Turn 3 assumes the previous edit was accepted. The player shows the filmed starting scene.</p><details class="records"><summary>Turn 2 · A · Follow the stack</summary><pre>{
+  &quot;rules&quot;: [
+    {
+      &quot;id&quot;: &quot;r0&quot;,
+      &quot;binding&quot;: &quot;invariant&quot;,
+      &quot;state&quot;: &quot;active&quot;,
+      &quot;action&quot;: &quot;recompute&quot;
+    }
+  ],
+  &quot;scene_changes&quot;: [
+    &quot;Slide the existing stack left during the lift.&quot;
+  ],
+  &quot;support_repairs&quot;: [
+    &quot;Redirect the carrying arm left and lower the pallet onto the moved stack.&quot;,
+    &quot;Match the slats, release once the load rests on top, and retract empty.&quot;
+  ],
+  &quot;verify&quot;: [
+    &quot;Is the incoming pallet supported by the same moved base stack?&quot;,
+    &quot;Is the original bay empty after release?&quot;
+  ]
+}</pre></details><details class="records"><summary>Turn 2 · B · Use the floor bay</summary><pre>{
+  &quot;rules&quot;: [
+    {
+      &quot;id&quot;: &quot;r0&quot;,
+      &quot;binding&quot;: &quot;invariant&quot;,
+      &quot;state&quot;: &quot;active&quot;,
+      &quot;action&quot;: &quot;preserve&quot;
+    }
+  ],
+  &quot;scene_changes&quot;: [
+    &quot;Slide the stack left and keep the original floor bay as the drop site.&quot;
+  ],
+  &quot;support_repairs&quot;: [
+    &quot;Lower the incoming pallet farther because the old stack is gone.&quot;,
+    &quot;Set it on the bay floor before releasing and retracting.&quot;
+  ],
+  &quot;verify&quot;: [
+    &quot;Is the incoming pallet resting at floor height in the original bay?&quot;,
+    &quot;Is the moved stack separate?&quot;
+  ]
+}</pre></details><details class="records"><summary>Turn 3 · A · Follow the stack</summary><pre>{
+  &quot;rules&quot;: [
+    {
+      &quot;id&quot;: &quot;r0&quot;,
+      &quot;binding&quot;: &quot;invariant&quot;,
+      &quot;state&quot;: &quot;active&quot;,
+      &quot;action&quot;: &quot;preserve&quot;
+    }
+  ],
+  &quot;scene_changes&quot;: [
+    &quot;Roll the stack back after the gripper withdraws.&quot;
+  ],
+  &quot;support_repairs&quot;: [
+    &quot;Move the newly deposited pallet along with the supporting stack.&quot;,
+    &quot;Stop in the empty bay without crossing the retreating gripper.&quot;
+  ],
+  &quot;verify&quot;: [
+    &quot;Does the new pallet stay on top during the return?&quot;,
+    &quot;Is the gripper clear before the stack moves?&quot;
+  ]
+}</pre></details><details class="records"><summary>Turn 3 · B · Use the floor bay</summary><pre>{
+  &quot;rules&quot;: [
+    {
+      &quot;id&quot;: &quot;r0&quot;,
+      &quot;binding&quot;: &quot;invariant&quot;,
+      &quot;state&quot;: &quot;active&quot;,
+      &quot;action&quot;: &quot;preserve&quot;
+    }
+  ],
+  &quot;scene_changes&quot;: [
+    &quot;Bring the old stack back toward the bay after the arm withdraws.&quot;
+  ],
+  &quot;support_repairs&quot;: [
+    &quot;Keep the single newly deposited pallet in place.&quot;,
+    &quot;Stop the moving stack short of that occupied space.&quot;
+  ],
+  &quot;verify&quot;: [
+    &quot;Is there still one pallet in the bay?&quot;,
+    &quot;Does the returning stack stop without intersecting it?&quot;
+  ]
+}</pre></details><p style="margin-top:.8rem"><a href="records/robot.json" download>Download prompts and training targets (JSON)</a></p></section></div></div></main>
+<footer><div><a href="../video_editing/">More video editing examples</a></div></footer><script src="seek.js"></script></body></html>

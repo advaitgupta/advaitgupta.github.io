@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Giving that guest his own present changes his reaction only if getting a gift was what he was waiting for."><title>Gift exchange · Video revision samples</title><link rel="stylesheet" href="style.css"></head>
+<body><a class="skip" href="#sample">Skip to sample</a>
+<header><div><h1>Video revision samples</h1><p>Five filmed scenes. For each one, read two possible first instructions and see how they change the answer to the same later request.</p></div></header>
+<nav aria-label="Choose a sample"><div><a class="sample-link" href="./" aria-current="page"><img src="stills/gift.jpg" alt="" width="84" height="56"><span>Gift exchange</span></a><a class="sample-link" href="robot.html"><img src="stills/robot.jpg" alt="" width="84" height="56"><span>Pallet stack</span></a><a class="sample-link" href="road.html"><img src="stills/road.jpg" alt="" width="84" height="56"><span>Puddle crossing</span></a><a class="sample-link" href="kitchen.html"><img src="stills/kitchen.jpg" alt="" width="84" height="56"><span>Rice service</span></a><a class="sample-link" href="volleyball.html"><img src="stills/volleyball.jpg" alt="" width="84" height="56"><span>Volleyball pass</span></a></div></nav><main id="sample">
+<div class="heading"><p class="meta">Social interaction &nbsp;·&nbsp; P22 &nbsp;·&nbsp; 18.5 seconds</p><h2>When does the guest rejoin the group?</h2><p>Giving that guest his own present changes his reaction only if getting a gift was what he was waiting for.</p></div>
+<div class="content"><div class="footage"><figure><div class="media-wrap"><video id="source" controls playsinline preload="metadata" poster="stills/gift.jpg" aria-label="Gift exchange, original footage"><source src="clips/gift.mp4" type="video/mp4"><a href="clips/gift.mp4">Open the original MP4</a></video></div><figcaption class="caption"><strong>Original footage</strong><a href="https://www.pexels.com/video/5745606/">Source on Pexels</a></figcaption></figure>
+<p class="scene">A girl receives a large wrapped present from a seated man. A second guest gives her a smaller box to stack on top. Watch his hands after he lets go.</p><details class="timeline"><summary>Moments to watch</summary><ol><li><a href="clips/gift.mp4#t=0" data-seek="0" aria-label="Play source from 0 seconds">0:00</a><span>Seated man gives the girl a large flat gift wrapped with a red ribbon. Another person stands behind them with a smaller box.</span></li><li><a href="clips/gift.mp4#t=3.5" data-seek="3.5" aria-label="Play source from 3.5 seconds">0:03</a><span>The smaller box is raised and placed above the large present. The girl ends up supporting both.</span></li><li><a href="clips/gift.mp4#t=10" data-seek="10" aria-label="Play source from 10 seconds">0:10</a><span>The curly-haired giver releases the small gift and brings his empty hands together as the group reacts.</span></li></ol></details></div>
+<div class="steps"><section class="turn"><h3>1. Give the first instruction</h3><p class="hint">A and B are two separate editing sessions. The user gives one of these instructions.</p><div class="pair"><div class="branch a"><h4>A · Wait for a gift</h4><blockquote>Keep the girl’s two gifts. After helping with the small box, have its giver wait quietly beside her until he receives a gift of his own.</blockquote></div><div class="branch b"><h4>B · Wait for an invitation</h4><blockquote>Keep the same two handovers. After helping with the small box, have its giver wait quietly until the seated host invites him back into the celebration.</blockquote></div></div></section>
+<section class="turn"><h3>2. Ask for the same change</h3><blockquote class="request">“Give the curly-haired guest a present too. Keep the host’s invitation for later.”</blockquote><span class="subhead">What the agent should plan</span><div class="pair"><div class="branch a"><h4>A · Wait for a gift</h4><p>Establish a third package on the side table before the new handover. The host picks it up and gives it to the waiting guest; the guest turns back toward the group once it is supported.</p></div><div class="branch b"><h4>B · Wait for an invitation</h4><p>Establish and transfer the same third package. Its recipient holds it and stays apart until the later invitation.</p></div></div></section>
+<section class="turn"><h3>3. Revise it once more</h3><blockquote class="request">“Have the host invite him before the third package is handed over.”</blockquote><span class="subhead">What the agent should plan now</span><div class="pair"><div class="branch a"><h4>A · Wait for a gift</h4><p>He keeps waiting through the early invitation. He rejoins only after the host has handed him the third package. The girl keeps her two gifts.</p></div><div class="branch b"><h4>B · Wait for an invitation</h4><p>He rejoins as soon as the host invites him. The gift can come afterward. The girl keeps her two gifts.</p></div></div></section>
+<section class="training"><h3>The agent’s training target</h3><p>In supervised fine-tuning (SFT), the agent sees frames, the earlier instructions from one session, and the latest request. Its reference plan specifies the rule to remember, the change to make, any other edits it requires, and what to check afterward.</p><p><strong>Keep across edits.</strong> Track three separate boxes in the revised take, including the source of the third. Neither the first nor second jumps back into a giver’s hands.</p><p>The records below are hand-written reference plans. Turn 3 assumes the previous edit was accepted. The player shows the filmed starting scene.</p><details class="records"><summary>Turn 2 · A · Wait for a gift</summary><pre>{
+  &quot;rules&quot;: [
+    {
+      &quot;id&quot;: &quot;r0&quot;,
+      &quot;binding&quot;: &quot;event&quot;,
+      &quot;state&quot;: &quot;active&quot;,
+      &quot;action&quot;: &quot;recompute&quot;
+    }
+  ],
+  &quot;scene_changes&quot;: [
+    &quot;Give the curly-haired guest his own gift. Keep the invitation later.&quot;
+  ],
+  &quot;support_repairs&quot;: [
+    &quot;Establish a third package on the side table before the handover.&quot;,
+    &quot;Let the host lift it and release it only after the guest supports it.&quot;,
+    &quot;Have the guest rejoin once he has received it. The girl continues holding her stack.&quot;
+  ],
+  &quot;verify&quot;: [
+    &quot;Can the third box be followed from the table into the guest’s hands?&quot;,
+    &quot;Does the guest rejoin after release and before the invitation?&quot;,
+    &quot;Does the girl still hold the first two boxes?&quot;
+  ]
+}</pre></details><details class="records"><summary>Turn 2 · B · Wait for an invitation</summary><pre>{
+  &quot;rules&quot;: [
+    {
+      &quot;id&quot;: &quot;r0&quot;,
+      &quot;binding&quot;: &quot;event&quot;,
+      &quot;state&quot;: &quot;active&quot;,
+      &quot;action&quot;: &quot;preserve&quot;
+    }
+  ],
+  &quot;scene_changes&quot;: [
+    &quot;Give the curly-haired guest a third gift and retain the later invitation.&quot;
+  ],
+  &quot;support_repairs&quot;: [
+    &quot;Show the third package on the table before the host picks it up.&quot;,
+    &quot;Keep the guest slightly apart, holding his gift, until the host invites him.&quot;,
+    &quot;Leave both earlier gifts with the girl.&quot;
+  ],
+  &quot;verify&quot;: [
+    &quot;Is there a visible source and a supported handover for the new box?&quot;,
+    &quot;Does a visible invitation precede his return to the group?&quot;
+  ]
+}</pre></details><details class="records"><summary>Turn 3 · A · Wait for a gift</summary><pre>{
+  &quot;rules&quot;: [
+    {
+      &quot;id&quot;: &quot;r0&quot;,
+      &quot;binding&quot;: &quot;event&quot;,
+      &quot;state&quot;: &quot;active&quot;,
+      &quot;action&quot;: &quot;preserve&quot;
+    }
+  ],
+  &quot;scene_changes&quot;: [
+    &quot;Move the invitation earlier than the handover.&quot;
+  ],
+  &quot;support_repairs&quot;: [
+    &quot;Keep the guest waiting through the invitation.&quot;,
+    &quot;Keep the third package on the table until the host collects it, then let the guest accept it and turn back toward the group.&quot;
+  ],
+  &quot;verify&quot;: [
+    &quot;Is the guest still waiting immediately after the early invitation?&quot;,
+    &quot;Does he rejoin after taking his own box, with the girl still holding hers?&quot;
+  ]
+}</pre></details><details class="records"><summary>Turn 3 · B · Wait for an invitation</summary><pre>{
+  &quot;rules&quot;: [
+    {
+      &quot;id&quot;: &quot;r0&quot;,
+      &quot;binding&quot;: &quot;event&quot;,
+      &quot;state&quot;: &quot;active&quot;,
+      &quot;action&quot;: &quot;recompute&quot;
+    }
+  ],
+  &quot;scene_changes&quot;: [
+    &quot;Bring the invitation ahead of the handover.&quot;
+  ],
+  &quot;support_repairs&quot;: [
+    &quot;Have the guest turn toward the host on the invitation while his hands are still empty.&quot;,
+    &quot;Hand him his own gift afterward and keep the girl’s stack intact.&quot;
+  ],
+  &quot;verify&quot;: [
+    &quot;Does he rejoin before he has the third gift?&quot;,
+    &quot;Can all three packages be accounted for after the handover?&quot;
+  ]
+}</pre></details><p style="margin-top:.8rem"><a href="records/gift.json" download>Download prompts and training targets (JSON)</a></p></section></div></div></main>
+<footer><div><a href="../video_editing/">More video editing examples</a></div></footer><script src="seek.js"></script></body></html>

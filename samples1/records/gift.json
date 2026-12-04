@@ -1,0 +1,180 @@
+{
+  "sample": "P22",
+  "source_take": "P22r2",
+  "footage": "clips/gift.mp4",
+  "source_sha256": "1f64e49c8a18bb3adede81cd57e3dfcfe7a3c5747995000ed3ec491fbe9f671d",
+  "source_credit": "https://www.pexels.com/video/5745606/",
+  "observed_timeline_seconds": [
+    [
+      0,
+      3.5,
+      "Seated man gives the girl a large flat gift wrapped with a red ribbon. Another person stands behind them with a smaller box."
+    ],
+    [
+      3.5,
+      10,
+      "The smaller box is raised and placed above the large present. The girl ends up supporting both."
+    ],
+    [
+      10,
+      18.4,
+      "The curly-haired giver releases the small gift and brings his empty hands together as the group reacts."
+    ]
+  ],
+  "preserve": "Track three separate boxes in the revised take, including the source of the third. Neither the first nor second jumps back into a giver’s hands.",
+  "status": "Authored planning examples for supervised fine-tuning; the player contains the filmed original. Later turns assume the preceding edits were approved.",
+  "rule_key": {
+    "r0": "The persistent direction from the first user instruction."
+  },
+  "reference_annotation": {
+    "history_a": "Keep the girl’s two gifts. After helping with the small box, have its giver wait quietly beside her until he receives a gift of his own.",
+    "history_b": "Keep the same two handovers. After helping with the small box, have its giver wait quietly until the seated host invites him back into the celebration.",
+    "common_edit": "Give the curly-haired guest a present too. Keep the host’s invitation for later.",
+    "expected_a": "Establish a third package on the side table before the new handover. The host picks it up and gives it to the waiting guest; the guest turns back toward the group once it is supported.",
+    "expected_b": "Establish and transfer the same third package. Its recipient holds it and stays apart until the later invitation.",
+    "followup": "Have the host invite him before the third package is handed over.",
+    "followup_expected": "A: he waits to join until the release of the third package. B: he joins on the invitation and can receive the package afterward. Keep the girl holding her original stack.",
+    "preserve": "Track three separate boxes in the revised take, including the source of the third. Neither the first nor second jumps back into a giver’s hands."
+  },
+  "examples": [
+    {
+      "history_variant": "A",
+      "turn": 2,
+      "approved_instructions": [
+        {
+          "turn": 1,
+          "instruction": "Keep the girl’s two gifts. After helping with the small box, have its giver wait quietly beside her until he receives a gift of his own."
+        }
+      ],
+      "new_request": "Give the curly-haired guest a present too. Keep the host’s invitation for later.",
+      "target": {
+        "rules": [
+          {
+            "id": "r0",
+            "binding": "event",
+            "state": "active",
+            "action": "recompute"
+          }
+        ],
+        "scene_changes": [
+          "Give the curly-haired guest his own gift. Keep the invitation later."
+        ],
+        "support_repairs": [
+          "Establish a third package on the side table before the handover.",
+          "Let the host lift it and release it only after the guest supports it.",
+          "Have the guest rejoin once he has received it. The girl continues holding her stack."
+        ],
+        "verify": [
+          "Can the third box be followed from the table into the guest’s hands?",
+          "Does the guest rejoin after release and before the invitation?",
+          "Does the girl still hold the first two boxes?"
+        ]
+      }
+    },
+    {
+      "history_variant": "A",
+      "turn": 3,
+      "approved_instructions": [
+        {
+          "turn": 1,
+          "instruction": "Keep the girl’s two gifts. After helping with the small box, have its giver wait quietly beside her until he receives a gift of his own."
+        },
+        {
+          "turn": 2,
+          "instruction": "Give the curly-haired guest a present too. Keep the host’s invitation for later."
+        }
+      ],
+      "new_request": "Have the host invite him before the third package is handed over.",
+      "target": {
+        "rules": [
+          {
+            "id": "r0",
+            "binding": "event",
+            "state": "active",
+            "action": "preserve"
+          }
+        ],
+        "scene_changes": [
+          "Move the invitation earlier than the handover."
+        ],
+        "support_repairs": [
+          "Keep the guest waiting through the invitation.",
+          "Keep the third package on the table until the host collects it, then let the guest accept it and turn back toward the group."
+        ],
+        "verify": [
+          "Is the guest still waiting immediately after the early invitation?",
+          "Does he rejoin after taking his own box, with the girl still holding hers?"
+        ]
+      }
+    },
+    {
+      "history_variant": "B",
+      "turn": 2,
+      "approved_instructions": [
+        {
+          "turn": 1,
+          "instruction": "Keep the same two handovers. After helping with the small box, have its giver wait quietly until the seated host invites him back into the celebration."
+        }
+      ],
+      "new_request": "Give the curly-haired guest a present too. Keep the host’s invitation for later.",
+      "target": {
+        "rules": [
+          {
+            "id": "r0",
+            "binding": "event",
+            "state": "active",
+            "action": "preserve"
+          }
+        ],
+        "scene_changes": [
+          "Give the curly-haired guest a third gift and retain the later invitation."
+        ],
+        "support_repairs": [
+          "Show the third package on the table before the host picks it up.",
+          "Keep the guest slightly apart, holding his gift, until the host invites him.",
+          "Leave both earlier gifts with the girl."
+        ],
+        "verify": [
+          "Is there a visible source and a supported handover for the new box?",
+          "Does a visible invitation precede his return to the group?"
+        ]
+      }
+    },
+    {
+      "history_variant": "B",
+      "turn": 3,
+      "approved_instructions": [
+        {
+          "turn": 1,
+          "instruction": "Keep the same two handovers. After helping with the small box, have its giver wait quietly until the seated host invites him back into the celebration."
+        },
+        {
+          "turn": 2,
+          "instruction": "Give the curly-haired guest a present too. Keep the host’s invitation for later."
+        }
+      ],
+      "new_request": "Have the host invite him before the third package is handed over.",
+      "target": {
+        "rules": [
+          {
+            "id": "r0",
+            "binding": "event",
+            "state": "active",
+            "action": "recompute"
+          }
+        ],
+        "scene_changes": [
+          "Bring the invitation ahead of the handover."
+        ],
+        "support_repairs": [
+          "Have the guest turn toward the host on the invitation while his hands are still empty.",
+          "Hand him his own gift afterward and keep the girl’s stack intact."
+        ],
+        "verify": [
+          "Does he rejoin before he has the third gift?",
+          "Can all three packages be accounted for after the handover?"
+        ]
+      }
+    }
+  ]
+}

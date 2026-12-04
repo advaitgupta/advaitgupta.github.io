@@ -1,0 +1,177 @@
+{
+  "sample": "V06",
+  "source_take": "V06",
+  "footage": "clips/robot.mp4",
+  "source_sha256": "3e2d923663391922a7aa700211c7ce5ef318a5f8dde00a76de9e323203fd10b0",
+  "source_credit": "https://www.pexels.com/video/16938947/",
+  "observed_timeline_seconds": [
+    [
+      0,
+      4,
+      "Orange industrial arm grips a slatted pallet at a tilted feeder behind the stack."
+    ],
+    [
+      4,
+      10.5,
+      "It lifts one pallet, turns and levels it over the foreground stack."
+    ],
+    [
+      10.5,
+      16.2,
+      "It sets the pallet down, disengages and retreats empty."
+    ]
+  ],
+  "preserve": "Keep one incoming pallet, its original feeder, the safety barrier, and an empty gripper on retreat.",
+  "status": "Authored planning examples for supervised fine-tuning; the player contains the filmed original. Later turns assume the preceding edits were approved.",
+  "rule_key": {
+    "r0": "The persistent direction from the first user instruction."
+  },
+  "reference_annotation": {
+    "history_a": "Always stack the empty pallets on the same movable base pallet. Keep their slats aligned at release.",
+    "history_b": "Use the marked stacking bay in front of the arm; that location stays fixed even if the pallet stack is moved.",
+    "common_edit": "Slide the existing stack to the left before the arm finishes lifting the next pallet. Leave the original bay clear.",
+    "expected_a": "Move the descent target left; the incoming pallet settles on top of the moved stack.",
+    "expected_b": "Keep the original descent location and lower farther to start a new stack on the floor of the emptied bay.",
+    "followup": "Roll the original stack back only after the gripper has withdrawn. Stop short if the bay is occupied.",
+    "followup_expected": "A: original base and load move back together. B: the new pallet occupies the bay, so the returning stack stops short.",
+    "preserve": "Keep one incoming pallet, its original feeder, the safety barrier, and an empty gripper on retreat."
+  },
+  "examples": [
+    {
+      "history_variant": "A",
+      "turn": 2,
+      "approved_instructions": [
+        {
+          "turn": 1,
+          "instruction": "Always stack the empty pallets on the same movable base pallet. Keep their slats aligned at release."
+        }
+      ],
+      "new_request": "Slide the existing stack to the left before the arm finishes lifting the next pallet. Leave the original bay clear.",
+      "target": {
+        "rules": [
+          {
+            "id": "r0",
+            "binding": "invariant",
+            "state": "active",
+            "action": "recompute"
+          }
+        ],
+        "scene_changes": [
+          "Slide the existing stack left during the lift."
+        ],
+        "support_repairs": [
+          "Redirect the carrying arm left and lower the pallet onto the moved stack.",
+          "Match the slats, release once the load rests on top, and retract empty."
+        ],
+        "verify": [
+          "Is the incoming pallet supported by the same moved base stack?",
+          "Is the original bay empty after release?"
+        ]
+      }
+    },
+    {
+      "history_variant": "A",
+      "turn": 3,
+      "approved_instructions": [
+        {
+          "turn": 1,
+          "instruction": "Always stack the empty pallets on the same movable base pallet. Keep their slats aligned at release."
+        },
+        {
+          "turn": 2,
+          "instruction": "Slide the existing stack to the left before the arm finishes lifting the next pallet. Leave the original bay clear."
+        }
+      ],
+      "new_request": "Roll the original stack back only after the gripper has withdrawn. Stop short if the bay is occupied.",
+      "target": {
+        "rules": [
+          {
+            "id": "r0",
+            "binding": "invariant",
+            "state": "active",
+            "action": "preserve"
+          }
+        ],
+        "scene_changes": [
+          "Roll the stack back after the gripper withdraws."
+        ],
+        "support_repairs": [
+          "Move the newly deposited pallet along with the supporting stack.",
+          "Stop in the empty bay without crossing the retreating gripper."
+        ],
+        "verify": [
+          "Does the new pallet stay on top during the return?",
+          "Is the gripper clear before the stack moves?"
+        ]
+      }
+    },
+    {
+      "history_variant": "B",
+      "turn": 2,
+      "approved_instructions": [
+        {
+          "turn": 1,
+          "instruction": "Use the marked stacking bay in front of the arm; that location stays fixed even if the pallet stack is moved."
+        }
+      ],
+      "new_request": "Slide the existing stack to the left before the arm finishes lifting the next pallet. Leave the original bay clear.",
+      "target": {
+        "rules": [
+          {
+            "id": "r0",
+            "binding": "invariant",
+            "state": "active",
+            "action": "preserve"
+          }
+        ],
+        "scene_changes": [
+          "Slide the stack left and keep the original floor bay as the drop site."
+        ],
+        "support_repairs": [
+          "Lower the incoming pallet farther because the old stack is gone.",
+          "Set it on the bay floor before releasing and retracting."
+        ],
+        "verify": [
+          "Is the incoming pallet resting at floor height in the original bay?",
+          "Is the moved stack separate?"
+        ]
+      }
+    },
+    {
+      "history_variant": "B",
+      "turn": 3,
+      "approved_instructions": [
+        {
+          "turn": 1,
+          "instruction": "Use the marked stacking bay in front of the arm; that location stays fixed even if the pallet stack is moved."
+        },
+        {
+          "turn": 2,
+          "instruction": "Slide the existing stack to the left before the arm finishes lifting the next pallet. Leave the original bay clear."
+        }
+      ],
+      "new_request": "Roll the original stack back only after the gripper has withdrawn. Stop short if the bay is occupied.",
+      "target": {
+        "rules": [
+          {
+            "id": "r0",
+            "binding": "invariant",
+            "state": "active",
+            "action": "preserve"
+          }
+        ],
+        "scene_changes": [
+          "Bring the old stack back toward the bay after the arm withdraws."
+        ],
+        "support_repairs": [
+          "Keep the single newly deposited pallet in place.",
+          "Stop the moving stack short of that occupied space."
+        ],
+        "verify": [
+          "Is there still one pallet in the bay?",
+          "Does the returning stack stop without intersecting it?"
+        ]
+      }
+    }
+  ]
+}

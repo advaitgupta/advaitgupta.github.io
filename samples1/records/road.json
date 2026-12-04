@@ -1,0 +1,176 @@
+{
+  "sample": "V11",
+  "source_take": "V11",
+  "footage": "clips/road.mp4",
+  "source_sha256": "204b5b98a7983aa58f40569465d64ce2a0664df741ea99ddee7a2a4094c62106",
+  "source_credit": "https://www.pexels.com/video/1690137/",
+  "observed_timeline_seconds": [
+    [
+      0,
+      3,
+      "White SUV enters the flooded part of a dirt track."
+    ],
+    [
+      3,
+      8,
+      "The SUV drives toward camera and pushes muddy water aside."
+    ],
+    [
+      8,
+      12,
+      "It exits close past the camera; rippled wet tire ruts remain."
+    ]
+  ],
+  "preserve": "Keep direction of travel, SUV identity and the dirt-track ruts. Never show a splash on a dry patch.",
+  "status": "Authored planning examples for supervised fine-tuning; the player contains the filmed original. Later turns assume the preceding edits were approved.",
+  "rule_key": {
+    "r0": "The persistent direction from the first user instruction."
+  },
+  "reference_annotation": {
+    "history_a": "For the test, slow the SUV at the first patch of standing water and return to the approach speed after the rear tires clear it.",
+    "history_b": "For repeatability, slow the SUV over this fixed stretch of the track and return to the approach speed at its end.",
+    "common_edit": "Move the puddle closer to the camera and leave the original stretch damp but free of standing water.",
+    "expected_a": "Move deceleration and recovery with the wet crossing; splash only at the new puddle.",
+    "expected_b": "Keep the slow stretch at its original landmarks; splash later when it reaches the relocated puddle.",
+    "followup": "Drain the new puddle before this run.",
+    "followup_expected": "A: remove the water-triggered slow interval. B: keep the fixed slow interval. Both lose the splash.",
+    "preserve": "Keep direction of travel, SUV identity and the dirt-track ruts. Never show a splash on a dry patch."
+  },
+  "examples": [
+    {
+      "history_variant": "A",
+      "turn": 2,
+      "approved_instructions": [
+        {
+          "turn": 1,
+          "instruction": "For the test, slow the SUV at the first patch of standing water and return to the approach speed after the rear tires clear it."
+        }
+      ],
+      "new_request": "Move the puddle closer to the camera and leave the original stretch damp but free of standing water.",
+      "target": {
+        "rules": [
+          {
+            "id": "r0",
+            "binding": "event",
+            "state": "active",
+            "action": "recompute"
+          }
+        ],
+        "scene_changes": [
+          "Relocate the standing water closer to the camera."
+        ],
+        "support_repairs": [
+          "Keep the original stretch damp and drive through it at approach speed.",
+          "Slow for the relocated puddle, splash on tire contact, and recover speed after the rear tires clear it."
+        ],
+        "verify": [
+          "Do the slowdown and the splash both move with the wet crossing?",
+          "Does the original stretch stay free of standing water?"
+        ]
+      }
+    },
+    {
+      "history_variant": "A",
+      "turn": 3,
+      "approved_instructions": [
+        {
+          "turn": 1,
+          "instruction": "For the test, slow the SUV at the first patch of standing water and return to the approach speed after the rear tires clear it."
+        },
+        {
+          "turn": 2,
+          "instruction": "Move the puddle closer to the camera and leave the original stretch damp but free of standing water."
+        }
+      ],
+      "new_request": "Drain the new puddle before this run.",
+      "target": {
+        "rules": [
+          {
+            "id": "r0",
+            "binding": "event",
+            "state": "dormant",
+            "action": "restore_fallback"
+          }
+        ],
+        "scene_changes": [
+          "Drain the relocated puddle before the run."
+        ],
+        "support_repairs": [
+          "Use the approach speed through both former wet locations.",
+          "Remove spray from those dry crossings. Retain the same track and vehicle."
+        ],
+        "verify": [
+          "Does the SUV pass without a water-triggered slowdown?",
+          "Is there any spray where the surface is dry?"
+        ]
+      }
+    },
+    {
+      "history_variant": "B",
+      "turn": 2,
+      "approved_instructions": [
+        {
+          "turn": 1,
+          "instruction": "For repeatability, slow the SUV over this fixed stretch of the track and return to the approach speed at its end."
+        }
+      ],
+      "new_request": "Move the puddle closer to the camera and leave the original stretch damp but free of standing water.",
+      "target": {
+        "rules": [
+          {
+            "id": "r0",
+            "binding": "invariant",
+            "state": "active",
+            "action": "preserve"
+          }
+        ],
+        "scene_changes": [
+          "Relocate the puddle closer to the camera."
+        ],
+        "support_repairs": [
+          "Keep deceleration and recovery at the original landmarks.",
+          "Move only the tire splash to the new water contact."
+        ],
+        "verify": [
+          "Is the SUV slower on the original stretch?",
+          "Does spray first appear at the new puddle?"
+        ]
+      }
+    },
+    {
+      "history_variant": "B",
+      "turn": 3,
+      "approved_instructions": [
+        {
+          "turn": 1,
+          "instruction": "For repeatability, slow the SUV over this fixed stretch of the track and return to the approach speed at its end."
+        },
+        {
+          "turn": 2,
+          "instruction": "Move the puddle closer to the camera and leave the original stretch damp but free of standing water."
+        }
+      ],
+      "new_request": "Drain the new puddle before this run.",
+      "target": {
+        "rules": [
+          {
+            "id": "r0",
+            "binding": "invariant",
+            "state": "active",
+            "action": "preserve"
+          }
+        ],
+        "scene_changes": [
+          "Drain the relocated puddle before the run."
+        ],
+        "support_repairs": [
+          "Remove the splash while retaining the slowdown and recovery between the same two landmarks."
+        ],
+        "verify": [
+          "Does the SUV still slow on the fixed stretch even without water?",
+          "Do the tires pass both locations without a splash?"
+        ]
+      }
+    }
+  ]
+}

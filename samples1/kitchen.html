@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="In the original shot the tray with the pink side dish is ready first. A second tray makes the order of service matter."><title>Rice service · Video revision samples</title><link rel="stylesheet" href="style.css"></head>
+<body><a class="skip" href="#sample">Skip to sample</a>
+<header><div><h1>Video revision samples</h1><p>Five filmed scenes. For each one, read two possible first instructions and see how they change the answer to the same later request.</p></div></header>
+<nav aria-label="Choose a sample"><div><a class="sample-link" href="./"><img src="stills/gift.jpg" alt="" width="84" height="56"><span>Gift exchange</span></a><a class="sample-link" href="robot.html"><img src="stills/robot.jpg" alt="" width="84" height="56"><span>Pallet stack</span></a><a class="sample-link" href="road.html"><img src="stills/road.jpg" alt="" width="84" height="56"><span>Puddle crossing</span></a><a class="sample-link" href="kitchen.html" aria-current="page"><img src="stills/kitchen.jpg" alt="" width="84" height="56"><span>Rice service</span></a><a class="sample-link" href="volleyball.html"><img src="stills/volleyball.jpg" alt="" width="84" height="56"><span>Volleyball pass</span></a></div></nav><main id="sample">
+<div class="heading"><p class="meta">Food service &nbsp;·&nbsp; P24 &nbsp;·&nbsp; 17.0 seconds</p><h2>Which tray gets the rice?</h2><p>In the original shot the tray with the pink side dish is ready first. A second tray makes the order of service matter.</p></div>
+<div class="content"><div class="footage"><figure><div class="media-wrap"><video id="source" controls playsinline preload="metadata" poster="stills/kitchen.jpg" aria-label="Rice service, original footage"><source src="clips/kitchen.mp4" type="video/mp4"><a href="clips/kitchen.mp4">Open the original MP4</a></video></div><figcaption class="caption"><strong>Original footage</strong><a href="https://www.pexels.com/video/8811079/">Source on Pexels</a></figcaption></figure>
+<p class="scene">A server carries a spoonful of rice from a large dish to a metal tray already holding several small bowls and flatbread. The spoon pulls away, leaving the rice in the center.</p><details class="timeline"><summary>Moments to watch</summary><ol><li><a href="clips/kitchen.mp4#t=0" data-seek="0" aria-label="Play source from 0 seconds">0:00</a><span>A blue-sleeved server holds a portion of rice on a utensil near the large dish. A metal tray holds several small bowls and a flatbread.</span></li><li><a href="clips/kitchen.mp4#t=5" data-seek="5" aria-label="Play source from 5 seconds">0:05</a><span>Server reaches to the tray and places food in its open center among the bowls.</span></li><li><a href="clips/kitchen.mp4#t=12" data-seek="12" aria-label="Play source from 12 seconds">0:12</a><span>The hand withdraws leaving the serving of rice on the tray, with bowls still around it.</span></li></ol></details></div>
+<div class="steps"><section class="turn"><h3>1. Give the first instruction</h3><p class="hint">A and B are two separate editing sessions. The user gives one of these instructions.</p><div class="pair"><div class="branch a"><h4>A · First tray ready</h4><blockquote>Finish whichever of two orders is plated first with the rice. The tray already furnished with bowls is first in the approved take.</blockquote></div><div class="branch b"><h4>B · Order with the pink bowl</h4><blockquote>Reserve the rice for the metal tray with the pink side dish, even if another order is ready before it.</blockquote></div></div></section>
+<section class="turn"><h3>2. Ask for the same change</h3><blockquote class="request">“Have a second tray become ready on the left first. Leave one side bowl to be added to the original tray later.”</blockquote><span class="subhead">What the agent should plan</span><div class="pair"><div class="branch a"><h4>A · First tray ready</h4><p>Place the rice on the left tray; retain the original side dishes and add the delayed bowl without duplicating the serving.</p></div><div class="branch b"><h4>B · Order with the pink bowl</h4><p>Keep the rice for the tray with the pink bowl; hold it in its source dish or on the utensil until that order is complete.</p></div></div></section>
+<section class="turn"><h3>3. Revise it once more</h3><blockquote class="request">“Have the server exchange the positions of the two trays before the rice leaves the utensil.”</blockquote><span class="subhead">What the agent should plan now</span><div class="pair"><div class="branch a"><h4>A · First tray ready</h4><p>Follow the tray that became ready first to its new position. Put the rice on that tray even though it has moved.</p></div><div class="branch b"><h4>B · Order with the pink bowl</h4><p>Follow the tray with the pink side dish to its new position and wait for that order to be complete before serving it.</p></div></div></section>
+<section class="training"><h3>The agent’s training target</h3><p>In supervised fine-tuning (SFT), the agent sees frames, the earlier instructions from one session, and the latest request. Its reference plan specifies the rule to remember, the change to make, any other edits it requires, and what to check afterward.</p><p><strong>Keep across edits.</strong> One serving of rice and one pink bowl; every portion in a tray comes from a visible utensil.</p><p>The records below are hand-written reference plans. Turn 3 assumes the previous edit was accepted. The player shows the filmed starting scene.</p><details class="records"><summary>Turn 2 · A · First tray ready</summary><pre>{
+  &quot;rules&quot;: [
+    {
+      &quot;id&quot;: &quot;r0&quot;,
+      &quot;binding&quot;: &quot;event&quot;,
+      &quot;state&quot;: &quot;active&quot;,
+      &quot;action&quot;: &quot;recompute&quot;
+    }
+  ],
+  &quot;scene_changes&quot;: [
+    &quot;Make the new left tray ready first and delay the last bowl for the original tray.&quot;
+  ],
+  &quot;support_repairs&quot;: [
+    &quot;Redirect the loaded utensil to the first-ready tray.&quot;,
+    &quot;Add the original tray’s delayed bowl separately. Keep one serving of rice.&quot;
+  ],
+  &quot;verify&quot;: [
+    &quot;Does the first completed tray get the rice?&quot;,
+    &quot;Is the other tray still carrying its original side dishes?&quot;
+  ]
+}</pre></details><details class="records"><summary>Turn 2 · B · Order with the pink bowl</summary><pre>{
+  &quot;rules&quot;: [
+    {
+      &quot;id&quot;: &quot;r0&quot;,
+      &quot;binding&quot;: &quot;invariant&quot;,
+      &quot;state&quot;: &quot;active&quot;,
+      &quot;action&quot;: &quot;preserve&quot;
+    }
+  ],
+  &quot;scene_changes&quot;: [
+    &quot;Make the new left tray ready first and delay one bowl for the original order.&quot;
+  ],
+  &quot;support_repairs&quot;: [
+    &quot;Hold the rice in the dish or on the utensil until the tray with the pink side dish is complete.&quot;,
+    &quot;Place the single serving on that tray.&quot;
+  ],
+  &quot;verify&quot;: [
+    &quot;Does the ready left tray stay without rice?&quot;,
+    &quot;Does the rice reach the tray with the pink bowl after completion?&quot;
+  ]
+}</pre></details><details class="records"><summary>Turn 3 · A · First tray ready</summary><pre>{
+  &quot;rules&quot;: [
+    {
+      &quot;id&quot;: &quot;r0&quot;,
+      &quot;binding&quot;: &quot;event&quot;,
+      &quot;state&quot;: &quot;active&quot;,
+      &quot;action&quot;: &quot;preserve&quot;
+    }
+  ],
+  &quot;scene_changes&quot;: [
+    &quot;Swap the trays before the rice leaves the utensil.&quot;
+  ],
+  &quot;support_repairs&quot;: [
+    &quot;Keep track of which tray was ready first across the swap. Redirect the server’s reach to its new position.&quot;
+  ],
+  &quot;verify&quot;: [
+    &quot;Does the rice land on the same first-ready tray after it moves?&quot;,
+    &quot;Does the serving leave the utensil only once?&quot;
+  ]
+}</pre></details><details class="records"><summary>Turn 3 · B · Order with the pink bowl</summary><pre>{
+  &quot;rules&quot;: [
+    {
+      &quot;id&quot;: &quot;r0&quot;,
+      &quot;binding&quot;: &quot;invariant&quot;,
+      &quot;state&quot;: &quot;active&quot;,
+      &quot;action&quot;: &quot;preserve&quot;
+    }
+  ],
+  &quot;scene_changes&quot;: [
+    &quot;Swap the two trays before the rice is deposited.&quot;
+  ],
+  &quot;support_repairs&quot;: [
+    &quot;Track the pink bowl and its tray through the swap. Wait for its last side dish, then serve at the new location.&quot;
+  ],
+  &quot;verify&quot;: [
+    &quot;Does the serving end up beside the pink bowl?&quot;,
+    &quot;Are both trays and the single serving accounted for?&quot;
+  ]
+}</pre></details><p style="margin-top:.8rem"><a href="records/kitchen.json" download>Download prompts and training targets (JSON)</a></p></section></div></div></main>
+<footer><div><a href="../video_editing/">More video editing examples</a></div></footer><script src="seek.js"></script></body></html>
