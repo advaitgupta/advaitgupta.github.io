@@ -27,8 +27,8 @@
     "r0": "The persistent direction from the first user instruction."
   },
   "reference_annotation": {
-    "history_a": "After the curly-haired guest gives the girl the small box, he stays beside her looking sad. The seated man in the tan jacket is the host. The guest won’t join the party until he gets a gift of his own.",
-    "history_b": "After the curly-haired guest gives the girl the small box, he stays beside her looking sad. The seated man in the tan jacket is the host. The guest won’t join the party until the host invites him.",
+    "history_a": "After the curly-haired guest gives the girl the small box, he stays beside her looking sad. The seated man in the tan jacket is the host. The guest won’t join the party until he gets a gift of his own. Once he has one, he cheers up and goes straight over to the group.",
+    "history_b": "After the curly-haired guest gives the girl the small box, he stays beside her looking sad. The seated man in the tan jacket is the host. The guest won’t join the party until the host invites him. Once the host invites him, he cheers up and goes straight over to the group.",
     "common_edit": "After the girl gets her gifts, have the seated host give the curly-haired guest a present too. A little later, have the host invite him to join the group.",
     "expected_a": "Show where the extra gift comes from. Once he has it, he cheers up and joins. The girl keeps both her boxes.",
     "expected_b": "Show where the extra gift comes from. He stays beside the girl holding it until the host invites him. Then he joins.",
@@ -45,7 +45,7 @@
       "approved_instructions": [
         {
           "turn": 1,
-          "instruction": "After the curly-haired guest gives the girl the small box, he stays beside her looking sad. The seated man in the tan jacket is the host. The guest won’t join the party until he gets a gift of his own."
+          "instruction": "After the curly-haired guest gives the girl the small box, he stays beside her looking sad. The seated man in the tan jacket is the host. The guest won’t join the party until he gets a gift of his own. Once he has one, he cheers up and goes straight over to the group."
         }
       ],
       "new_request": "After the girl gets her gifts, have the seated host give the curly-haired guest a present too. A little later, have the host invite him to join the group.",
@@ -83,7 +83,7 @@
       "approved_instructions": [
         {
           "turn": 1,
-          "instruction": "After the curly-haired guest gives the girl the small box, he stays beside her looking sad. The seated man in the tan jacket is the host. The guest won’t join the party until he gets a gift of his own."
+          "instruction": "After the curly-haired guest gives the girl the small box, he stays beside her looking sad. The seated man in the tan jacket is the host. The guest won’t join the party until he gets a gift of his own. Once he has one, he cheers up and goes straight over to the group."
         },
         {
           "turn": 2,
@@ -125,7 +125,7 @@
       "approved_instructions": [
         {
           "turn": 1,
-          "instruction": "After the curly-haired guest gives the girl the small box, he stays beside her looking sad. The seated man in the tan jacket is the host. The guest won’t join the party until the host invites him."
+          "instruction": "After the curly-haired guest gives the girl the small box, he stays beside her looking sad. The seated man in the tan jacket is the host. The guest won’t join the party until the host invites him. Once the host invites him, he cheers up and goes straight over to the group."
         }
       ],
       "new_request": "After the girl gets her gifts, have the seated host give the curly-haired guest a present too. A little later, have the host invite him to join the group.",
@@ -163,7 +163,7 @@
       "approved_instructions": [
         {
           "turn": 1,
-          "instruction": "After the curly-haired guest gives the girl the small box, he stays beside her looking sad. The seated man in the tan jacket is the host. The guest won’t join the party until the host invites him."
+          "instruction": "After the curly-haired guest gives the girl the small box, he stays beside her looking sad. The seated man in the tan jacket is the host. The guest won’t join the party until the host invites him. Once the host invites him, he cheers up and goes straight over to the group."
         },
         {
           "turn": 2,
