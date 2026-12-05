@@ -44,8 +44,10 @@ function counts(){
 function header(s){
  const h=el("section","sample-header");add(h,el("p","meta",domains[s.domain]+"  /  "+s.id),el("h1","",s.title),
  el("p","small",workflows[s.workflow]+" · "+s.dataset+" · "+s.turns+" turns in each history"));
- const status={pending:"Second alignment review pending",revised:"Instructions revised after checking the footage",confirmed:"Footage and instructions checked again",replacement_verified:"Replacement footage and instructions checked together"};
- h.append(el("p","small",status[s.alignment_review]||status.pending));return h;
+ const status={pending:"Second alignment review pending",revised:"Instructions revised",confirmed:"Instructions confirmed",replacement_verified:"Replacement footage approved"};
+ const view={selected_frames:"Selected frames checked against both histories",dense_original:"Full review sequence checked against both histories",dense_replacement:"Full replacement sequence checked against both histories"};
+ const details=[status[s.alignment_review]||status.pending,view[s.second_visual_review]].filter(Boolean);
+ h.append(el("p","small",details.join(" · ")));return h;
 }
 function source(s){
  const pane=el("section","source");const url=s.local_media||service+"/media/"+s.media;
@@ -67,7 +69,7 @@ function source(s){
  if(srcPrompt){const g=detail("Source generation prompt");add(pane,add(g,el("p","",srcPrompt.text),inputNote(s,srcPrompt.id,"Suggestion for the generation prompt")));}
  const provenance=detail("Source and review details");
  add(provenance,el("p","",s.dataset+" · "+s.source_id),link("Source credit ↗",s.source_url),
-     el("p","",s.review_method),el("p","small",formatCount(s.reviewed_frames)+" frames reviewed · "+s.native_fps.toFixed(2)+" native fps · take "+s.take));
+     el("p","",s.review_method),el("p","small",formatCount(s.reviewed_frames)+" frames in the original source review · "+s.native_fps.toFixed(2)+" native fps · take "+s.take));
  if(s.seed!==null && s.seed!==undefined)provenance.append(el("p","small","Generation seed "+s.seed));
  for(const req of s.source_requirements)provenance.append(el("p","small",(req.requirement||"")+" — "+(req.observation||req.state||"")));
  add(pane,provenance);return pane;
@@ -162,8 +164,11 @@ async function exportReport(){
     }))};
   }));
   const done=samples.filter(s=>s.reviewed).length;
+  const withheld_feedback=Object.entries(rr.data)
+   .filter(([id,fields])=>id!=="_resume" && !byId.has(id) && Object.keys(fields).length)
+   .map(([sample_id,fields])=>({sample_id,fields}));
   download({format:"video-revision-review/v1",snapshot:snap,sync_status:online && !rr.pending.size?"synced":"device_copy",reviewer_ref:rr.key.slice(0,12),exported_at:new Date().toISOString(),last_sample:current.id,
-   total:samples.length,reviewed:done,remaining:samples.length-done,samples},"video-review-"+rr.key.slice(0,12)+"-"+new Date().toISOString().slice(0,10)+".json");
+   total:samples.length,reviewed:done,remaining:samples.length-done,samples,withheld_feedback},"video-review-"+rr.key.slice(0,12)+"-"+new Date().toISOString().slice(0,10)+".json");
  }catch{warn("The export could not load the full catalog. Your comments are saved. Retry the download.");}
  finally{button.disabled=false;button.textContent="Download review JSON";}
 }
