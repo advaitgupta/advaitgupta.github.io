@@ -82,28 +82,42 @@ function promptBlock(s,v){
 function risk(s){
  const r=el("aside","risk");add(r,el("strong","","Where a baseline might slip"));
  if(knownRisks[s.id])r.append(el("p","",knownRisks[s.id]));
- else {
-  const diff=s.plans.find(p=>p.history==="A" && p.expected!==outcome(s,p.turn,"B").expected);
-  if(diff){
-   const b=outcome(s,diff.turn,"B");
-   add(r,el("p","","On turn "+diff.turn+", an editor using only the latest words could give history A the answer written for B."),
-     el("p","","That would mean “"+b.expected+"” when A calls for “"+diff.expected+"”"));
-  }else r.append(el("p","","An editor could lose an earlier constraint while carrying out the latest request. Check what each history says to preserve."));
+ const checks=detail("Compare the two plans at each follow-up");
+ if(s.history_checks?.length)r.append(el("p","","History changes what should appear in turns "+s.history_checks.join(", ")+". Open a turn to see both answers."));
+ checks.open=true;
+ for(let turn=2;turn<=s.turns;turn++){
+  const row=detail("Turn "+turn+(s.history_checks?.includes(turn)?" · history check":""));
+  for(const history of ["A","B"]){
+   const plan=outcome(s,turn,history);
+   if(plan)add(row,el("strong","","History "+history),el("p","",plan.expected));
+  }
+  checks.append(row);
  }
- r.append(el("small","hint","This is a predicted failure to check."));return r;
+ add(r,checks,el("small","hint","Read the new request on its own, then compare the action, timing and people in the two plans. Some turns bring the histories back to the same result."));return r;
+}
+function revisionScope(sample,plan){
+ const first=sample.prompts.find(p=>p.turn===1&&p.history===plan.history);
+ const earlier=sample.plans.filter(p=>p.history===plan.history&&p.turn<plan.turn);
+ return {...sample.scope_policy,base_turn:plan.turn-1,source_sha256:sample.source_sha256,
+  source_events_to_compare:sample.observations,accepted_edits_to_compare:[first.text,...earlier.map(p=>p.expected)]};
 }
 function training(s){
  const d=detail("Agent plan and training records","plan");
  add(d,el("p","","For each turn, the planner receives the source context, the approved instructions from one history, and the new request. The reference answer describes the edit and what must stay."));
  for(const p of s.plans){
   const structured=s.structured_plans.find(e=>e.turn===p.turn && e.history_variant===p.history);
-  const target=structured?.target||{expected:p.expected,preserve:p.preserve};
+  const target={...(structured?.target||{expected:p.expected}),preserve:p.preserve,
+   revision_scope:revisionScope(s,p)};
   const item=detail("Turn "+p.turn+" · History "+p.history,"plan");
   const approved=s.prompts.filter(x=>x.turn>0&&x.turn<p.turn&&x.history.includes(p.history)).map(x=>x.text);
   const request=s.prompts.find(x=>x.turn===p.turn&&x.history.includes(p.history)).text;
-  item.append(el("pre","",JSON.stringify({approved_instructions:approved,new_request:request,target},null,2)));d.append(item);
+  item.append(el("pre","",JSON.stringify({approved_instructions:approved,new_request:request,target},null,2)));
+  for(const alt of s.alternate_requests||[]){
+   if(alt.turn===p.turn)item.append(el("p","","A shorter training request with this same plan"),el("blockquote","",alt.request));
+  }
+  d.append(item);
  }
- const raw=el("button","", "Download sample record");raw.onclick=()=>download(s,s.id+"-sample.json");d.append(raw);return d;
+ const raw=el("button","", "Download sample record");raw.onclick=()=>download({...s,plans:s.plans.map(p=>({...p,revision_scope:revisionScope(s,p)}))},s.id+"-sample.json");d.append(raw);return d;
 }
 function flow(s){
  const pane=el("section","right");add(pane,el("h2","","Editing instructions"),el("p","hint","Start each history from the same footage. Each follow-up assumes the previous edit in that history was accepted."),add(el("div","pair"),promptBlock(s,"A"),promptBlock(s,"B")));
@@ -123,7 +137,7 @@ function flow(s){
   pane.append(block);
  }
  const keep=[...new Set(s.plans.map(p=>p.preserve))];const checks=el("section","turn");
- add(checks,el("h3","","What the agent should keep"),...keep.map(p=>el("p","",p)),el("h3","","What to verify"),el("p","",s.question));
+ add(checks,el("h3","","What the agent should keep"),el("p","",s.scope_policy?.instruction),...keep.map(p=>el("p","",p)),el("h3","","What to verify"),el("p","",s.question));
  add(pane,checks,risk(s),training(s));
  const general=el("section","general");add(general,el("h2","","Sample review"),inputNote(s,"general","General suggestions for "+s.id));
  const mark=el("input");mark.type="checkbox";mark.id="mark-done";mark.checked=isReviewed(s,review.data[s.id]);
