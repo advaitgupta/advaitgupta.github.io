@@ -83,10 +83,20 @@ function risk(s){
  const r=el("aside","risk");add(r,el("strong","","Where a baseline might slip"));
  if(knownRisks[s.id])r.append(el("p","",knownRisks[s.id]));
  const checks=detail("Compare the two plans at each follow-up");
- if(s.history_checks?.length)r.append(el("p","","History changes what should appear in turns "+s.history_checks.join(", ")+". Open a turn to see both answers."));
+ const review=s.semantic_review;
+ if(review){
+  r.append(el("p","",review.entities));
+  for(const h of ["A","B"])r.append(el("p","","Earlier rule "+h+" · "+review.rules[h]));
+ }else r.append(el("p","","The rule comparisons and the identities of the people and objects still need review."));
+
  checks.open=true;
  for(let turn=2;turn<=s.turns;turn++){
-  const row=detail("Turn "+turn+(s.history_checks?.includes(turn)?" · history check":""));
+  const row=detail("Turn "+turn+(review?.contrasts.some(c=>c.turn===turn)?" · history check":""));
+  const witness=review?.contrasts.find(c=>c.turn===turn);
+  if(witness){
+   row.append(el("p","",witness.event));
+   for(const h of ["A","B"])row.append(el("p","","What to watch for under "+h+" · "+witness[h]));
+  }
   for(const history of ["A","B"]){
    const plan=outcome(s,turn,history);
    if(plan)add(row,el("strong","","History "+history),el("p","",plan.expected));
