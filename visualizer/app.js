@@ -7,7 +7,7 @@ const domains={cooking_assembly:"Cooking & assembly",driving:"Driving",physical_
 const workflows={real_video_first:"Real video first",real_plan_first:"Plan matched to real video",generated_plan_first:"Generated from a plan"};
 const detail=(title,cls="details")=>{const n=el("details",cls);n.append(el("summary","",title));return n;};
 const knownRisks={
- P22:"The host hopes the guest will come over for a gift. An editor might show him joining immediately in both versions. If he waits for a gift, he stays beside the girl. If he waits for an invitation, he can join empty-handed.",
+ P22:"The host hopes the guest will take the chair. If the guest waits for a present, he stays behind the girl and the chair stays empty. If he waits for an invitation, he sits beside the host empty-handed.",
  G12:"An editor might move the blue interval with the shadow in both versions. That would undo the second director’s decision to tie the effect to the original time interval.",
  V06:"An editor might always place the pallet on the moved stack. That placement breaks the instruction that ties the next pallet to the marked spot on the floor.",
  V11:"An editor might shift the stop with the puddle in both versions. One driver stops at the water’s edge. The other stops at the original checkpoint.",
