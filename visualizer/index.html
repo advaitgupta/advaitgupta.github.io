@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Video revision review</title><link rel="stylesheet" href="style.css?v=1">
+</head><body>
+<header class="mast"><a class="brand" href="./"><span class="mark" aria-hidden="true">▷</span> Video revision <span class="slash">/</span> <span class="muted">Dataset review</span></a><div class="account"><button id="copy-id" hidden>Copy my ID</button> <button id="switch" hidden>Switch reviewer</button></div></header>
+<main id="entry" class="entry"><section class="cover"><img src="../samples1/stills/gift.jpg" alt="The filmed gift exchange from sample P22"><div><span>Original footage · P22</span><strong>Gift exchange</strong></div></section>
+<section class="join"><h1>Review the video edits</h1><p>Watch the original clip, compare two editing histories, and leave suggestions on the prompts and expected results.</p><form id="sign-in"><label for="reviewer">Your reviewer ID</label><div class="join-row"><input id="reviewer" maxlength="100" autocomplete="off" required placeholder="Enter your unique ID"><button type="button" id="new-id">Generate ID</button></div><p class="hint">Keep this ID to resume here on any device. Anyone who knows your ID can open your review.</p><button class="primary" id="enter" disabled>Open review workspace <span aria-hidden="true">→</span></button></form><p id="entry-status" role="status">Loading the sample catalog…</p></section></main>
+<main id="workspace" hidden>
+<section class="bar"><div><button id="browse" class="plain">Browse samples</button><span id="position"></span></div><div><button id="prev" aria-label="Previous sample">← Previous</button><button id="next" aria-label="Next sample">Next →</button></div></section>
+<section class="progress-row"><div class="counts"><strong id="reviewed"></strong><progress id="meter" aria-label="Samples reviewed"></progress></div><div class="tools"><span id="save" role="status"></span><button id="export">Download review JSON</button></div></section>
+<div id="notice" role="alert" hidden></div>
+<div id="sample"></div>
+</main>
+<dialog id="library"><form method="dialog" class="dialog-head"><h2>Browse samples</h2><button aria-label="Close sample browser">Close</button></form>
+<label for="search">Find a sample</label><input id="search" type="search" placeholder="Search by sample ID, scene or source"><div class="filters"><label>Domain<select id="domain"></select></label><label>Source workflow<select id="workflow"></select></label><label>Review status<select id="status-filter"><option value="">All samples</option><option value="remaining">Still to review</option><option value="draft">With draft notes</option><option value="done">Reviewed</option></select></label></div>
+<div id="list-count" role="status"></div><div id="library-list"></div><div class="pages"><button id="list-prev">Previous page</button><button id="list-next">Next page</button></div></dialog>
+<noscript>Enable JavaScript to review the videos and save suggestions.</noscript>
+<script type="module" src="app.js?v=1"></script></body></html>

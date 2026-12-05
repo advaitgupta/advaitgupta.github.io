@@ -1,0 +1,205 @@
+import {Review,reviewerKey,service} from "./store.js?v=1";
+const $=id=>document.getElementById(id);
+const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
+const add=(node,...children)=>{node.append(...children);return node;};
+const formatCount=n=>n.toLocaleString("en-US");
+const domains={cooking_assembly:"Cooking & assembly",driving:"Driving",physical_effects:"Object interactions & physical effects",robotics:"Robotics",social:"Social interaction",sport:"Sport"};
+const workflows={real_video_first:"Real video first",real_plan_first:"Plan matched to real video",generated_plan_first:"Generated from a plan"};
+const detail=(title,cls="details")=>{const n=el("details",cls);n.append(el("summary","",title));return n;};
+const knownRisks={
+ P22:"The host hopes the guest will come over for a gift. An editor might show him joining immediately in both versions. If he waits for a gift, he stays beside the girl. If he waits for an invitation, he can join empty-handed.",
+ G12:"An editor might move the blue interval with the shadow in both versions. That would undo the second director’s decision to tie the effect to the original three seconds.",
+ V06:"An editor might always place the pallet on the moved stack. That placement breaks the instruction that ties the next pallet to the marked spot on the floor.",
+ V11:"An editor might shift the slowdown with the puddle in both versions. One driver slows for standing water, while the other slows on a particular stretch of track.",
+ P24:"An editor might put rice on the first ready tray in both versions. When the order belongs to the pink side dish, the server has to wait for that tray.",
+ P29:"An editor might keep passing to the same player after the receivers swap places. One history ties the pass to a player, the other to a position."
+};
+let catalog,review,current,viewRequest=0,page=0,perPage=12,activeReviewer="";
+const cache=new Map();const byId=new Map();
+const getJson=async url=>{const r=await fetch(url);if(!r.ok)throw Error("Could not open "+url);return r.json();};
+function group(key){if(!cache.has(key))cache.set(key,getJson("data/"+key+".json").catch(e=>{cache.delete(key);throw e;}));return cache.get(key);}
+const record=async meta=>(await group(meta.group))[meta.id];
+function warn(message){$("notice").hidden=!message;$("notice").textContent=message;}
+function link(text,url){const a=el("a","",text);a.href=url;a.target="_blank";a.rel="noopener noreferrer";return a;}
+const time=s=>Math.floor(s/60)+":"+String(Math.floor(s%60)).padStart(2,"0");
+function inputNote(s,key,label,promptText){
+ const wrap=el("label","note-label",label), box=el("textarea");box.rows=2;box.maxLength=6000;box.dataset.field=key;
+ box.value=review.data[s.id]?.[key]?.v||"";box.placeholder="Write a suggestion…";
+ box.addEventListener("input",()=>{review.field(s.id,key,box.value,{revision:s.revision,prompt:promptText||s.prompts.find(p=>p.id===key)?.text||""});});return add(wrap,box);
+}
+function counts(){
+ const count=catalog.records.reduce((n,r)=>n+Number(review.data[r.id]?.done?.v===true),0);
+ $("reviewed").textContent=formatCount(count)+" reviewed · "+formatCount(catalog.records.length-count)+" left";
+ $("meter").max=catalog.records.length;$("meter").value=count;
+}
+function header(s){
+ const h=el("section","sample-header");add(h,el("p","meta",domains[s.domain]+"  /  "+s.id),el("h1","",s.title),
+ el("p","small",workflows[s.workflow]+" · "+s.dataset+" · "+s.turns+" turns in each history"));return h;
+}
+function source(s){
+ const pane=el("section","source");const url=service+"/media/"+s.media;
+ const video=el("video");video.controls=true;video.playsInline=true;video.preload="metadata";video.src=url;
+ video.setAttribute("aria-label",s.title+" original footage");
+ const previews={P22:"gift",V06:"robot",V11:"road",P24:"kitchen",P29:"volleyball"};
+ if(previews[s.id])video.poster="../samples1/stills/"+previews[s.id]+".jpg";
+ const issue=el("p","small");issue.hidden=true;video.addEventListener("error",()=>{issue.hidden=false;issue.textContent="Playback could not start. Open the MP4 directly or retry the sample.";});
+ add(pane,video,add(el("div","caption"),el("strong","","Original footage · "+time(s.duration)),link("Open MP4 ↗",url)),issue);
+ const observation=detail("What happens in the original");observation.open=true;
+ const ol=el("ol","timeline");
+ for(const [start,end,what] of s.observations){
+   const seek=el("button","",time(start));seek.type="button";seek.title="Jump to "+start+" seconds";
+   seek.onclick=()=>{const jump=()=>{video.currentTime=Math.min(start,Number.isFinite(video.duration)?video.duration:start);};if(video.readyState)jump();else video.addEventListener("loadedmetadata",jump,{once:true});};
+   add(ol,add(el("li"),seek,el("span","",what)));
+ }
+ add(pane,add(observation,ol,el("p","hint",s.visibility)));
+ const srcPrompt=s.prompts.find(p=>p.turn===0);
+ if(srcPrompt){const g=detail("Source generation prompt");add(pane,add(g,el("p","",srcPrompt.text),inputNote(s,srcPrompt.id,"Suggestion for the generation prompt")));}
+ const provenance=detail("Source and review details");
+ add(provenance,el("p","",s.dataset+" · "+s.source_id),link("Source credit ↗",s.source_url),
+     el("p","",s.review_method),el("p","small",formatCount(s.reviewed_frames)+" frames reviewed · "+s.native_fps.toFixed(2)+" native fps · take "+s.take));
+ if(s.seed!==null && s.seed!==undefined)provenance.append(el("p","small","Generation seed "+s.seed));
+ for(const req of s.source_requirements)provenance.append(el("p","small",(req.requirement||"")+" — "+(req.observation||req.state||"")));
+ add(pane,provenance);return pane;
+}
+function outcome(s,t,v){return s.plans.find(p=>p.turn===t && p.history===v);}
+function promptBlock(s,v){
+ const p=s.prompts.find(p=>p.id==="initial-"+v);
+ return add(el("article","card "+v.toLowerCase()),el("h4","","History "+v),el("p","",p.text),inputNote(s,p.id,"Suggestion for first instruction "+v));
+}
+function risk(s){
+ const r=el("aside","risk");add(r,el("strong","","Where a baseline might slip"));
+ if(knownRisks[s.id])r.append(el("p","",knownRisks[s.id]));
+ else {
+  const diff=s.plans.find(p=>p.history==="A" && p.expected!==outcome(s,p.turn,"B").expected);
+  if(diff){
+   const b=outcome(s,diff.turn,"B");
+   add(r,el("p","","On turn "+diff.turn+", an editor using only the latest words could give history A the answer written for B."),
+     el("p","","That would mean “"+b.expected+"” when A calls for “"+diff.expected+"”"));
+  }else r.append(el("p","","An editor could lose an earlier constraint while carrying out the latest request. Check what each history says to preserve."));
+ }
+ r.append(el("small","hint","This is a predicted failure to check."));return r;
+}
+function training(s){
+ const d=detail("Agent plan and training records","plan");
+ add(d,el("p","","For each turn, the planner receives the source context, the approved instructions from one history, and the new request. The reference answer describes the edit and what must stay."));
+ for(const p of s.plans){
+  const structured=s.structured_plans.find(e=>e.turn===p.turn && e.history_variant===p.history);
+  const target=structured?.target||{expected:p.expected,preserve:p.preserve};
+  const item=detail("Turn "+p.turn+" · History "+p.history,"plan");
+  const approved=s.prompts.filter(x=>x.turn>0&&x.turn<p.turn&&x.history.includes(p.history)).map(x=>x.text);
+  const request=s.prompts.find(x=>x.turn===p.turn&&x.history.includes(p.history)).text;
+  item.append(el("pre","",JSON.stringify({approved_instructions:approved,new_request:request,target},null,2)));d.append(item);
+ }
+ const raw=el("button","", "Download sample record");raw.onclick=()=>download(s,s.id+"-sample.json");d.append(raw);return d;
+}
+function flow(s){
+ const pane=el("section","right");add(pane,el("h2","","Editing instructions"),el("p","hint","Start each history from the same footage. Each follow-up assumes the previous edit in that history was accepted."),add(el("div","pair"),promptBlock(s,"A"),promptBlock(s,"B")));
+ for(let t=2;t<=s.turns;t++){
+  const block=el("section","turn");block.append(el("h3","","Turn "+t));
+  for(const p of s.prompts.filter(p=>p.turn===t)){
+   block.append(el("p","",p.text));
+   const pair=el("div","pair");
+   for(const v of p.history){
+    const exp=outcome(s,t,v);
+    const side=add(el("div","expected"),el("h4","","Expected in "+v),el("p","",exp.expected));
+    if(p.history==="AB") side.append(inputNote(s,p.id+"-"+v,"Suggestion for history "+v+" · turn "+t,p.text));
+    pair.append(side);
+   }
+   add(block,pair,inputNote(s,p.id,p.history==="AB"?"Suggestion for the shared wording":"Suggestion for turn "+t+" · "+p.history));
+  }
+  pane.append(block);
+ }
+ const keep=[...new Set(s.plans.map(p=>p.preserve))];const checks=el("section","turn");
+ add(checks,el("h3","","What the agent should keep"),...keep.map(p=>el("p","",p)),el("h3","","What to verify"),el("p","",s.question));
+ add(pane,checks,risk(s),training(s));
+ const general=el("section","general");add(general,el("h2","","Sample review"),inputNote(s,"general","General suggestions for "+s.id));
+ const mark=el("input");mark.type="checkbox";mark.id="mark-done";mark.checked=review.data[s.id]?.done?.v===true;
+ mark.onchange=()=>{review.field(s.id,"done",mark.checked);counts();};
+ const advance=el("button","primary","Review next unfinished sample →");
+ advance.onclick=()=>{const all=catalog.records;const i=all.findIndex(v=>v.id===s.id);const choices=[...all.slice(i+1),...all.slice(0,i)];const next=choices.find(v=>!review.data[v.id]?.done?.v);if(next)openSample(next.id);else warn("You have reached the last unfinished sample. You can download your review JSON above.");};
+ add(general,add(el("div","mark-row"),add(el("label"),mark,document.createTextNode("Mark this sample reviewed")),advance));add(pane,general);return pane;
+}
+async function openSample(id,{remember=true}={}){
+ if(!byId.has(id))id=catalog.records[0].id;
+ const request=++viewRequest,meta=byId.get(id);
+ try{
+  const s=await record(meta);if(request!==viewRequest||!review)return;
+  current=s;warn("");const idx=catalog.records.indexOf(meta);
+  $("position").textContent="Sample "+formatCount(idx+1)+" of "+formatCount(catalog.records.length);
+  $("prev").disabled=idx===0;$("next").disabled=idx===catalog.records.length-1;
+  $("sample").replaceChildren(header(s),add(el("div","layout"),source(s),flow(s)));counts();
+  if(remember&&review.data._resume?.current?.v!==id)review.field("_resume","current",id);
+  history.replaceState(null,"","#"+id);window.scrollTo(0,0);
+ }catch{if(request===viewRequest)warn("Could not load this sample. Use Browse samples to try again.");}
+}
+function download(obj,name){
+ const blob=new Blob([JSON.stringify(obj,null,2)+"\n"],{type:"application/json"});const u=URL.createObjectURL(blob);const a=el("a");a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),30000);
+}
+async function exportReport(){
+ const button=$("export");button.disabled=true;button.textContent="Preparing JSON…";
+ try{
+  const rr=review, snap=catalog.snapshot;
+  await rr.flush();const online=await rr.refresh();counts();
+  await Promise.all([...new Set(catalog.records.map(r=>r.group))].map(group));
+  const samples=await Promise.all(catalog.records.map(async meta=>{
+   const s=await record(meta),state=rr.data[s.id]||{};
+   return {sample_id:s.id,title:s.title,domain:s.domain,workflow:s.workflow,source_sha256:s.source_sha256,record_revision:s.revision,
+    reviewed:state.done?.v===true,general_suggestion:state.general?.v||"",prompts:s.prompts.map(p=>({
+     prompt_id:p.id,turn:p.turn,history:p.history,prompt:p.text,suggestion:state[p.id]?.v||"",
+     ...(state[p.id]?.prompt && state[p.id].prompt!==p.text?{prompt_at_review:state[p.id].prompt}:{}),
+     ...(p.history==="AB"?{by_history:Object.fromEntries(["A","B"].map(v=>{const k=p.id+"-"+v,f=state[k];return [v,{suggestion_id:k,suggestion:f?.v||"",...(f?.prompt&&f.prompt!==p.text?{prompt_at_review:f.prompt}:{})}];}))}:{})
+    }))};
+  }));
+  const done=samples.filter(s=>s.reviewed).length;
+  download({format:"video-revision-review/v1",snapshot:snap,sync_status:online && !rr.pending.size?"synced":"device_copy",reviewer_ref:rr.key.slice(0,12),exported_at:new Date().toISOString(),last_sample:current.id,
+   total:samples.length,reviewed:done,remaining:samples.length-done,samples},"video-review-"+rr.key.slice(0,12)+"-"+new Date().toISOString().slice(0,10)+".json");
+ }catch{warn("The export could not load the full catalog. Your comments are saved. Retry the download.");}
+ finally{button.disabled=false;button.textContent="Download review JSON";}
+}
+function renderList(){
+ const q=$("search").value.trim().toLowerCase(),d=$("domain").value,w=$("workflow").value,status=$("status-filter").value;
+ const list=catalog.records.filter(m=>{
+   const f=review.data[m.id]||{},done=f.done?.v===true,draft=Object.entries(f).some(([k,a])=>k!=="done"&&a.v);
+   return (!d||m.domain===d)&&(!w||m.workflow===w)&&(!q||(m.id+" "+m.title+" "+m.dataset).toLowerCase().includes(q))&&(!status||(status==="done"?done:status==="remaining"?!done:draft&&!done));
+ });
+ const pages=Math.max(1,Math.ceil(list.length/perPage));page=Math.min(Math.max(0,page),pages-1);
+ $("list-count").textContent=formatCount(list.length)+" matching samples · page "+(page+1)+" of "+pages;
+ $("library-list").replaceChildren(...list.slice(page*perPage,(page+1)*perPage).map(m=>{
+  const b=el("button","library-item");add(b,el("span","",m.id+" · "+m.title),el("span","",review.data[m.id]?.done?.v?"✓ Reviewed":domains[m.domain]));
+  b.onclick=()=>{$("library").close();openSample(m.id);};return b;
+ }));
+ $("list-prev").disabled=page===0;$("list-next").disabled=page===pages-1;
+}
+$("browse").onclick=()=>{renderList();$("library").showModal();$("search").focus();};
+for(const id of ["search","domain","workflow","status-filter"])$(id).addEventListener("input",()=>{page=0;renderList();});
+$("list-prev").onclick=()=>{page--;renderList();};$("list-next").onclick=()=>{page++;renderList();};
+for(const [button,delta] of [["prev",-1],["next",1]])$(button).onclick=()=>{const j=catalog.records.indexOf(byId.get(current.id))+delta;if(catalog.records[j])openSample(catalog.records[j].id);};
+$("export").onclick=exportReport;
+$("copy-id").onclick=async()=>{try{await navigator.clipboard.writeText($("reviewer").value.trim());$("save").textContent="Reviewer ID copied";}catch{warn("Your reviewer ID is "+$("reviewer").value.trim());}};
+$("new-id").onclick=()=>{$("reviewer").value="review-"+crypto.randomUUID().slice(0,18);$("reviewer").select();};
+$("switch").onclick=async()=>{
+ const old=review;review=null;viewRequest++;clearTimeout(old.timer);void old.flush();
+ $("sample").replaceChildren();$("workspace").hidden=true;$("switch").hidden=true;$("copy-id").hidden=true;$("entry").hidden=false;$("entry-status").textContent="";
+ $("reviewer").value="";activeReviewer="";current=null;history.replaceState(null,"",location.pathname);$("reviewer").focus();
+};
+$("sign-in").onsubmit=async e=>{
+ e.preventDefault();const id=$("reviewer").value.trim();if(!id)return;$("enter").disabled=true;$("entry-status").textContent="Opening your review…";
+ try {
+   const key=await reviewerKey(id);
+   activeReviewer=key;
+   const rr=new Review(key,text=>{if(activeReviewer===key)$("save").textContent=text;});await rr.open();review=rr;
+   $("switch").hidden=false;$("copy-id").hidden=false;$("entry").hidden=true;$("workspace").hidden=false;
+   const requested=decodeURIComponent(location.hash.slice(1));await openSample(byId.has(requested)?requested:(rr.data._resume?.current?.v||catalog.records[0].id));
+ }catch{$("entry-status").textContent="The workspace could not open. Check your connection and browser storage, then try again.";}
+ finally{$("enter").disabled=false;}
+};
+window.addEventListener("online",()=>review?.flush());
+window.addEventListener("pagehide",()=>{if(review?.pending.size)void review.flush();});
+try{
+ catalog=await getJson("data/catalog.json");for(const s of catalog.records)byId.set(s.id,s);
+ for(const [id,opts,blank] of [["domain",domains,"All domains"],["workflow",workflows,"All workflows"]]){
+ $(id).add(new Option(blank,""));for(const [v,label] of Object.entries(opts))$(id).add(new Option(label,v));
+}
+ $("entry-status").textContent=formatCount(catalog.records.length)+" samples · "+Object.keys(domains).length+" domains";
+ $("enter").disabled=false;
+}catch{$("entry-status").textContent="The catalog could not load. Refresh the page to try again.";}
