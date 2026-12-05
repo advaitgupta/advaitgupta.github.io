@@ -208,6 +208,8 @@ function renderCoverage(){
  }
  const all=add(el("tr"),el("th","","All domains"),...total.map(c=>el("td","",c[0]+" / "+c[1])),el("td","",catalog.records.length+" / "+catalog.target));
  body.append(all);add(table,head,body);wrap.replaceChildren(el("p","hint","Accepted sources with plans / planned samples"),table);
+ const rules=catalog.rule_review;
+ if(rules)wrap.append(el("p","","People, objects and earlier rules have been checked in "+rules.samples+" samples. Together they contain "+rules.turns+" follow-ups where the same request calls for two different visible outcomes. "+rules.pending+" samples still need this check."));
 }
 function renderList(){
  const q=$("search").value.trim().toLowerCase(),d=$("domain").value,w=$("workflow").value,status=$("status-filter").value;
