@@ -156,6 +156,19 @@ async function exportReport(){
  }catch{warn("The export could not load the full catalog. Your comments are saved. Retry the download.");}
  finally{button.disabled=false;button.textContent="Download review JSON";}
 }
+function renderCoverage(){
+ const wrap=$("coverage-table");const table=el("table"),head=el("thead"),body=el("tbody");
+ const cols=Object.keys(workflows);
+ const h=el("tr");for(const text of ["Domain","Video first","Real, plan first","Generated","Total"])h.append(el("th","",text));head.append(h);
+ const total=cols.map(()=>[0,0]);
+ for(const [domain,cells] of Object.entries(catalog.coverage)){
+  const row=el("tr");row.append(el("th","",domains[domain]));let done=0,target=0;
+  cols.forEach((key,i)=>{const c=cells[key];row.append(el("td","",c.accepted+" / "+c.target));done+=c.accepted;target+=c.target;total[i][0]+=c.accepted;total[i][1]+=c.target;});
+  row.append(el("td","",done+" / "+target));body.append(row);
+ }
+ const all=add(el("tr"),el("th","","All domains"),...total.map(c=>el("td","",c[0]+" / "+c[1])),el("td","",catalog.records.length+" / "+catalog.target));
+ body.append(all);add(table,head,body);wrap.replaceChildren(el("p","hint","Accepted sources with plans / planned samples"),table);
+}
 function renderList(){
  const q=$("search").value.trim().toLowerCase(),d=$("domain").value,w=$("workflow").value,status=$("status-filter").value;
  const list=catalog.records.filter(m=>{
@@ -196,7 +209,7 @@ $("sign-in").onsubmit=async e=>{
 window.addEventListener("online",()=>review?.flush());
 window.addEventListener("pagehide",()=>{if(review?.pending.size)void review.flush();});
 try{
- catalog=await getJson("data/catalog.json");for(const s of catalog.records)byId.set(s.id,s);
+ catalog=await getJson("data/catalog.json");for(const s of catalog.records)byId.set(s.id,s);renderCoverage();
  for(const [id,opts,blank] of [["domain",domains,"All domains"],["workflow",workflows,"All workflows"]]){
  $(id).add(new Option(blank,""));for(const [v,label] of Object.entries(opts))$(id).add(new Option(label,v));
 }

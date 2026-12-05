@@ -13,6 +13,6 @@
 </main>
 <dialog id="library"><form method="dialog" class="dialog-head"><h2>Browse samples</h2><button aria-label="Close sample browser">Close</button></form>
 <label for="search">Find a sample</label><input id="search" type="search" placeholder="Search by sample ID, scene or source"><div class="filters"><label>Domain<select id="domain"></select></label><label>Source workflow<select id="workflow"></select></label><label>Review status<select id="status-filter"><option value="">All samples</option><option value="remaining">Still to review</option><option value="draft">With draft notes</option><option value="done">Reviewed</option></select></label></div>
-<div id="list-count" role="status"></div><div id="library-list"></div><div class="pages"><button id="list-prev">Previous page</button><button id="list-next">Next page</button></div></dialog>
+<details id="coverage"><summary>Dataset completion by domain and source</summary><div id="coverage-table"></div></details><div id="list-count" role="status"></div><div id="library-list"></div><div class="pages"><button id="list-prev">Previous page</button><button id="list-next">Next page</button></div></dialog>
 <noscript>Enable JavaScript to review the videos and save suggestions.</noscript>
 <script type="module" src="app.js?v=1"></script></body></html>
