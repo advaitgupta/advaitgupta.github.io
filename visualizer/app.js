@@ -8,10 +8,10 @@ const workflows={real_video_first:"Real video first",real_plan_first:"Plan match
 const detail=(title,cls="details")=>{const n=el("details",cls);n.append(el("summary","",title));return n;};
 const knownRisks={
  P22:"The host hopes the guest will come over for a gift. An editor might show him joining immediately in both versions. If he waits for a gift, he stays beside the girl. If he waits for an invitation, he can join empty-handed.",
- G12:"An editor might move the blue interval with the shadow in both versions. That would undo the second director’s decision to tie the effect to the original three seconds.",
+ G12:"An editor might move the blue interval with the shadow in both versions. That would undo the second director’s decision to tie the effect to the original time interval.",
  V06:"An editor might always place the pallet on the moved stack. That placement breaks the instruction that ties the next pallet to the marked spot on the floor.",
- V11:"An editor might shift the slowdown with the puddle in both versions. One driver slows for standing water, while the other slows on a particular stretch of track.",
- P24:"An editor might put rice on the first ready tray in both versions. When the order belongs to the pink side dish, the server has to wait for that tray.",
+ V11:"An editor might shift the stop with the puddle in both versions. One driver stops at the water’s edge. The other stops at the original checkpoint.",
+ P24:"An editor might follow the blue bowl in both histories. In one history the rice belongs with the pink side dish, even if that means holding the serving while the helper carries the dish.",
  P29:"An editor might keep passing to the same player after the receivers swap places. One history ties the pass to a player, the other to a position."
 };
 let catalog,review,current,viewRequest=0,page=0,perPage=12,activeReviewer="";
@@ -24,20 +24,31 @@ function link(text,url){const a=el("a","",text);a.href=url;a.target="_blank";a.r
 const time=s=>Math.floor(s/60)+":"+String(Math.floor(s%60)).padStart(2,"0");
 function inputNote(s,key,label,promptText){
  const wrap=el("label","note-label",label), box=el("textarea");box.rows=2;box.maxLength=6000;box.dataset.field=key;
- box.value=review.data[s.id]?.[key]?.v||"";box.placeholder="Write a suggestion…";
+ const previous=review.data[s.id]?.[key];
+ const currentPrompt=promptText||s.prompts.find(p=>p.id===key)?.text;
+ if(previous?.v && previous.prompt && currentPrompt && previous.prompt!==currentPrompt)wrap.append(el("small","hint","This saved suggestion was written for an earlier prompt: "+previous.prompt));
+ box.value=previous?.v||"";box.placeholder="Write a suggestion…";
  box.addEventListener("input",()=>{review.field(s.id,key,box.value,{revision:s.revision,prompt:promptText||s.prompts.find(p=>p.id===key)?.text||""});});return add(wrap,box);
 }
+function isReviewed(meta,state){
+ const done=state?.done;
+ if(!done?.v)return false;
+ if(done.revision)return done.revision===meta.revision;
+ return !["revised","replacement_verified"].includes(meta.alignment_review);
+}
 function counts(){
- const count=catalog.records.reduce((n,r)=>n+Number(review.data[r.id]?.done?.v===true),0);
+ const count=catalog.records.reduce((n,r)=>n+Number(isReviewed(r,review.data[r.id])),0);
  $("reviewed").textContent=formatCount(count)+" reviewed · "+formatCount(catalog.records.length-count)+" left";
  $("meter").max=catalog.records.length;$("meter").value=count;
 }
 function header(s){
  const h=el("section","sample-header");add(h,el("p","meta",domains[s.domain]+"  /  "+s.id),el("h1","",s.title),
- el("p","small",workflows[s.workflow]+" · "+s.dataset+" · "+s.turns+" turns in each history"));return h;
+ el("p","small",workflows[s.workflow]+" · "+s.dataset+" · "+s.turns+" turns in each history"));
+ const status={pending:"Second alignment review pending",revised:"Instructions revised after checking the footage",confirmed:"Footage and instructions checked again",replacement_verified:"Replacement footage and instructions checked together"};
+ h.append(el("p","small",status[s.alignment_review]||status.pending));return h;
 }
 function source(s){
- const pane=el("section","source");const url=service+"/media/"+s.media;
+ const pane=el("section","source");const url=s.local_media||service+"/media/"+s.media;
  const video=el("video");video.controls=true;video.playsInline=true;video.preload="metadata";video.src=url;
  video.setAttribute("aria-label",s.title+" original footage");
  const previews={P22:"gift",V06:"robot",V11:"road",P24:"kitchen",P29:"volleyball"};
@@ -113,10 +124,10 @@ function flow(s){
  add(checks,el("h3","","What the agent should keep"),...keep.map(p=>el("p","",p)),el("h3","","What to verify"),el("p","",s.question));
  add(pane,checks,risk(s),training(s));
  const general=el("section","general");add(general,el("h2","","Sample review"),inputNote(s,"general","General suggestions for "+s.id));
- const mark=el("input");mark.type="checkbox";mark.id="mark-done";mark.checked=review.data[s.id]?.done?.v===true;
- mark.onchange=()=>{review.field(s.id,"done",mark.checked);counts();};
+ const mark=el("input");mark.type="checkbox";mark.id="mark-done";mark.checked=isReviewed(s,review.data[s.id]);
+ mark.onchange=()=>{review.field(s.id,"done",mark.checked,{revision:s.revision});counts();};
  const advance=el("button","primary","Review next unfinished sample →");
- advance.onclick=()=>{const all=catalog.records;const i=all.findIndex(v=>v.id===s.id);const choices=[...all.slice(i+1),...all.slice(0,i)];const next=choices.find(v=>!review.data[v.id]?.done?.v);if(next)openSample(next.id);else warn("You have reached the last unfinished sample. You can download your review JSON above.");};
+ advance.onclick=()=>{const all=catalog.records;const i=all.findIndex(v=>v.id===s.id);const choices=[...all.slice(i+1),...all.slice(0,i)];const next=choices.find(v=>!isReviewed(v,review.data[v.id]));if(next)openSample(next.id);else warn("You have reached the last unfinished sample. You can download your review JSON above.");};
  add(general,add(el("div","mark-row"),add(el("label"),mark,document.createTextNode("Mark this sample reviewed")),advance));add(pane,general);return pane;
 }
 async function openSample(id,{remember=true}={}){
@@ -144,7 +155,7 @@ async function exportReport(){
   const samples=await Promise.all(catalog.records.map(async meta=>{
    const s=await record(meta),state=rr.data[s.id]||{};
    return {sample_id:s.id,title:s.title,domain:s.domain,workflow:s.workflow,source_sha256:s.source_sha256,record_revision:s.revision,
-    reviewed:state.done?.v===true,general_suggestion:state.general?.v||"",prompts:s.prompts.map(p=>({
+    reviewed:isReviewed(s,state),general_suggestion:state.general?.v||"",prompts:s.prompts.map(p=>({
      prompt_id:p.id,turn:p.turn,history:p.history,prompt:p.text,suggestion:state[p.id]?.v||"",
      ...(state[p.id]?.prompt && state[p.id].prompt!==p.text?{prompt_at_review:state[p.id].prompt}:{}),
      ...(p.history==="AB"?{by_history:Object.fromEntries(["A","B"].map(v=>{const k=p.id+"-"+v,f=state[k];return [v,{suggestion_id:k,suggestion:f?.v||"",...(f?.prompt&&f.prompt!==p.text?{prompt_at_review:f.prompt}:{})}];}))}:{})
@@ -172,13 +183,13 @@ function renderCoverage(){
 function renderList(){
  const q=$("search").value.trim().toLowerCase(),d=$("domain").value,w=$("workflow").value,status=$("status-filter").value;
  const list=catalog.records.filter(m=>{
-   const f=review.data[m.id]||{},done=f.done?.v===true,draft=Object.entries(f).some(([k,a])=>k!=="done"&&a.v);
+   const f=review.data[m.id]||{},done=isReviewed(m,f),draft=Object.entries(f).some(([k,a])=>k!=="done"&&a.v);
    return (!d||m.domain===d)&&(!w||m.workflow===w)&&(!q||(m.id+" "+m.title+" "+m.dataset).toLowerCase().includes(q))&&(!status||(status==="done"?done:status==="remaining"?!done:draft&&!done));
  });
  const pages=Math.max(1,Math.ceil(list.length/perPage));page=Math.min(Math.max(0,page),pages-1);
  $("list-count").textContent=formatCount(list.length)+" matching samples · page "+(page+1)+" of "+pages;
  $("library-list").replaceChildren(...list.slice(page*perPage,(page+1)*perPage).map(m=>{
-  const b=el("button","library-item");add(b,el("span","",m.id+" · "+m.title),el("span","",review.data[m.id]?.done?.v?"✓ Reviewed":domains[m.domain]));
+  const b=el("button","library-item");add(b,el("span","",m.id+" · "+m.title),el("span","",isReviewed(m,review.data[m.id])?"✓ Reviewed":domains[m.domain]));
   b.onclick=()=>{$("library").close();openSample(m.id);};return b;
  }));
  $("list-prev").disabled=page===0;$("list-next").disabled=page===pages-1;
