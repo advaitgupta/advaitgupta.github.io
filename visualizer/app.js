@@ -90,9 +90,65 @@ function source(s){
  add(pane,provenance);return pane;
 }
 function outcome(s,t,v){return s.plans.find(p=>p.turn===t && p.history===v);}
+const verifierFiles = new Map();
+async function verificationFor(sample) {
+ const group = sample.group;
+ if (!verifierFiles.has(group)) {
+  verifierFiles.set(group, getJson("verifier/"+group+".json").catch(error=>{
+   verifierFiles.delete(group);
+   throw error;
+  }));
+ }
+ const {pool,items,samples} = await verifierFiles.get(group);
+ const entry = samples[sample.id];
+ if (!entry || entry.revision!==sample.revision) throw Error("The checklist and sample versions differ.");
+ const decode = index=>{
+  const values = items[index], question = {};
+  for (let i=0;i<values.length;i+=2) question[pool[values[i]]]=pool[values[i+1]];
+  return question;
+ };
+ return Object.fromEntries(["A","B"].map(branch=>[branch,entry[branch].map(turn=>turn.map(decode))]));
+}
+function turnChecklist(sample,branch,turn) {
+ const box=detail("Verifier questions · history "+branch+" · turn "+turn);
+ let loaded=false;
+ box.addEventListener("toggle",async ()=>{
+  if (!box.open || loaded) return;
+  loaded=true;
+  const body=el("div");
+  box.append(body);
+  try {
+   const checks=(await verificationFor(sample))[branch][turn-1];
+   const labels={requested_change:"Requested change",preservation:"What should survive",visual_quality:"Picture and motion"};
+   const context={earlier_instruction:"Earlier instruction",latest_request:"This request",opening_instruction:"Opening edit",current_edit_scope:"This edit",moment_to_locate:"Moment to check",original_observation:"Original footage"};
+   for(const section of ["requested_change","preservation","visual_quality"]){
+    body.append(el("h4","",labels[section]));
+    for(const check of checks.filter(q=>q.category===section)){
+     const item=el("div","verifier-question");
+     for(const [key,label] of Object.entries(context)){
+      if (check[key])item.append(el("p","small",label+" · "+check[key]));
+     }
+     if(check.original_seconds)item.append(el("p","small","Original interval · "+check.original_seconds.join("–")+" seconds"));
+     item.append(el("p","",check.question));
+     if(check.possible_descriptions){
+      const list=el("ul");
+      for(const text of check.possible_descriptions)list.append(el("li","",text));
+      item.append(el("small","hint","Possible observations to compare with the footage"),list);
+     }
+     body.append(item);
+    }
+   }
+   body.append(link("Full verifier instructions ↗","verifier/general.txt"));
+  }catch{
+   body.textContent="This checklist could not be loaded. Close and reopen to retry.";
+   box.addEventListener("toggle",()=>{if(!box.open){loaded=false;body.remove();}},{once:true});
+  }
+ });
+ return box;
+}
 function promptBlock(s,v){
  const p=s.prompts.find(p=>p.id==="initial-"+v);
- return add(el("article","card "+v.toLowerCase()),el("h4","","History "+v),el("p","",p.text),inputNote(s,p.id,"Suggestion for first instruction "+v));
+ return add(el("article","card "+v.toLowerCase()),el("h4","","History "+v),el("p","",p.text),turnChecklist(s,v,1),inputNote(s,p.id,"Suggestion for first instruction "+v));
 }
 function risk(s){
  const r=el("aside","risk");add(r,el("strong","","Where a baseline might slip"));
@@ -142,7 +198,12 @@ function training(s){
   }
   d.append(item);
  }
- const raw=el("button","", "Download sample record");raw.onclick=()=>download({...s,plans:s.plans.map(p=>({...p,revision_scope:revisionScope(s,p)}))},s.id+"-sample.json");d.append(raw);return d;
+ const raw=el("button","", "Download sample record");raw.onclick=async()=>{
+  try {
+   const verifier_questions=await verificationFor(s);
+   download({...s,verifier_questions,verifier_instructions:"verifier/general.txt",plans:s.plans.map(p=>({...p,revision_scope:revisionScope(s,p)}))},s.id+"-sample.json");
+  }catch{warn("The checklist could not be loaded for the download. Please retry.");}
+ };d.append(raw);return d;
 }
 function flow(s){
  const pane=el("section","right");add(pane,el("h2","","Editing instructions"),el("p","hint","Start each history from the same footage. Each follow-up assumes the previous edit in that history was accepted."),add(el("div","pair"),promptBlock(s,"A"),promptBlock(s,"B")));
@@ -153,7 +214,7 @@ function flow(s){
    const pair=el("div","pair");
    for(const v of p.history){
     const exp=outcome(s,t,v);
-    const side=add(el("div","expected"),el("h4","","Expected in "+v),el("p","",exp.expected));
+    const side=add(el("div","expected"),el("h4","","Expected in "+v),el("p","",exp.expected),turnChecklist(s,v,t));
     if(p.history==="AB") side.append(inputNote(s,p.id+"-"+v,"Suggestion for history "+v+" · turn "+t,p.text));
     pair.append(side);
    }
@@ -162,7 +223,7 @@ function flow(s){
   pane.append(block);
  }
  const keep=[...new Set(s.plans.map(p=>p.preserve))];const checks=el("section","turn");
- add(checks,el("h3","","What the agent should keep"),el("p","",s.scope_policy?.instruction),...keep.map(p=>el("p","",p)),el("h3","","What to verify"),el("p","",s.question));
+ add(checks,el("h3","","What the agent should keep"),el("p","",s.scope_policy?.instruction),...keep.map(p=>el("p","",p)),el("h3","","Full-session review"),el("p","",s.question),link("General verifier instructions ↗","verifier/general.txt"));
  add(pane,checks,risk(s),training(s));
  const general=el("section","general");add(general,el("h2","","Sample review"),inputNote(s,"general","General suggestions for "+s.id));
  const mark=el("input");mark.type="checkbox";mark.id="mark-done";mark.checked=isReviewed(s,review.data[s.id]);
