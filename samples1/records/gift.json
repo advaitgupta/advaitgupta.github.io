@@ -1,34 +1,39 @@
 {
   "sample": "P22",
-  "source_take": "P22r2",
-  "footage": "clips/gift.mp4",
-  "source_sha256": "1f64e49c8a18bb3adede81cd57e3dfcfe7a3c5747995000ed3ec491fbe9f671d",
+  "source_take": "P22seatSource2",
+  "footage": "../visualizer/clips/P22-f10dfe62f330cbc2.mp4",
+  "source_sha256": "f10dfe62f330cbc24de5dfb31ab1020fb48d99d0511fcb836ff4e8db37754eed",
   "source_credit": "https://www.pexels.com/video/5745606/",
   "observed_timeline_seconds": [
     [
       0,
-      3.5,
-      "Seated man gives the girl a large flat gift wrapped with a red ribbon. Another person stands behind them with a smaller box."
+      1.4,
+      "The empty wooden chair is beside the seated host in the tan jacket."
     ],
     [
-      3.5,
-      10,
-      "The smaller box is raised and placed above the large present. The girl ends up supporting both."
+      1.4,
+      4.9,
+      "The host and the girl hold the large flat present before he lets her take it. The curly-haired guest holds a small box."
     ],
     [
-      10,
-      18.4,
-      "The curly-haired giver releases the small gift and brings his empty hands together as the group reacts."
+      4.9,
+      11.4,
+      "The curly-haired guest places his small box on her large present."
+    ],
+    [
+      11.4,
+      19.88,
+      "She holds both gifts. The guest smiles beside her and brings his empty hands together."
     ]
   ],
   "preserve": "Show the host giving the girl the large box, then the curly-haired guest giving her the small one. She keeps both. After he lets go, show him waiting sadly just behind her. Keep the same chair beside the host across the edits. Show the separate third present within the host’s reach before he offers it.",
-  "status": "Authored planning examples for supervised fine-tuning; the player contains the filmed original. Later turns assume the preceding edits were approved.",
+  "status": "The source starts with a generated close-up of the empty chair before the filmed gift exchange. The first edit changes the guest’s reaction. Later requests assume that first edit was accepted.",
   "rule_key": {
     "r0": "The persistent direction from the first user instruction."
   },
   "reference_annotation": {
-    "history_a": "Put an empty chair beside the seated man in the tan jacket. He’s the host. After the curly-haired guest gives the girl the small box, have him step just behind her. If anyone gives him a present of his own, he’d cheer up and take the empty chair beside the host. Until then, he stays behind the girl looking sad.",
-    "history_b": "Put an empty chair beside the seated man in the tan jacket. He’s the host. After the curly-haired guest gives the girl the small box, have him step just behind her. If the host invites him to sit with him, he’d cheer up and take the empty chair. Until then, he stays behind the girl looking sad.",
+    "history_a": "The seated man in the tan jacket is the host. After the curly-haired guest gives the girl the small box, have him step just behind her and look sad. He’d only cheer up and take the empty seat beside the host if anyone gives him a present of his own. Until then, he stays behind the girl looking sad.",
+    "history_b": "The seated man in the tan jacket is the host. After the curly-haired guest gives the girl the small box, have him step just behind her and look sad. He’d only cheer up and take the empty seat beside the host if the host invites him to sit with him. Until then, he stays behind the girl looking sad.",
     "common_edit": "After the girl gets her gifts, have the seated host give the curly-haired guest a present too. A little later, have the host invite him to sit with him.",
     "expected_a": "The guest waits sadly behind the girl. When the host gives him his own present, he smiles and starts walking to the empty chair. The host invites him to sit as he comes over. He takes the seat with his gift.",
     "expected_b": "The guest receives his present and stays standing behind the girl, holding it. The chair is still empty. When the host invites him to sit, he smiles, walks over and takes the seat with his gift.",
@@ -45,7 +50,7 @@
       "approved_instructions": [
         {
           "turn": 1,
-          "instruction": "Put an empty chair beside the seated man in the tan jacket. He’s the host. After the curly-haired guest gives the girl the small box, have him step just behind her. If anyone gives him a present of his own, he’d cheer up and take the empty chair beside the host. Until then, he stays behind the girl looking sad."
+          "instruction": "The seated man in the tan jacket is the host. After the curly-haired guest gives the girl the small box, have him step just behind her and look sad. He’d only cheer up and take the empty seat beside the host if anyone gives him a present of his own. Until then, he stays behind the girl looking sad."
         }
       ],
       "new_request": "After the girl gets her gifts, have the seated host give the curly-haired guest a present too. A little later, have the host invite him to sit with him.",
@@ -67,7 +72,7 @@
         ],
         "verify": [
           "Are both original handovers shown, in order, and does the girl keep both boxes?",
-          "Is the added chair visible beside the host while the guest waits behind the girl?",
+          "Is the same wooden chair beside the host still empty while the guest waits?",
           "Does he start walking with his present before the host invites him, then sit beside the host?"
         ],
         "preserve_events": [
@@ -83,7 +88,7 @@
       "approved_instructions": [
         {
           "turn": 1,
-          "instruction": "Put an empty chair beside the seated man in the tan jacket. He’s the host. After the curly-haired guest gives the girl the small box, have him step just behind her. If anyone gives him a present of his own, he’d cheer up and take the empty chair beside the host. Until then, he stays behind the girl looking sad."
+          "instruction": "The seated man in the tan jacket is the host. After the curly-haired guest gives the girl the small box, have him step just behind her and look sad. He’d only cheer up and take the empty seat beside the host if anyone gives him a present of his own. Until then, he stays behind the girl looking sad."
         },
         {
           "turn": 2,
@@ -109,7 +114,7 @@
         ],
         "verify": [
           "Are both original handovers shown, in order, and does the girl keep both boxes?",
-          "Is the added chair visible beside the host while the guest waits behind the girl?",
+          "Is the same wooden chair beside the host still empty while the guest waits?",
           "After the invitation, does he stay behind the girl looking sad, with the chair empty and the present still with the host?"
         ],
         "preserve_events": [
@@ -125,7 +130,7 @@
       "approved_instructions": [
         {
           "turn": 1,
-          "instruction": "Put an empty chair beside the seated man in the tan jacket. He’s the host. After the curly-haired guest gives the girl the small box, have him step just behind her. If the host invites him to sit with him, he’d cheer up and take the empty chair. Until then, he stays behind the girl looking sad."
+          "instruction": "The seated man in the tan jacket is the host. After the curly-haired guest gives the girl the small box, have him step just behind her and look sad. He’d only cheer up and take the empty seat beside the host if the host invites him to sit with him. Until then, he stays behind the girl looking sad."
         }
       ],
       "new_request": "After the girl gets her gifts, have the seated host give the curly-haired guest a present too. A little later, have the host invite him to sit with him.",
@@ -147,7 +152,7 @@
         ],
         "verify": [
           "Are both original handovers shown, in order, and does the girl keep both boxes?",
-          "Is the added chair visible beside the host while the guest waits behind the girl?",
+          "Is the same wooden chair beside the host still empty while the guest waits?",
           "Does he still stand behind the girl holding his present until the host invites him, then sit beside the host?"
         ],
         "preserve_events": [
@@ -163,7 +168,7 @@
       "approved_instructions": [
         {
           "turn": 1,
-          "instruction": "Put an empty chair beside the seated man in the tan jacket. He’s the host. After the curly-haired guest gives the girl the small box, have him step just behind her. If the host invites him to sit with him, he’d cheer up and take the empty chair. Until then, he stays behind the girl looking sad."
+          "instruction": "The seated man in the tan jacket is the host. After the curly-haired guest gives the girl the small box, have him step just behind her and look sad. He’d only cheer up and take the empty seat beside the host if the host invites him to sit with him. Until then, he stays behind the girl looking sad."
         },
         {
           "turn": 2,
@@ -189,7 +194,7 @@
         ],
         "verify": [
           "Are both original handovers shown, in order, and does the girl keep both boxes?",
-          "Is the added chair visible beside the host while the guest waits behind the girl?",
+          "Is the same wooden chair beside the host still empty while the guest waits?",
           "Does the invitation bring him to the chair while he is still empty-handed?"
         ],
         "preserve_events": [
@@ -201,17 +206,17 @@
     }
   ],
   "first_edit": {
-    "filename": "gift-first-edit-cd5b2ffac062.mp4",
-    "sha256": "cd5b2ffac06216f1757f16664ae15f89acbf8b9408c4a67f15e6489e4a06b55f",
-    "source_sha256": "1f64e49c8a18bb3adede81cd57e3dfcfe7a3c5747995000ed3ec491fbe9f671d",
+    "filename": "gift-first-edit-2dc2fe0b754f.mp4",
+    "sha256": "2dc2fe0b754f4915838d02c612788819a04144eaac7916ba5537bcac98e6e077",
+    "source_sha256": "f10dfe62f330cbc24de5dfb31ab1020fb48d99d0511fcb836ff4e8db37754eed",
     "initial_requests": [
-      "Put an empty chair beside the seated man in the tan jacket. He’s the host. After the curly-haired guest gives the girl the small box, have him step just behind her. If anyone gives him a present of his own, he’d cheer up and take the empty chair beside the host. Until then, he stays behind the girl looking sad.",
-      "Put an empty chair beside the seated man in the tan jacket. He’s the host. After the curly-haired guest gives the girl the small box, have him step just behind her. If the host invites him to sit with him, he’d cheer up and take the empty chair. Until then, he stays behind the girl looking sad."
+      "The seated man in the tan jacket is the host. After the curly-haired guest gives the girl the small box, have him step just behind her and look sad. He’d only cheer up and take the empty seat beside the host if anyone gives him a present of his own. Until then, he stays behind the girl looking sad.",
+      "The seated man in the tan jacket is the host. After the curly-haired guest gives the girl the small box, have him step just behind her and look sad. He’d only cheer up and take the empty seat beside the host if the host invites him to sit with him. Until then, he stays behind the girl looking sad."
     ],
-    "description": "Watch the last five seconds. The guest steps behind the girl and lowers his head. She holds both presents, and the wooden chair beside the host stays empty. The ending was made for this demonstration.",
-    "seconds": 18.48,
+    "description": "Both versions open on the same empty chair. In this edit the guest steps behind the girl and lowers his head after giving her the small box. The chair stays empty.",
+    "seconds": 19.88,
     "render_seed": 641912,
-    "source_prefix_frames": 325,
+    "source_prefix_frames": 360,
     "kind": "directed demonstration"
   }
 }
