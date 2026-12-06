@@ -50,18 +50,25 @@ function header(s){
  h.append(el("p","small",details.join(" · ")));return h;
 }
 function source(s){
- const pane=el("section","source");const url=s.local_media||service+"/media/"+s.media;
+ const pane=el("section","source");const url=s.local_media||(s.id==="P22"&&s.first_edit?"../samples1/clips/gift.mp4":service+"/media/"+s.media);
  const video=el("video");video.controls=true;video.playsInline=true;video.preload="metadata";video.src=url;
  video.setAttribute("aria-label",s.title+" original footage");
  const previews={P22:"gift",V06:"robot",V11:"road",P24:"kitchen",P29:"volleyball"};
  if(previews[s.id])video.poster="../samples1/stills/"+previews[s.id]+".jpg";
  const issue=el("p","small");issue.hidden=true;video.addEventListener("error",()=>{issue.hidden=false;issue.textContent="Playback could not start. Open the MP4 directly or retry the sample.";});
  add(pane,video,add(el("div","caption"),el("strong","","Original footage · "+time(s.duration)),link("Open MP4 ↗",url)),issue);
- const observation=detail("What happens in the original");observation.open=true;
+ if(s.first_edit){
+   const edited=el("video");edited.controls=true;edited.playsInline=true;edited.preload="metadata";
+   edited.src=s.first_edit.url;edited.setAttribute("aria-label",s.title+" first edit");
+   const original=detail("Compare with the original footage");
+   original.append(...Array.from(pane.childNodes));
+   add(pane,el("h2","","First edit"),edited,add(el("div","caption"),el("strong","","First edit · both histories"),link("Open edited MP4 ↗",s.first_edit.url)),el("p","small",s.first_edit.description),original);
+ }
+ const observation=detail("What happens in the original");observation.open=!s.first_edit;
  const ol=el("ol","timeline");
  for(const [start,end,what] of s.observations){
    const seek=el("button","",time(start));seek.type="button";seek.title="Jump to "+start+" seconds";
-   seek.onclick=()=>{const jump=()=>{video.currentTime=Math.min(start,Number.isFinite(video.duration)?video.duration:start);};if(video.readyState)jump();else video.addEventListener("loadedmetadata",jump,{once:true});};
+   seek.onclick=()=>{const wrapper=video.closest("details");if(wrapper)wrapper.open=true;const jump=()=>{video.currentTime=Math.min(start,Number.isFinite(video.duration)?video.duration:start);};if(video.readyState)jump();else video.addEventListener("loadedmetadata",jump,{once:true});};
    add(ol,add(el("li"),seek,el("span","",what)));
  }
  add(pane,add(observation,ol,el("p","hint",s.visibility)));

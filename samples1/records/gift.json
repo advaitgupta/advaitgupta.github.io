@@ -27,8 +27,8 @@
     "r0": "The persistent direction from the first user instruction."
   },
   "reference_annotation": {
-    "history_a": "Put an empty chair beside the seated man in the tan jacket. He’s the host. After the curly-haired guest gives the girl the small box, he steps just behind her and stands there looking sad. He won’t sit with the host until he gets a gift of his own. Once he has one, he cheers up, walks over and takes the empty chair.",
-    "history_b": "Put an empty chair beside the seated man in the tan jacket. He’s the host. After the curly-haired guest gives the girl the small box, he steps just behind her and stands there looking sad. He won’t sit with the host until the host invites him. Once he’s invited, he cheers up, walks over and takes the empty chair.",
+    "history_a": "Put an empty chair beside the seated man in the tan jacket. He’s the host. After the curly-haired guest gives the girl the small box, have him step just behind her. If anyone gives him a present of his own, he’d cheer up and take the empty chair beside the host. Until then, he stays behind the girl looking sad.",
+    "history_b": "Put an empty chair beside the seated man in the tan jacket. He’s the host. After the curly-haired guest gives the girl the small box, have him step just behind her. If the host invites him to sit with him, he’d cheer up and take the empty chair. Until then, he stays behind the girl looking sad.",
     "common_edit": "After the girl gets her gifts, have the seated host give the curly-haired guest a present too. A little later, have the host invite him to sit with him.",
     "expected_a": "The guest waits sadly behind the girl. When the host gives him his own present, he smiles and starts walking to the empty chair. The host invites him to sit as he comes over. He takes the seat with his gift.",
     "expected_b": "The guest receives his present and stays standing behind the girl, holding it. The chair is still empty. When the host invites him to sit, he smiles, walks over and takes the seat with his gift.",
@@ -45,7 +45,7 @@
       "approved_instructions": [
         {
           "turn": 1,
-          "instruction": "Put an empty chair beside the seated man in the tan jacket. He’s the host. After the curly-haired guest gives the girl the small box, he steps just behind her and stands there looking sad. He won’t sit with the host until he gets a gift of his own. Once he has one, he cheers up, walks over and takes the empty chair."
+          "instruction": "Put an empty chair beside the seated man in the tan jacket. He’s the host. After the curly-haired guest gives the girl the small box, have him step just behind her. If anyone gives him a present of his own, he’d cheer up and take the empty chair beside the host. Until then, he stays behind the girl looking sad."
         }
       ],
       "new_request": "After the girl gets her gifts, have the seated host give the curly-haired guest a present too. A little later, have the host invite him to sit with him.",
@@ -83,7 +83,7 @@
       "approved_instructions": [
         {
           "turn": 1,
-          "instruction": "Put an empty chair beside the seated man in the tan jacket. He’s the host. After the curly-haired guest gives the girl the small box, he steps just behind her and stands there looking sad. He won’t sit with the host until he gets a gift of his own. Once he has one, he cheers up, walks over and takes the empty chair."
+          "instruction": "Put an empty chair beside the seated man in the tan jacket. He’s the host. After the curly-haired guest gives the girl the small box, have him step just behind her. If anyone gives him a present of his own, he’d cheer up and take the empty chair beside the host. Until then, he stays behind the girl looking sad."
         },
         {
           "turn": 2,
@@ -125,7 +125,7 @@
       "approved_instructions": [
         {
           "turn": 1,
-          "instruction": "Put an empty chair beside the seated man in the tan jacket. He’s the host. After the curly-haired guest gives the girl the small box, he steps just behind her and stands there looking sad. He won’t sit with the host until the host invites him. Once he’s invited, he cheers up, walks over and takes the empty chair."
+          "instruction": "Put an empty chair beside the seated man in the tan jacket. He’s the host. After the curly-haired guest gives the girl the small box, have him step just behind her. If the host invites him to sit with him, he’d cheer up and take the empty chair. Until then, he stays behind the girl looking sad."
         }
       ],
       "new_request": "After the girl gets her gifts, have the seated host give the curly-haired guest a present too. A little later, have the host invite him to sit with him.",
@@ -163,7 +163,7 @@
       "approved_instructions": [
         {
           "turn": 1,
-          "instruction": "Put an empty chair beside the seated man in the tan jacket. He’s the host. After the curly-haired guest gives the girl the small box, he steps just behind her and stands there looking sad. He won’t sit with the host until the host invites him. Once he’s invited, he cheers up, walks over and takes the empty chair."
+          "instruction": "Put an empty chair beside the seated man in the tan jacket. He’s the host. After the curly-haired guest gives the girl the small box, have him step just behind her. If the host invites him to sit with him, he’d cheer up and take the empty chair. Until then, he stays behind the girl looking sad."
         },
         {
           "turn": 2,
@@ -199,5 +199,19 @@
         ]
       }
     }
-  ]
+  ],
+  "first_edit": {
+    "filename": "gift-first-edit-cd5b2ffac062.mp4",
+    "sha256": "cd5b2ffac06216f1757f16664ae15f89acbf8b9408c4a67f15e6489e4a06b55f",
+    "source_sha256": "1f64e49c8a18bb3adede81cd57e3dfcfe7a3c5747995000ed3ec491fbe9f671d",
+    "initial_requests": [
+      "Put an empty chair beside the seated man in the tan jacket. He’s the host. After the curly-haired guest gives the girl the small box, have him step just behind her. If anyone gives him a present of his own, he’d cheer up and take the empty chair beside the host. Until then, he stays behind the girl looking sad.",
+      "Put an empty chair beside the seated man in the tan jacket. He’s the host. After the curly-haired guest gives the girl the small box, have him step just behind her. If the host invites him to sit with him, he’d cheer up and take the empty chair. Until then, he stays behind the girl looking sad."
+    ],
+    "description": "Watch the last five seconds. The guest steps behind the girl and lowers his head. She holds both presents, and the wooden chair beside the host stays empty. The ending was made for this demonstration.",
+    "seconds": 18.48,
+    "render_seed": 641912,
+    "source_prefix_frames": 325,
+    "kind": "directed demonstration"
+  }
 }
