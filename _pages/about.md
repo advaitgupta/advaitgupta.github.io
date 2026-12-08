@@ -40,7 +40,7 @@ I am always eager to connect with fellow researchers. If my work aligns with you
 <div class="publications">
 
 <article class="publication" aria-labelledby="title-agent-environments">
-  <div class="publication-venue">NeurIPS 2026<br><span class="publication-venue-note">Workshop Verify-Agents</span></div>
+  <div class="publication-venue">NeurIPS 2026<br><span class="publication-venue-note" style="display: block; white-space: normal; overflow-wrap: anywhere; line-height: 1.15;">Workshop Verify-Agents</span></div>
   <div class="publication-body">
     <h3 class="publication-title" id="title-agent-environments"><a href="https://openreview.net/forum?id=78hYaqjzAd">Agent Environments: A Survey of Synthesis and Verification</a></h3>
     <p class="publication-authors"><strong>Advait Gupta</strong>, Manan Padsala, Rishie Raj, Jayanth Bhansali, Ashish Kumar Singh, Ramesh Garapaty, Rahul Gupta</p>
