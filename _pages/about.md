@@ -56,6 +56,24 @@ Agent-environment synthesis creates tasks, interactive worlds, and success check
   </div>
 </article>
 
+<article class="publication" aria-labelledby="title-agentvqa">
+  <div class="publication-venue">Preprint</div>
+  <div class="publication-body">
+    <h3 class="publication-title" id="title-agentvqa"><a href="https://arxiv.org/abs/2610.31494">AgentVQA: A Unified Benchmark for Agentic Visual Understanding</a></h3>
+    <p class="publication-authors"><strong>Advait Gupta</strong>, Sachin Konan, Tom Yin, Gabriel Sarch, Zhuang Liu</p>
+    <div class="publication-links">
+      <button type="button" class="publication-button publication-toggle" aria-expanded="true" aria-controls="abstract-agentvqa" hidden>Abstract</button>
+      <a class="publication-button" href="https://arxiv.org/pdf/2610.31494">PDF</a>
+      <a class="publication-button" href="https://github.com/zlab-princeton/AgentVQA">Code</a>
+    </div>
+    <div class="publication-abstract" id="abstract-agentvqa" markdown="1">
+
+Vision-language models (VLMs) can perform a broad range of tasks across diverse settings, yet their performance in agentic contexts remains poorly understood. Although online evaluations in simulators and real-world environments are essential for measuring interactive agent performance, they are costly and challenging to scale. Complementary offline VQA benchmarks can enable faster and more reliable comparisons across agentic domains, yet existing benchmarks remain limited and fragmented. To address this gap, we introduce AgentVQA, an offline benchmark for evaluating VLMs on realistic agentic scenarios across five agent domains: Web Agents, Robotics, Egocentric Videos, Games, and Spatial Planning. We build AgentVQA by manually selecting 1000 challenging, real-world agent examples from 23 source datasets and adapting them for reliable offline evaluation. The resulting benchmark preserves realistic scenarios from interactive environments across diverse domains, and its model rankings track those from corresponding online evaluations. Across the 22 evaluated models, the best achieves only 58.5% accuracy. Our cross-domain analysis shows that errors are driven primarily by failures to ground and maintain accurate representations of the current and evolving visual state, including localizing relevant UI elements, interpreting motion, tracking state changes over time, and inferring 3D spatial relationships, rather than by task misinterpretation or downstream logical reasoning.
+
+</div>
+  </div>
+</article>
+
 <article class="publication" aria-labelledby="title-fastar">
   <div class="publication-venue">ICLR 2026</div>
   <div class="publication-body">
@@ -104,24 +122,6 @@ Text-to-image models like stable diffusion and DALLE-3 still struggle with multi
     <div class="publication-abstract" id="abstract-m3-edit" markdown="1">
 
 Agentic frameworks show promise for automated editing but remain largely confined to unimodal workflows. Existing approaches struggle with complex, multi-reference instructions that span modalities, often resulting in grounding errors. To address this gap, we introduce M<sup>3</sup>-EDIT, an agentic framework for multi-modal, multi-reference, multi-task editing. M<sup>3</sup>-EDIT offers two key advantages: First, it can edit any target modality using reference inputs from any other modality, enabling rich cross-media editing. Second, it employs a two-stage architecture that decouples perception from action: an Analysis & Grounding stage first constructs a verified, machine-readable Unified Editing Canvas (UEC) over all inputs, and a separate Execution stage then operates on this canvas to carry out the requested edits. This design allows M<sup>3</sup>-Edit to reliably handle challenging tasks, such as targeted dialog replacement and visually-guided audio editing. We further introduce M<sup>3</sup>-BENCH, a benchmark comprising 110 complex editing tasks, where quantitative evaluations and human studies consistently validate the effectiveness of our framework.
-
-</div>
-  </div>
-</article>
-
-<article class="publication" aria-labelledby="title-agentvqa">
-  <div class="publication-venue">Preprint</div>
-  <div class="publication-body">
-    <h3 class="publication-title" id="title-agentvqa"><a href="https://arxiv.org/abs/2610.31494">AgentVQA: A Unified Benchmark for Agentic Visual Understanding</a></h3>
-    <p class="publication-authors"><strong>Advait Gupta</strong>, Sachin Konan, Tom Yin, Gabriel Sarch, Zhuang Liu</p>
-    <div class="publication-links">
-      <button type="button" class="publication-button publication-toggle" aria-expanded="true" aria-controls="abstract-agentvqa" hidden>Abstract</button>
-      <a class="publication-button" href="https://arxiv.org/pdf/2610.31494">PDF</a>
-      <a class="publication-button" href="https://github.com/zlab-princeton/AgentVQA">Code</a>
-    </div>
-    <div class="publication-abstract" id="abstract-agentvqa" markdown="1">
-
-Vision-language models (VLMs) can perform a broad range of tasks across diverse settings, yet their performance in agentic contexts remains poorly understood. Although online evaluations in simulators and real-world environments are essential for measuring interactive agent performance, they are costly and challenging to scale. Complementary offline VQA benchmarks can enable faster and more reliable comparisons across agentic domains, yet existing benchmarks remain limited and fragmented. To address this gap, we introduce AgentVQA, an offline benchmark for evaluating VLMs on realistic agentic scenarios across five agent domains: Web Agents, Robotics, Egocentric Videos, Games, and Spatial Planning. We build AgentVQA by manually selecting 1000 challenging, real-world agent examples from 23 source datasets and adapting them for reliable offline evaluation. The resulting benchmark preserves realistic scenarios from interactive environments across diverse domains, and its model rankings track those from corresponding online evaluations. Across the 22 evaluated models, the best achieves only 58.5% accuracy. Our cross-domain analysis shows that errors are driven primarily by failures to ground and maintain accurate representations of the current and evolving visual state, including localizing relevant UI elements, interpreting motion, tracking state changes over time, and inferring 3D spatial relationships, rather than by task misinterpretation or downstream logical reasoning.
 
 </div>
   </div>
