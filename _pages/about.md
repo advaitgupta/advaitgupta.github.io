@@ -24,6 +24,7 @@ My research focuses on visual agents, multimodal reasoning, and efficient decisi
 I am always eager to connect with fellow researchers. If my work aligns with your interests, please feel free to reach out.
 
 # 🔥 News
+- *2026.10*: [Agent Environments: A Survey of Synthesis and Verification](https://openreview.net/pdf?id=78hYaqjzAd) has been accepted to NeurIPS 2026 Workshop on Who Verifies the Agents?
 - *2026.10*:  We release [AgentVQA: A Unified Benchmark for Agentic Visual Understanding](https://arxiv.org/abs/2610.31494) with the [Official Website](https://zlab-princeton.github.io/AgentVQA/).
 - *2026.09*: Joined University of California, Riverside as a Ph.D. Candidate in Computer Science.
 - *2026.08*: 🎉🎉 One first-author paper ([CoSTA*](https://arxiv.org/abs/2503.10613)) has been accepted by EMNLP 2026 (Findings).
@@ -38,36 +39,18 @@ I am always eager to connect with fellow researchers. If my work aligns with you
 
 <div class="publications">
 
-<article class="publication" aria-labelledby="title-agentvqa">
-  <div class="publication-venue">Preprint</div>
+<article class="publication" aria-labelledby="title-agent-environments">
+  <div class="publication-venue">NeurIPS 2026<br><span class="publication-venue-note">Workshop Verify-Agents</span></div>
   <div class="publication-body">
-    <h3 class="publication-title" id="title-agentvqa"><a href="https://arxiv.org/abs/2610.31494">AgentVQA: A Unified Benchmark for Agentic Visual Understanding</a></h3>
-    <p class="publication-authors"><strong>Advait Gupta</strong>, Sachin Konan, Tom Yin, Gabriel Sarch, Zhuang Liu</p>
+    <h3 class="publication-title" id="title-agent-environments"><a href="https://openreview.net/forum?id=78hYaqjzAd">Agent Environments: A Survey of Synthesis and Verification</a></h3>
+    <p class="publication-authors"><strong>Advait Gupta</strong>, Manan Padsala, Rishie Raj, Jayanth Bhansali, Ashish Kumar Singh, Ramesh Garapaty, Rahul Gupta</p>
     <div class="publication-links">
-      <button type="button" class="publication-button publication-toggle" aria-expanded="true" aria-controls="abstract-agentvqa" hidden>Abstract</button>
-      <a class="publication-button" href="https://arxiv.org/pdf/2610.31494">PDF</a>
-      <a class="publication-button" href="https://github.com/zlab-princeton/AgentVQA">Code</a>
+      <button type="button" class="publication-button publication-toggle" aria-expanded="true" aria-controls="abstract-agent-environments" hidden>Abstract</button>
+      <a class="publication-button" href="https://openreview.net/pdf?id=78hYaqjzAd">PDF</a>
     </div>
-    <div class="publication-abstract" id="abstract-agentvqa" markdown="1">
+    <div class="publication-abstract" id="abstract-agent-environments" markdown="1">
 
-Vision-language models (VLMs) can perform a broad range of tasks across diverse settings, yet their performance in agentic contexts remains poorly understood. Although online evaluations in simulators and real-world environments are essential for measuring interactive agent performance, they are costly and challenging to scale. Complementary offline VQA benchmarks can enable faster and more reliable comparisons across agentic domains, yet existing benchmarks remain limited and fragmented. To address this gap, we introduce AgentVQA, an offline benchmark for evaluating VLMs on realistic agentic scenarios across five agent domains: Web Agents, Robotics, Egocentric Videos, Games, and Spatial Planning. We build AgentVQA by manually selecting 1000 challenging, real-world agent examples from 23 source datasets and adapting them for reliable offline evaluation. The resulting benchmark preserves realistic scenarios from interactive environments across diverse domains, and its model rankings track those from corresponding online evaluations. Across the 22 evaluated models, the best achieves only 58.5% accuracy. Our cross-domain analysis shows that errors are driven primarily by failures to ground and maintain accurate representations of the current and evolving visual state, including localizing relevant UI elements, interpreting motion, tracking state changes over time, and inferring 3D spatial relationships, rather than by task misinterpretation or downstream logical reasoning.
-
-</div>
-  </div>
-</article>
-
-<article class="publication" aria-labelledby="title-m3-edit">
-  <div class="publication-venue">Preprint</div>
-  <div class="publication-body">
-    <h3 class="publication-title" id="title-m3-edit"><a href="https://drive.google.com/file/d/1tkoE_fvs1OB2poH0k4CJn4fzAiAtB7NG/view?usp=sharing">M<sup>3</sup>-EDIT: An Agentic Framework for Multi-modal, Multi-reference, Multi-task Editing</a></h3>
-    <p class="publication-authors"><strong>Advait Gupta</strong>, Rishie Raj</p>
-    <div class="publication-links">
-      <button type="button" class="publication-button publication-toggle" aria-expanded="true" aria-controls="abstract-m3-edit" hidden>Abstract</button>
-      <a class="publication-button" href="https://drive.google.com/file/d/1tkoE_fvs1OB2poH0k4CJn4fzAiAtB7NG/view?usp=sharing">PDF</a>
-    </div>
-    <div class="publication-abstract" id="abstract-m3-edit" markdown="1">
-
-Agentic frameworks show promise for automated editing but remain largely confined to unimodal workflows. Existing approaches struggle with complex, multi-reference instructions that span modalities, often resulting in grounding errors. To address this gap, we introduce M<sup>3</sup>-EDIT, an agentic framework for multi-modal, multi-reference, multi-task editing. M<sup>3</sup>-EDIT offers two key advantages: First, it can edit any target modality using reference inputs from any other modality, enabling rich cross-media editing. Second, it employs a two-stage architecture that decouples perception from action: an Analysis & Grounding stage first constructs a verified, machine-readable Unified Editing Canvas (UEC) over all inputs, and a separate Execution stage then operates on this canvas to carry out the requested edits. This design allows M<sup>3</sup>-Edit to reliably handle challenging tasks, such as targeted dialog replacement and visually-guided audio editing. We further introduce M<sup>3</sup>-BENCH, a benchmark comprising 110 complex editing tasks, where quantitative evaluations and human studies consistently validate the effectiveness of our framework.
+Agent-environment synthesis creates tasks, interactive worlds, and success checks for training and evaluating agents. This survey distinguishes three verification objects: environment and dynamics validity, verifier validity, and trajectory success. A task-generator, transition-dynamics, and verifier decomposition identifies the components each pipeline generates or inherits. The source-by-source analysis covers 27 representative systems across digital and embodied settings. Among the 23 surveyed systems with task-success mechanisms, 18 include an executable component and 7 report direct paired or human/reference evidence about evaluator outputs. The evidence ranges from discrimination on constructed reference states to agreement with human labels. We describe its reference sources, sampling scope, and measured outcomes, then propose minimum verifier reporting requirements grounded in existing practice. These cover positive and negative reference cases, tested and retained verifier counts, audit sampling, and false acceptance and false rejection. The resulting framework connects each generated component to the evidence needed to assess it.
 
 </div>
   </div>
@@ -104,6 +87,41 @@ We develop a cost-efficient neurosymbolic agent to address challenging multi-tur
     <div class="publication-abstract" id="abstract-costar" markdown="1">
 
 Text-to-image models like stable diffusion and DALLE-3 still struggle with multi-turn image editing. We decompose such a task as an agentic workflow (path) of tool use that addresses a sequence of subtasks by AI tools of varying costs. Conventional search algorithms require expensive exploration to find tool paths. While large language models (LLMs) possess prior knowledge of subtask planning, they may lack accurate estimations of capabilities and costs of tools to determine which to apply in each subtask. Can we combine the strengths of both LLMs and graph search to find cost-efficient tool paths? We propose a three-stage approach "CoSTA*" that leverages LLMs to create a subtask tree, which helps prune a graph of AI tools for the given task, and then conducts A* search on the small subgraph to find a tool path. To better balance the total cost and quality, CoSTA* combines both metrics of each tool on every subtask to guide the A* search. Each subtask's output is then evaluated by a vision-language model (VLM), where a failure will trigger an update of the tool's cost and quality on the subtask. Hence, the A* search can recover from failures quickly to explore other paths. Moreover, CoSTA* can automatically switch between modalities across subtasks for a better cost-quality trade-off. We build a novel benchmark of challenging multi-turn image editing, on which CoSTA* outperforms state-of-the-art image-editing models or agents in terms of both cost and quality, and performs versatile trade-offs upon user preference.
+
+</div>
+  </div>
+</article>
+
+<article class="publication" aria-labelledby="title-m3-edit">
+  <div class="publication-venue">Preprint</div>
+  <div class="publication-body">
+    <h3 class="publication-title" id="title-m3-edit"><a href="https://drive.google.com/file/d/1tkoE_fvs1OB2poH0k4CJn4fzAiAtB7NG/view?usp=sharing">M<sup>3</sup>-EDIT: An Agentic Framework for Multi-modal, Multi-reference, Multi-task Editing</a></h3>
+    <p class="publication-authors"><strong>Advait Gupta</strong>, Rishie Raj</p>
+    <div class="publication-links">
+      <button type="button" class="publication-button publication-toggle" aria-expanded="true" aria-controls="abstract-m3-edit" hidden>Abstract</button>
+      <a class="publication-button" href="https://drive.google.com/file/d/1tkoE_fvs1OB2poH0k4CJn4fzAiAtB7NG/view?usp=sharing">PDF</a>
+    </div>
+    <div class="publication-abstract" id="abstract-m3-edit" markdown="1">
+
+Agentic frameworks show promise for automated editing but remain largely confined to unimodal workflows. Existing approaches struggle with complex, multi-reference instructions that span modalities, often resulting in grounding errors. To address this gap, we introduce M<sup>3</sup>-EDIT, an agentic framework for multi-modal, multi-reference, multi-task editing. M<sup>3</sup>-EDIT offers two key advantages: First, it can edit any target modality using reference inputs from any other modality, enabling rich cross-media editing. Second, it employs a two-stage architecture that decouples perception from action: an Analysis & Grounding stage first constructs a verified, machine-readable Unified Editing Canvas (UEC) over all inputs, and a separate Execution stage then operates on this canvas to carry out the requested edits. This design allows M<sup>3</sup>-Edit to reliably handle challenging tasks, such as targeted dialog replacement and visually-guided audio editing. We further introduce M<sup>3</sup>-BENCH, a benchmark comprising 110 complex editing tasks, where quantitative evaluations and human studies consistently validate the effectiveness of our framework.
+
+</div>
+  </div>
+</article>
+
+<article class="publication" aria-labelledby="title-agentvqa">
+  <div class="publication-venue">Preprint</div>
+  <div class="publication-body">
+    <h3 class="publication-title" id="title-agentvqa"><a href="https://arxiv.org/abs/2610.31494">AgentVQA: A Unified Benchmark for Agentic Visual Understanding</a></h3>
+    <p class="publication-authors"><strong>Advait Gupta</strong>, Sachin Konan, Tom Yin, Gabriel Sarch, Zhuang Liu</p>
+    <div class="publication-links">
+      <button type="button" class="publication-button publication-toggle" aria-expanded="true" aria-controls="abstract-agentvqa" hidden>Abstract</button>
+      <a class="publication-button" href="https://arxiv.org/pdf/2610.31494">PDF</a>
+      <a class="publication-button" href="https://github.com/zlab-princeton/AgentVQA">Code</a>
+    </div>
+    <div class="publication-abstract" id="abstract-agentvqa" markdown="1">
+
+Vision-language models (VLMs) can perform a broad range of tasks across diverse settings, yet their performance in agentic contexts remains poorly understood. Although online evaluations in simulators and real-world environments are essential for measuring interactive agent performance, they are costly and challenging to scale. Complementary offline VQA benchmarks can enable faster and more reliable comparisons across agentic domains, yet existing benchmarks remain limited and fragmented. To address this gap, we introduce AgentVQA, an offline benchmark for evaluating VLMs on realistic agentic scenarios across five agent domains: Web Agents, Robotics, Egocentric Videos, Games, and Spatial Planning. We build AgentVQA by manually selecting 1000 challenging, real-world agent examples from 23 source datasets and adapting them for reliable offline evaluation. The resulting benchmark preserves realistic scenarios from interactive environments across diverse domains, and its model rankings track those from corresponding online evaluations. Across the 22 evaluated models, the best achieves only 58.5% accuracy. Our cross-domain analysis shows that errors are driven primarily by failures to ground and maintain accurate representations of the current and evolving visual state, including localizing relevant UI elements, interpreting motion, tracking state changes over time, and inferring 3D spatial relationships, rather than by task misinterpretation or downstream logical reasoning.
 
 </div>
   </div>
