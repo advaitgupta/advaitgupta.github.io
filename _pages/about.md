@@ -185,7 +185,7 @@ Pneumonia is a serious lung infection that can be life-threatening if not diagno
 - *2022.06 - 2022.11*, Machine Learning Intern, AIEnsured (testAIng.com), India.
 
 # 🐱 Services
-- Reviewer: ICLR 2026, NeurIPS 2026, TMLR, ACL ARR Jan 2026, ICMLA 2023, 2024
+- Reviewer: ICML 2027, ICLR 2027, NeurIPS 2026, TMLR, ACL ARR Jan 2026, ICMLA 2023, 2024
 - Program Committee: ICMLA 2023, 2024
 
 # 🚀 Personal Projects
