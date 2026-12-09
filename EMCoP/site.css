@@ -1,12 +1,11 @@
 :root {
   color-scheme: light;
-  --ink: #232b38;
-  --body: #343e4c;
-  --muted: #566170;
-  --blue: #206feb;
-  --accent: #1859bd;
-  --rule: #dce2ea;
-  --tint: #eef4fe;
+  --ink: #192e35;
+  --body: #344950;
+  --muted: #53666b;
+  --accent: #086b59;
+  --rule: #d7e1de;
+  --tint: #eef6f3;
   --serif: Georgia, "Times New Roman", serif;
   font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
   color: var(--ink);
@@ -17,7 +16,7 @@ body, h1, h2, h3, p, figure, ul, pre {margin: 0}
 body {font-size: 16px; line-height: 1.55}
 a {color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px}
 a:hover {text-decoration: underline}
-a:focus-visible, button:focus-visible, [tabindex]:focus-visible {outline: 3px solid var(--blue); outline-offset: 3px}
+a:focus-visible, button:focus-visible, [tabindex]:focus-visible {outline: 3px solid #ba6826; outline-offset: 3px}
 button {cursor: pointer; font: inherit}
 img {display: block; max-width: 100%}
 .wrap {width: min(100% - 56px, 1032px); margin-inline: auto}
@@ -28,22 +27,23 @@ img {display: block; max-width: 100%}
 .bar {min-height: 63px; justify-content: space-between; gap: 20px}
 .lab, nav a, .resources a, footer a {text-decoration: none}
 .lab {gap: 12px; color: var(--ink); font-size: 14px}
-.lab b {font: bold 23px var(--serif); color: #203d64; padding-right: 12px; border-right: 1px solid var(--rule)}
+.lab b {font: bold 23px var(--serif); color: #203d64; padding-right: 12px; border-right: 1px solid #9fb3af}
 nav {gap: 25px}
 nav a {color: var(--muted); font-size: 14px}
 .masthead {text-align: center; padding-block: 49px 36px}
 h1 {font-weight: 500}
 .name, .subtitle {display: block}
-.name {font: 600 90px/1.03 var(--serif); color: var(--blue)}
+.name {font: 600 90px/1.03 var(--serif); color: #163c3b}
 .subtitle {font: 500 36px/1.18 var(--serif); margin: 8px auto 21px; text-wrap: balance}
 .authors {display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 18px; list-style: none; padding: 0; font-size: 15px; font-weight: 550}
 .authors a, .affiliation {text-decoration: none}
-.affiliation {display: inline-block; color: var(--muted); font-size: 15px; margin-top: 6px}
+.affiliation {display: inline-flex; align-items: center; gap: 10px; color: #000; font-size: 15px; margin-top: 12px}
+.affiliation img {height: 30px; width: auto; flex: none}
 .resources {justify-content: center; gap: 9px; margin-top: 21px}
-.resources a {display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 38px; padding: 5px 15px; border: 1px solid #c2cbd7; border-radius: 5px; font-size: 14px; font-weight: 600; color: var(--ink)}
+.resources a {display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 38px; padding: 5px 15px; border: 1px solid #bfceca; border-radius: 5px; font-size: 14px; font-weight: 600; color: var(--ink)}
 .resources a:hover {background: var(--tint); border-color: var(--accent); text-decoration: none}
-.resources .primary {background: var(--blue); color: white; border-color: var(--blue)}
-.resources .primary:hover {background: var(--accent); border-color: var(--accent)}
+.resources .primary {background: #19574e; color: white; border-color: #19574e}
+.resources .primary:hover {background: #12443e}
 .primary img {filter: invert(1)}
 .route-figure {margin-bottom: 22px}
 .zoom {display: block; cursor: zoom-in}
@@ -69,30 +69,30 @@ h3 {font-size: 16px; font-weight: 660; margin-bottom: 5px}
 .table-scroll {overflow-x: auto; margin: 24px 0 12px}
 table {border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; font-size: 15px}
 caption {text-align: left; font-weight: 650; padding: 0 0 10px}
-caption span {color: var(--muted); padding: 0 5px}
-td, th {text-align: right; padding: 8px 15px; border-bottom: 1px solid var(--rule)}
+caption span {color: #899a96; padding: 0 5px}
+td, th {text-align: right; padding: 8px 15px; border-bottom: 1px solid #e3e9e7}
 th:first-child {text-align: left}
-thead {background: #f3f5f8}
+thead {background: #f2f5f4}
 thead th {font-size: 14px; line-height: 1.4}
 thead small {display: block; color: var(--muted); font-weight: 400; font-size: 12px}
 tbody th {font-weight: 500}
-tbody + tbody tr:first-child > * {border-top: 1px solid #b6c2d3}
+tbody + tbody tr:first-child > * {border-top: 1px solid #aebfba}
 .ours {background: var(--tint)}
-.ours th {font-weight: 700; color: var(--accent)}
+.ours th {font-weight: 700; color: #155e4d}
 .note {line-height: 1.55}
 .findings {margin-top: 23px}
 .panels {display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 13px; margin-top: 23px}
 .panels figcaption {font-size: 13px}
 .panels b {color: var(--ink)}
 .panels i {width: 14px; margin-right: 6px}
-.citation {position: relative; background: #f5f7fa; border-left: 2px solid var(--blue)}
+.citation {position: relative; background: #f4f6f5; border-left: 2px solid #87afa3}
 .citation pre {font: 13px/1.55 ui-monospace, monospace; padding: 17px 51px 17px 17px; white-space: pre-wrap; overflow-wrap: anywhere}
-.citation button, #close {display: grid; place-items: center; position: absolute; top: 8px; right: 8px; width: 32px; height: 32px; border: 1px solid var(--rule); border-radius: 4px; background: white; color: var(--ink)}
+.citation button, #close {display: grid; place-items: center; position: absolute; top: 8px; right: 8px; width: 32px; height: 32px; border: 1px solid #bccac6; border-radius: 4px; background: white; color: var(--ink)}
 .citation button[hidden] {display: none}
 #copy-status {font-size: 13px; color: var(--accent)}
 footer {border-top: 1px solid var(--rule); justify-content: space-between; padding: 20px 0 32px; gap: 15px}
 dialog {color: var(--ink); border: none; border-radius: 4px; padding: 0; max-width: min(96vw, 1500px); max-height: 94vh; overflow: auto}
-dialog::backdrop {background: #152035cf}
+dialog::backdrop {background: #102126cf}
 dialog > div {position: relative; padding: 42px 12px 8px}
 #full {width: auto; min-width: min(85vw, 580px); max-width: 100%; max-height: 74vh; object-fit: contain; margin: auto}
 #original {display: block; text-align: center; font-size: 13px; padding: 8px}
