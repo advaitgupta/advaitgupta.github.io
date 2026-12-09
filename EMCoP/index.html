@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#206feb">
   <title>EMCoP: Efficient Multi-Task Cooperative Perception</title>
   <meta name="description" content="EMCoP learns what vehicles should share for trajectory planning across detection, segmentation, and motion prediction.">
   <link rel="canonical" href="https://ucr-vision-and-learning-group.github.io/EMCoP/">
@@ -19,7 +20,7 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="topbar"><div class="wrap bar">
     <a class="lab" href="https://github.com/UCR-Vision-and-Learning-Group"><b>UCR</b><span>Vision and Learning Group</span></a>
-    <nav aria-label="Sections"><a href="#motivation">Motivation</a><a href="#method">Method</a><a href="#results">Results</a><a href="#trajectories">Trajectories</a></nav>
+    <nav aria-label="Sections"><a href="#abstract">Abstract</a><a href="#method">Method</a><a href="#results">Results</a><a href="#trajectories">Trajectories</a></nav>
   </div></header>
   <main id="main">
     <header class="wrap masthead">
@@ -40,24 +41,19 @@
       </div>
     </header>
 
-    <figure class="wrap lead">
-      <a class="zoom" href="assets/route.webp"><img src="assets/route.webp" width="2100" height="616" alt="Bird's-eye view of a validation scene. The ego vehicle starts behind traffic. The inset separates three predicted paths from the dotted recorded route." fetchpriority="high"></a>
-      <figcaption><span class="legend"><i class="line recorded"></i>Recorded route <i class="line emcop"></i>EMCoP <i class="line where"></i>Where2comm <i class="line cooper"></i>CooperTrim</span><a href="#trajectories">Trajectory close-ups <span aria-hidden="true">&#8595;</span></a></figcaption>
-    </figure>
-
-    <section id="motivation" class="band"><div class="wrap">
-      <div class="section-head"><span class="number">01</span><h2>Motivation</h2></div>
-      <p class="intro">What should another vehicle send when several tasks can tell us the same thing?</p>
-      <p class="prose">A vehicle ahead can hide cross traffic from the planning vehicle. A peer with a different view can report an approaching car. Detection tells the planner where it is; motion prediction helps tell whether it will cross the planned path. But detection and segmentation can also describe the same occupied space. Sending both costs bandwidth, even when the second message does not change the path.</p>
-      <figure class="diagram"><a class="zoom" href="assets/figure1_vector.svg"><img src="assets/figure1_vector.svg" width="1774" height="887" loading="lazy" alt="Two peers observe traffic outside the planning vehicle's view. Separate task selectors send overlapping information; EMCoP chooses which messages the planner needs across tasks."></a>
+    <section id="abstract" class="band"><div class="wrap">
+      <h2>Abstract</h2>
+      <p class="prose">A vehicle approaching an intersection may not see what lies behind the vehicle ahead. Its peers can share another view, but they need not send everything they see. Detection and segmentation can both tell the planner that a region is occupied; motion prediction can tell it whether that region is about to clear.</p>
+      <p class="prose">EMCoP learns what to share across <strong>detection</strong>, <strong>segmentation</strong>, and <strong>motion prediction</strong> using a single reinforcement-learning policy. It judges a sharing decision by the path the vehicle can plan, then skips updates when receivers already have sufficiently recent information. On the V2X-Sim test set, EMCoP sends <strong>73% fewer task-message bytes</strong> than full sharing while retaining <strong>92% of its reduction in path error</strong> over local observations alone.</p>
+      <figure class="diagram"><a class="zoom" href="assets/figure1_vector.svg"><img src="assets/figure1_vector.svg" width="1774" height="887" alt="Two peers observe traffic outside the planning vehicle's view. Separate task selectors send overlapping information; EMCoP chooses which messages the planner needs across tasks."></a>
       <figcaption>EMCoP selects messages for their combined effect on the planned path, rather than for each task's accuracy in isolation.</figcaption></figure>
     </div></section>
 
     <section id="method" class="band"><div class="wrap">
-      <div class="section-head"><span class="number">02</span><h2>Method</h2></div>
-      <p class="intro">One policy decides what each peer shares. A second step checks what receivers already know.</p>
+      <h2>Method</h2>
+      <p class="prose">EMCoP trains one recurrent policy to choose messages across all peers and tasks. During training, a frozen planner predicts a path using the messages selected together. Feedback on path error, predicted overlap, and total bytes sent helps the policy learn when one task already provides enough information and when another task is worth sharing.</p>
       <div class="pair">
-        <div><h3>Choose the messages</h3><p>At each frame, one recurrent policy chooses how many groups to send and which ones to send for each peer and task. During training, a frozen trajectory planner evaluates the shared information. The policy receives feedback on path error, predicted overlap, and transmitted bytes.</p></div>
+        <div><h3>Choose the messages</h3><p>At each frame, the policy uses the current scene and recent sharing history to decide how many groups each peer sends for each task. It ranks the available groups and sends the highest-scoring ones within that allocation.</p></div>
         <div><h3>Skip repeated updates</h3><p>Paired training replays measure what happens when selected updates are omitted. A fitted rule can skip a detection or segmentation update only when the scene matches its conditions and every receiver has a copy no more than 0.4 seconds old.</p></div>
       </div>
       <figure class="diagram"><a class="zoom" href="assets/method.svg"><img src="assets/method.svg" width="2400" height="1402" loading="lazy" alt="EMCoP architecture: senders produce task groups, the joint policy selects groups, rules filter eligible updates, and delivered messages feed the frozen planner."></a>
@@ -65,7 +61,7 @@
     </div></section>
 
     <section id="results" class="band"><div class="wrap">
-      <div class="section-head"><span class="number">03</span><h2>Results and comparisons</h2></div>
+      <h2>Results and comparisons</h2>
       <p class="intro">On the official V2X-Sim test set, EMCoP retains 92.44% of the path-error improvement from full sharing while sending 26.61% of its task-message bytes.</p>
       <div class="table-scroll" role="region" aria-label="V2X-Sim comparison table" tabindex="0">
         <table>
@@ -94,9 +90,13 @@
     </div></section>
 
     <section id="trajectories" class="band"><div class="wrap">
-      <div class="section-head"><span class="number">04</span><h2>Qualitative trajectories</h2></div>
+      <h2>Qualitative trajectories</h2>
       <p class="intro">Same traffic, three predicted paths.</p>
-      <p class="prose">These close-ups revisit the validation scene at the top of the page. All three predictions start at 5.0&nbsp;s. The faint vehicle shows the ego vehicle's starting position; the colored outline shows its prediction three seconds later. Black marks the other vehicle's recorded position. Only the EMCoP prediction clears it in this example.</p>
+      <figure class="route-figure">
+        <a class="zoom" href="assets/route.webp"><img src="assets/route.webp" width="2100" height="616" alt="Bird's-eye view of a validation scene. The ego vehicle starts behind traffic. The inset separates three predicted paths from the dotted recorded route." loading="lazy"></a>
+        <figcaption class="legend"><span><i class="line recorded"></i>Recorded route</span><span><i class="line emcop"></i>EMCoP</span><span><i class="line where"></i>Where2comm</span><span><i class="line cooper"></i>CooperTrim</span></figcaption>
+      </figure>
+      <p class="prose">The close-ups below show three predictions starting at 5.0&nbsp;s in this validation scene. The faint vehicle shows the ego vehicle's starting position; the colored outline shows its predicted position three seconds later. Black marks the other vehicle's recorded position. Only the EMCoP prediction clears it in this example.</p>
       <div class="panels">
         <figure><a class="zoom" href="assets/emcop.webp"><img src="assets/emcop.webp" width="800" height="487" loading="lazy" alt="Green EMCoP prediction ends clear of the other vehicle."></a><figcaption><b><i class="line emcop"></i>EMCoP</b><span>2.092 m ADE</span></figcaption></figure>
         <figure><a class="zoom" href="assets/where2comm.webp"><img src="assets/where2comm.webp" width="800" height="487" loading="lazy" alt="Blue Where2comm prediction partly overlaps the black vehicle, marked in red."></a><figcaption><b><i class="line where"></i>Where2comm</b><span>2.256 m ADE</span></figcaption></figure>
@@ -105,7 +105,7 @@
     </div></section>
 
     <section id="citation" class="band"><div class="wrap">
-      <div class="section-head"><span class="number">05</span><h2>Citation</h2></div>
+      <h2>Citation</h2>
       <div class="citation"><button type="button" id="copy" title="Copy BibTeX" aria-label="Copy BibTeX" hidden><img src="assets/copy.svg" alt="" width="17" height="17"></button>
       <pre id="bibtex">@misc{gupta2026emcop,
   title  = {{EMCoP}: Efficient Multi-Task Cooperative Perception},
