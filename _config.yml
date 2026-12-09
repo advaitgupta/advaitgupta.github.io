@@ -65,6 +65,10 @@ include:
   - _pages
   - files
 exclude:
+  # Full-quality review movies are served from GitHub's raw repository endpoint.
+  # Keeping both directories in the Pages artifact exceeds its 1 GB limit.
+  - visualizer/clips
+  - samples1/clips
   - docs
   - google_scholar_crawler
   - "*.sublime-project"

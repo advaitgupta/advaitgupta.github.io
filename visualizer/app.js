@@ -1,4 +1,5 @@
 import {Review,reviewerKey,service} from "./store.js?v=1";
+import {mediaURL} from "./media.js?v=1";
 const $=id=>document.getElementById(id);
 const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
 const add=(node,...children)=>{node.append(...children);return node;};
@@ -50,7 +51,7 @@ function header(s){
  h.append(el("p","small",details.join(" · ")));return h;
 }
 function source(s){
- const pane=el("section","source");const url=s.local_media||service+"/media/"+s.media;
+ const pane=el("section","source");const url=mediaURL(s.local_media||service+"/media/"+s.media);
  const video=el("video");video.controls=true;video.playsInline=true;video.preload="metadata";video.src=url;
  video.setAttribute("aria-label",s.title+" original footage");
  const previews={P22:"gift",V06:"robot",V11:"road",P24:"kitchen",P29:"volleyball"};
@@ -59,9 +60,9 @@ function source(s){
  add(pane,video,add(el("div","caption"),el("strong","","Original footage · "+time(s.duration)),link("Open MP4 ↗",url)),issue);
  if(s.first_edit){
    const edited=el("video");edited.controls=true;edited.playsInline=true;edited.preload="metadata";
-   edited.src=s.first_edit.url;edited.setAttribute("aria-label",s.title+" first edit");
+   edited.src=mediaURL(s.first_edit.url);edited.setAttribute("aria-label",s.title+" first edit");
    const comparison=detail("Watch the first edit");
-   add(comparison,edited,add(el("div","caption"),el("strong","","First edit · both histories"),link("Open edited MP4 ↗",s.first_edit.url)),el("p","small",s.first_edit.description));
+   add(comparison,edited,add(el("div","caption"),el("strong","","First edit · both histories"),link("Open edited MP4 ↗",mediaURL(s.first_edit.url))),el("p","small",s.first_edit.description));
    pane.append(comparison);
  }
  const observation=detail("What happens in the original");observation.open=true;
