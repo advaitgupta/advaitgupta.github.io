@@ -24,6 +24,7 @@ My research focuses on visual agents, multimodal reasoning, and efficient decisi
 I am always eager to connect with fellow researchers. If my work aligns with your interests, please feel free to reach out.
 
 # 🔥 News
+- *2026.12*: We release [EMCoP: Efficient Multi-Task Cooperative Perception](https://arxiv.org/abs/2612.29142) with the [Official Website](https://ucr-vision-and-learning-group.github.io/EMCoP/) and [Code](https://github.com/UCR-Vision-and-Learning-Group/EMCoP).
 - *2026.10*: [Agent Environments: A Survey of Synthesis and Verification](https://openreview.net/pdf?id=78hYaqjzAd) has been accepted to NeurIPS 2026 Workshop on Who Verifies the Agents?
 - *2026.10*:  We release [AgentVQA: A Unified Benchmark for Agentic Visual Understanding](https://arxiv.org/abs/2610.31494) with the [Official Website](https://zlab-princeton.github.io/AgentVQA/).
 - *2026.09*: Joined University of California, Riverside as a Ph.D. Candidate in Computer Science.
@@ -38,6 +39,24 @@ I am always eager to connect with fellow researchers. If my work aligns with you
 # 📝 Publications
 
 <div class="publications">
+
+<article class="publication" aria-labelledby="title-emcop">
+  <div class="publication-venue">Preprint</div>
+  <div class="publication-body">
+    <h3 class="publication-title" id="title-emcop"><a href="https://arxiv.org/abs/2612.29142">EMCoP: Efficient Multi-Task Cooperative Perception</a></h3>
+    <p class="publication-authors"><strong>Advait Gupta</strong>, Hasin Us Sami, Basak Guler, Hang Qiu, Srikanth Krishnamurthy, Amit Roy-Chowdhury</p>
+    <div class="publication-links">
+      <button type="button" class="publication-button publication-toggle" aria-expanded="true" aria-controls="abstract-emcop" hidden>Abstract</button>
+      <a class="publication-button" href="https://arxiv.org/pdf/2612.29142">PDF</a>
+      <a class="publication-button" href="https://github.com/UCR-Vision-and-Learning-Group/EMCoP">Code</a>
+    </div>
+    <div class="publication-abstract" id="abstract-emcop" markdown="1">
+
+Sharing information for each perception task independently can waste bandwidth because tasks often convey overlapping information. EMCoP trains a single reinforcement learning policy to decide how much information connected vehicles should share across tasks, using the quality of the planned path to guide those decisions. The system further reduces communication by reusing recently received information when it is still sufficient.
+
+</div>
+  </div>
+</article>
 
 <article class="publication" aria-labelledby="title-agent-environments">
   <div class="publication-venue">NeurIPS 2026<br><span class="publication-venue-note" style="display: block; white-space: normal; overflow-wrap: anywhere; line-height: 1.15;">Workshop Verify-Agents</span></div>
