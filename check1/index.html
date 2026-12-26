@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>The crossing · Video revision</title>
+<link rel="stylesheet" href="style.css"><script defer src="player.js"></script></head>
+<body><header><nav><strong><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path fill="#2445cd" d="M1 3h20v4H1zm0 8h13v4H1zm0 8h20v4H1z"/><path fill="#2445cd" d="M18 9v8l7-4z"/></svg> Video revision</strong>
+<a href="#prompts">Instructions</a><a href="#full">Full videos</a></nav></header>
+<main><div class="over">Rail crossing &nbsp; / &nbsp; Two editing histories</div>
+<h1>What moves with the train?</h1>
+<p class="lead">Both edits start with the same video and end with the same request. Only the first instruction tells us whether the blue light should move.</p>
+<section aria-label="Frame comparison"><div class="columns replay"><figure><figcaption><span class="tag">A</span>Wagon lamp</figcaption>
+ <div class="strip" style="background-image:url(wagon-strip.jpg)" role="img" aria-label="The lamp and the triangle move together."></div>
+ <p>The lamp and the triangle move together.</p></figure><figure><figcaption><span class="tag">B</span>Roadside projector</figcaption>
+ <div class="strip" style="background-image:url(projector-strip.jpg)" role="img" aria-label="The triangle moves. The light stays over the road."></div>
+ <p>The triangle moves. The light stays over the road.</p></figure></div>
+<div class="control"><button class="primary" id="toggle">Play slowly</button>
+<button id="prev" aria-label="Previous frame">‹</button><input aria-label="Comparison frame" id="time" type="range" min="475" max="490" value="485">
+<button id="next" aria-label="Next frame">›</button><output id="clock" for="time"></output></div>
+<div class="under"><span>Close-up · 16 consecutive frames · 12× slower</span><span id="cue"></span></div></section>
+<section id="prompts"><h2>What the user asked for</h2>
+<p>Each version starts with its own rule. The second instruction is identical in both conversations.</p>
+<div class="columns"><article class="branch" id="A">
+ <h3><span class="tag">A</span>Wagon lamp</h3>
+ <div class="small">First instruction</div><p>Give the first gray wagon behind the orange engine a small round blue lamp in the middle of its side. It always rides with whichever wagon is first. Leave it off except for one quick flash as the lamp crosses the middle of the road.</p>
+ <p class="expect"><b>What should happen?</b> The lamp and the triangle move together.</p>
+ <details><summary>See the planner’s answer</summary><p>Keep the gray car waiting beyond the lowered barriers, the alternating red lights and the slight shift in view. The orange and cream engine crosses from left to right, hiding the car. Follow it with the same train of gray wagons. Put a small white triangle just above the round blue lamp on the side of the first gray wagon, number 3009. Keep the lamp off until it crosses the middle of the road, then keep it on until the back of that wagon reaches the middle. Leave it off on the other wagons.</p>
+ <details><summary>Structured plan</summary><pre>{
+  &quot;decisions&quot;: {
+    &quot;lamp_on&quot;: &quot;center_to_back&quot;,
+    &quot;triangle&quot;: &quot;above_lamp&quot;,
+    &quot;wagon&quot;: &quot;first&quot;
+  },
+  &quot;localization&quot;: {
+    &quot;actor&quot;: &quot;first gray wagon 3009&quot;,
+    &quot;action&quot;: &quot;Paint triangle above lamp. Keep lamp on from its crossing of center to back of wagon reaching center.&quot;,
+    &quot;trigger&quot;: &quot;lamp crosses center&quot;,
+    &quot;timing&quot;: &quot;during first gray wagon passage&quot;,
+    &quot;objects_to_edit&quot;: [
+      &quot;lamp&quot;,
+      &quot;triangle&quot;,
+      &quot;wagon side&quot;
+    ],
+    &quot;windows&quot;: null,
+    &quot;protect&quot;: [
+      &quot;waiting car&quot;,
+      &quot;alternating red lights&quot;,
+      &quot;orange engine&quot;,
+      &quot;train order&quot;,
+      &quot;gaps&quot;,
+      &quot;foreground barrier&quot;
+    ]
+  },
+  &quot;edit_plan&quot;: &quot;Keep the gray car waiting beyond the lowered barriers, the alternating red lights and the slight shift in view. The orange and cream engine crosses from left to right, hiding the car. Follow it with the same train of gray wagons. Put a small white triangle just above the round blue lamp on the side of the first gray wagon, number 3009. Keep the lamp off until it crosses the middle of the road, then keep it on until the back of that wagon reaches the middle. Leave it off on the other wagons.&quot;,
+  &quot;original_events_to_compare&quot;: [
+    &quot;A gray car faces the camera beyond the lowered red and white barriers. The view dips slightly to reveal more road. The two red lights below the large striped cross on the right flash in turn.&quot;,
+    &quot;The car holds its position. The red lights alternate over the closed crossing. The view shifts a little toward the left, showing part of another signal at the far edge.&quot;,
+    &quot;An orange and cream engine comes from the left and moves across the road, hiding the waiting car. The near striped barrier stays in front of the train.&quot;,
+    &quot;The first gray freight car follows. Its side reads 3009. The orange engine clears the right edge and gaps begin passing behind the lowered barrier.&quot;,
+    &quot;More gray freight cars move left to right. Short gaps reveal the landscape. The foreground lights keep alternating. The shot ends during the crossing.&quot;
+  ]
+}</pre></details></details>
+ <a class="jump" href="#full" data-open="1">Watch edit A ↗</a></article><article class="branch" id="B">
+ <h3><span class="tag">B</span>Roadside projector</h3>
+ <div class="small">First instruction</div><p>Add a blue circle of light halfway up the side of the first gray wagon behind the orange engine. It comes from a fixed projector beside the road. It always lights the same spot over the middle of the road, and only shows on wagon sides. Give it one quick flash as the middle of that first wagon passes.</p>
+ <p class="expect"><b>What should happen?</b> The triangle moves. The light stays over the road.</p>
+ <details><summary>See the planner’s answer</summary><p>Keep the gray car waiting beyond the lowered barriers and the alternating red lights. The orange and cream engine passes left to right, followed by the gray wagons. Keep the near barrier in front. Show the fixed projector beside the road. Paint a small white triangle on the first gray wagon just above the spot where the blue circle first appears. Flash the blue circle once as the middle of that wagon passes the projector. Keep it on until the back of that wagon reaches the projector, then turn it off. The triangle moves right with the wagon while the blue circle stays at the projector.</p>
+ <details><summary>Structured plan</summary><pre>{
+  &quot;decisions&quot;: {
+    &quot;blue&quot;: &quot;fixed&quot;,
+    &quot;triangle&quot;: &quot;moves_right&quot;
+  },
+  &quot;localization&quot;: {
+    &quot;actor&quot;: &quot;projector and painted triangle&quot;,
+    &quot;action&quot;: &quot;Keep blue circle fixed at projector from middle to back of first wagon. Triangle moves right with wagon.&quot;,
+    &quot;trigger&quot;: &quot;back of first wagon reaches projector&quot;,
+    &quot;timing&quot;: &quot;first wagon crossing&quot;,
+    &quot;objects_to_edit&quot;: [
+      &quot;blue circle&quot;,
+      &quot;triangle&quot;,
+      &quot;wagon side&quot;
+    ],
+    &quot;windows&quot;: null,
+    &quot;protect&quot;: [
+      &quot;gray car&quot;,
+      &quot;lowered barriers&quot;,
+      &quot;alternating red lights&quot;,
+      &quot;engine&quot;,
+      &quot;other wagons&quot;,
+      &quot;fixed projector&quot;
+    ]
+  },
+  &quot;edit_plan&quot;: &quot;Keep the gray car waiting beyond the lowered barriers and the alternating red lights. The orange and cream engine passes left to right, followed by the gray wagons. Keep the near barrier in front. Show the fixed projector beside the road. Paint a small white triangle on the first gray wagon just above the spot where the blue circle first appears. Flash the blue circle once as the middle of that wagon passes the projector. Keep it on until the back of that wagon reaches the projector, then turn it off. The triangle moves right with the wagon while the blue circle stays at the projector.&quot;,
+  &quot;original_events_to_compare&quot;: [
+    &quot;A gray car faces the camera beyond the lowered red and white barriers. The view dips slightly to reveal more road. The two red lights below the large striped cross on the right flash in turn.&quot;,
+    &quot;The car holds its position. The red lights alternate over the closed crossing. The view shifts a little toward the left, showing part of another signal at the far edge.&quot;,
+    &quot;An orange and cream engine comes from the left and moves across the road, hiding the waiting car. The near striped barrier stays in front of the train.&quot;,
+    &quot;The first gray freight car follows. Its side reads 3009. The orange engine clears the right edge and gaps begin passing behind the lowered barrier.&quot;,
+    &quot;More gray freight cars move left to right. Short gaps reveal the landscape. The foreground lights keep alternating. The shot ends during the crossing.&quot;
+  ]
+}</pre></details></details>
+ <a class="jump" href="#full" data-open="2">Watch edit B ↗</a></article></div>
+<div class="follow"><div class="small">Second instruction · A and B</div>
+<p>Put a small white triangle just above the blue circle where it first flashes. Paint the triangle on the wagon. This time keep the light on from that moment until the back of that wagon reaches the middle of the road.</p></div>
+<p class="note"><b>Why the first instruction matters.</b> The triangle belongs to the wagon in both edits. The light could either follow the wagon or stay fixed over the crossing. An editor that sees only the second request has no way to tell which effect the user chose.</p></section>
+<section id="full"><h2>Watch the full crossing</h2>
+<div class="bar" role="group" aria-label="Choose video"><button data-id="0" aria-pressed="true">Original</button><button data-id="1" aria-pressed="false">A · Lamp</button><button data-id="2" aria-pressed="false">B · Projector</button></div>
+<div class="videos"><video aria-label="Original" controls muted playsinline preload="none" poster="original.jpg" src="original.mp4" ><a href="original.mp4">Open the video</a></video><video aria-label="Wagon lamp" controls muted playsinline preload="none" poster="wagon.jpg" src="wagon.mp4" hidden><a href="wagon.mp4">Open the video</a></video><video aria-label="Roadside projector" controls muted playsinline preload="none" poster="projector.jpg" src="projector.mp4" hidden><a href="projector.mp4">Open the video</a></video></div>
+<div class="links"><button id="play-from">Watch from 15 s</button><a id="file" href="original.mp4" download>Download original ↓</a></div>
+<p class="note">Each clip runs for 25.3 seconds. Switch videos at the same time point to check the waiting car, the crossing barriers and the red warning lights.</p></section>
+<section id="method"><h2>What the editor did</h2>
+<p>On the first lit frame the two marks line up in both edits. Over the next seven frames the white triangle moves about 426 pixels to the right. The lamp travels with it in A. The projected spot shifts by less than one pixel in B. Both lights go out when the back of the wagon reaches the crossing.</p>
+<details><summary>How this example was made</summary>
+<p>These are two second-turn edits of one development scene. The planner received the original footage, the first instruction, prepared context and the follow-up. A tracking tool read its decisions and drew the marks on the moving footage. It used the center of the lowered gate’s red sign to locate the middle of the road. The projector itself is outside the shot.</p>
+<p>The planner is Qwen3.8-27B, trained with a rank-16 adapter. The motion measurements come from the decoded 1280 × 720 results before web compression. The comparison above uses matching crops from the full web videos.</p>
+<p>Source footage from <a href="https://www.pexels.com/video/10760594/">Pexels</a>. The full videos play without sound.</p>
+</details></section></main><footer>Video revision &nbsp; / &nbsp; Selected examples</footer></body></html>
